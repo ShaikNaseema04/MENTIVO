@@ -1,0 +1,700 @@
+[
+  {
+    "id": "mech_fm_01",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "What is Fluid Mechanics?",
+    "options": [
+      "Study of electronics strictly",
+      "None",
+      "Science dealing with fluids (liquids/gases) at rest or motion",
+      "Study of rocks strictly"
+    ],
+    "answer": "Science dealing with fluids (liquids/gases) at rest or motion"
+  },
+  {
+    "id": "mech_fm_02",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "What is a Fluid?",
+    "options": [
+      "Substance that deforms continuously under shear stress",
+      "None",
+      "Only water strictly",
+      "A solid strictly"
+    ],
+    "answer": "Substance that deforms continuously under shear stress"
+  },
+  {
+    "id": "mech_fm_03",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Density (rho)?",
+    "options": [
+      "Volume / Mass",
+      "Mass / Volume",
+      "Mass * Vol",
+      "None"
+    ],
+    "answer": "Mass / Volume"
+  },
+  {
+    "id": "mech_fm_04",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Specific Gravity?",
+    "options": [
+      "Weight strictly",
+      "None",
+      "Ratio of density of fluid to density of standard (water)",
+      "Gravity value strictly"
+    ],
+    "answer": "Ratio of density of fluid to density of standard (water)"
+  },
+  {
+    "id": "mech_fm_05",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Viscosity?",
+    "options": [
+      "Resistance of fluid to flow (internal friction)",
+      "None",
+      "Speed strictly",
+      "Color of fluid strictly"
+    ],
+    "answer": "Resistance of fluid to flow (internal friction)"
+  },
+  {
+    "id": "mech_fm_06",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Newtonian Fluid?",
+    "options": [
+      "None",
+      "Non-flowing fluid strictly",
+      "Thick fluid strictly",
+      "Fluid where shear stress is proportional to velocity gradient"
+    ],
+    "answer": "Fluid where shear stress is proportional to velocity gradient"
+  },
+  {
+    "id": "mech_fm_07",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "What is Pressure (P)?",
+    "options": [
+      "Mass / Volume",
+      "None",
+      "Energy strictly",
+      "Force / Area"
+    ],
+    "answer": "Force / Area"
+  },
+  {
+    "id": "mech_fm_08",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Pascal's Law?",
+    "options": [
+      "None",
+      "Pressure at any point in fluid at rest is same in all directions",
+      "F = ma strictly",
+      "Energy is constant"
+    ],
+    "answer": "Pressure at any point in fluid at rest is same in all directions"
+  },
+  {
+    "id": "mech_fm_09",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Surface Tension?",
+    "options": [
+      "Density strictly",
+      "Force per unit length due to molecular attraction",
+      "Weight strictly",
+      "None"
+    ],
+    "answer": "Force per unit length due to molecular attraction"
+  },
+  {
+    "id": "mech_fm_10",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Capillarity?",
+    "options": [
+      "None",
+      "Boiling strictly",
+      "Rise or fall of liquid in small tube",
+      "Fast flow"
+    ],
+    "answer": "Rise or fall of liquid in small tube"
+  },
+  {
+    "id": "mech_fm_11",
+    "mech_fm_11": "Intermediate",
+    "question": "Explain 'Buoyancy'?",
+    "options": [
+      "Weight loss strictly",
+      "Upward force exerted by fluid on immersed body",
+      "None",
+      "Downward force strictly"
+    ],
+    "answer": "Upward force exerted by fluid on immersed body"
+  },
+  {
+    "id": "mech_fm_12",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Archimedes Principle?",
+    "options": [
+      "P = rho*g*h strictly",
+      "None",
+      "F = ma strictly",
+      "Buoyant force = weight of displaced fluid"
+    ],
+    "answer": "Buoyant force = weight of displaced fluid"
+  },
+  {
+    "id": "mech_fm_13",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Metacentre'?",
+    "options": [
+      "None",
+      "Surface center",
+      "Point about which floating body starts oscillating",
+      "Center of gravity strictly"
+    ],
+    "answer": "Point about which floating body starts oscillating"
+  },
+  {
+    "id": "mech_fm_14",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Steady flow?",
+    "options": [
+      "Flowing in circles",
+      "None",
+      "Fluid properties at any point do not change with time",
+      "Fluid properties change fast"
+    ],
+    "answer": "Fluid properties at any point do not change with time"
+  },
+  {
+    "id": "mech_fm_15",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Laminar Flow'?",
+    "options": [
+      "High speed flowstrictly",
+      "Chaotic motion strictly",
+      "None",
+      "Fluid particles move in smooth layers/paths"
+    ],
+    "answer": "Fluid particles move in smooth layers/paths"
+  },
+  {
+    "id": "mech_fm_16",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Turbulent Flow?",
+    "options": [
+      "Smooth flow strictly",
+      "Irregular, random, chaotic fluid motion",
+      "None",
+      "Zero speed"
+    ],
+    "answer": "Irregular, random, chaotic fluid motion"
+  },
+  {
+    "id": "mech_fm_17",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Continuity Equation (steady)?",
+    "options": [
+      "P1 = P2 strictly",
+      "A1 = A2 strictly",
+      "None",
+      "rho1*A1*V1 = rho2*A2*V2"
+    ],
+    "answer": "rho1*A1*V1 = rho2*A2*V2"
+  },
+  {
+    "id": "mech_fm_18",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Bernoulli's Equation?",
+    "options": [
+      "P/rho*g + v2/2g + z = Constant",
+      "E = mc2",
+      "Sum(F) = 0 strictly",
+      "None"
+    ],
+    "answer": "P/rho*g + v2/2g + z = Constant"
+  },
+  {
+    "id": "mech_fm_19",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Venturi meter used for?",
+    "options": [
+      "Measuring weight",
+      "Measuring flow rate (discharge)",
+      "Measuring temp strictly",
+      "None"
+    ],
+    "answer": "Measuring flow rate (discharge)"
+  },
+  {
+    "id": "mech_fm_20",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Pitot tube used for?",
+    "options": [
+      "None",
+      "Measuring density",
+      "Measuring fluid velocity at a point",
+      "Measuring pressure strictly"
+    ],
+    "answer": "Measuring fluid velocity at a point"
+  },
+  {
+    "id": "mech_fm_21",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is Reynolds Number (Re)?",
+    "options": [
+      "Density ratio",
+      "Ratio of light strictly",
+      "Ratio of inertia forces to viscous forces",
+      "None"
+    ],
+    "answer": "Ratio of inertia forces to viscous forces"
+  },
+  {
+    "id": "mech_fm_22",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Boundary Layer?",
+    "options": [
+      "Outer atmosphere",
+      "Thin region near solid wall where viscous effects are high",
+      "The middle of pipe strictly",
+      "None"
+    ],
+    "answer": "Thin region near solid wall where viscous effects are high"
+  },
+  {
+    "id": "mech_fm_23",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Navier-Stokes Equations?",
+    "options": [
+      "Diff equations describing motion of viscous fluids",
+      "None",
+      "Search algorithms",
+      "Linear algebra strictly"
+    ],
+    "answer": "Diff equations describing motion of viscous fluids"
+  },
+  {
+    "id": "mech_fm_24",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Drag' force?",
+    "options": [
+      "Force opposing motion in fluid",
+      "Weight strictly",
+      "Force helping motion strictly",
+      "None"
+    ],
+    "answer": "Force opposing motion in fluid"
+  },
+  {
+    "id": "mech_fm_25",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Lift force?",
+    "options": [
+      "Friction strictly",
+      "None",
+      "Downward force strictly",
+      "Force perpendicular to flow direction"
+    ],
+    "answer": "Force perpendicular to flow direction"
+  },
+  {
+    "id": "mech_fm_26",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Major loss in pipes due to?",
+    "options": [
+      "None",
+      "Bend strictly",
+      "Friction (Darcy-Weisbach)",
+      "Inlet strictly"
+    ],
+    "answer": "Friction (Darcy-Weisbach)"
+  },
+  {
+    "id": "mech_fm_27",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Water Hammer'?",
+    "options": [
+      "None",
+      "Pressure surge due to sudden stop of fluid flow",
+      "Rain effect",
+      "A tool to break water strictly"
+    ],
+    "answer": "Pressure surge due to sudden stop of fluid flow"
+  },
+  {
+    "id": "mech_fm_28",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Pump purpose?",
+    "options": [
+      "Cooling strictly",
+      "None",
+      "Decrease speed strictly",
+      "Increase energy of fluid for transport"
+    ],
+    "answer": "Increase energy of fluid for transport"
+  },
+  {
+    "id": "mech_fm_29",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Turbine purpose?",
+    "options": [
+      "Add energy to fluid strictly",
+      "None",
+      "Filter water",
+      "Extract energy from fluid to do work"
+    ],
+    "answer": "Extract energy from fluid to do work"
+  },
+  {
+    "id": "mech_fm_30",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Cavitation'?",
+    "options": [
+      "Formation and collapse of vapor bubbles at low pressure",
+      "Ice forming",
+      "None",
+      "Water boiling strictly"
+    ],
+    "answer": "Formation and collapse of vapor bubbles at low pressure"
+  },
+  {
+    "id": "mech_fm_31",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Which is an incompressible fluid?",
+    "options": [
+      "Liquid (normally)",
+      "None",
+      "Steam strictly",
+      "Gas strictly"
+    ],
+    "answer": "Liquid (normally)"
+  },
+  {
+    "id": "mech_fm_32",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Unit of Dynamic Viscosity?",
+    "options": [
+      "Newton",
+      "Pascal-second (Pa-s)",
+      "Watt",
+      "None"
+    ],
+    "answer": "Pascal-second (Pa-s)"
+  },
+  {
+    "id": "mech_fm_33",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Manometer used for?",
+    "options": [
+      "Measuring speed strictly",
+      "Measuring pressure differences",
+      "None",
+      "Measuring weight"
+    ],
+    "answer": "Measuring pressure differences"
+  },
+  {
+    "id": "mech_fm_34",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Is air a fluid?",
+    "options": [
+      "None",
+      "Yes (Gas)",
+      "No",
+      "Partially"
+    ],
+    "answer": "Yes (Gas)"
+  },
+  {
+    "id": "mech_fm_35",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Atmospheric pressure (std)?",
+    "options": [
+      "None",
+      "~101.325 kPa",
+      "10 kPa",
+      "Zero"
+    ],
+    "answer": "~101.325 kPa"
+  },
+  {
+    "id": "mech_fm_36",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Hydraulic Press works on?",
+    "options": [
+      "Newton's 2nd Law strictly",
+      "None",
+      "Pascal's Law",
+      "Law of gravity"
+    ],
+    "answer": "Pascal's Law"
+  },
+  {
+    "id": "mech_fm_37",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Center of Pressure?",
+    "options": [
+      "Point where total pressure force acts",
+      "None",
+      "Surface boundary",
+      "Center of gravity strictly"
+    ],
+    "answer": "Point where total pressure force acts"
+  },
+  {
+    "id": "mech_fm_38",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Streamline?",
+    "options": [
+      "A physical wire strictly",
+      "A pipe strictly",
+      "None",
+      "Imaginary curve whose tangent gives velocity direction"
+    ],
+    "answer": "Imaginary curve whose tangent gives velocity direction"
+  },
+  {
+    "id": "mech_fm_39",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Specific Volume?",
+    "options": [
+      "Mass / Vol strictly",
+      "None",
+      "Volume / Mass",
+      "Total volume strictly"
+    ],
+    "answer": "Volume / Mass"
+  },
+  {
+    "id": "mech_fm_40",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Intermediate",
+    "question": "Ideal fluid has?",
+    "options": [
+      "High friction strictly",
+      "None",
+      "Dark color strictly",
+      "Zero viscosity and incompressibility"
+    ],
+    "answer": "Zero viscosity and incompressibility"
+  },
+  {
+    "id": "mech_fm_41",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Mach Number?",
+    "options": [
+      "Fluid weight strictly",
+      "Fluid velocity / Speed of sound",
+      "Gear ratio strictly",
+      "None"
+    ],
+    "answer": "Fluid velocity / Speed of sound"
+  },
+  {
+    "id": "mech_fm_42",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Supersonic flow?",
+    "options": [
+      "Mach < 1",
+      "Mach = 1 strictly",
+      "Mach number > 1",
+      "None"
+    ],
+    "answer": "Mach number > 1"
+  },
+  {
+    "id": "mech_fm_43",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "What is a 'Vortex'?",
+    "options": [
+      "Rotating motion of fluid",
+      "Fluid at rest strictly",
+      "None",
+      "A bubble strictly"
+    ],
+    "answer": "Rotating motion of fluid"
+  },
+  {
+    "id": "mech_fm_44",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Specific speed of pump?",
+    "options": [
+      "Refers to pump performance for head/flow",
+      "Weight strictly",
+      "Speed of motor strictly",
+      "None"
+    ],
+    "answer": "Refers to pump performance for head/flow"
+  },
+  {
+    "id": "mech_fm_45",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Hydraulic Gradient Line' (HGL)?",
+    "options": [
+      "Total energy strictly",
+      "None",
+      "Sum of pressure and datum heads",
+      "Speed of sound strictly"
+    ],
+    "answer": "Sum of pressure and datum heads"
+  },
+  {
+    "id": "mech_fm_46",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Is honey more viscous than water?",
+    "options": [
+      "Same",
+      "None",
+      "No",
+      "Yes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "mech_fm_47",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "What is Gauge Pressure?",
+    "options": [
+      "User pressure strictly",
+      "Pressure relative to atmospheric",
+      "Absolute zero strictly",
+      "None"
+    ],
+    "answer": "Pressure relative to atmospheric"
+  },
+  {
+    "id": "mech_fm_48",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Absolute pressure = ?",
+    "options": [
+      "Gauge + Atmospheric",
+      "Gauge - Atmospheric",
+      "None",
+      "Standard 100"
+    ],
+    "answer": "Gauge + Atmospheric"
+  },
+  {
+    "id": "mech_fm_49",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Mercury used in manometers?",
+    "options": [
+      "No (Toxic)",
+      "None",
+      "Yes (High density)",
+      "Only for heat strictly"
+    ],
+    "answer": "Yes (High density)"
+  },
+  {
+    "id": "mech_fm_50",
+    "branch": "MECH",
+    "subject": "Fluid Mechanics",
+    "level": "Beginner",
+    "question": "Wait, is FM needed for aircraft?",
+    "options": [
+      "Yes (Aerodynamics is part of FM)",
+      "Only for boats",
+      "None",
+      "No strictly"
+    ],
+    "answer": "Yes (Aerodynamics is part of FM)"
+  }
+]

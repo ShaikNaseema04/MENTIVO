@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_tom_01",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "What is TOM?",
+    "options": [
+      "Building machines manually",
+      "Study of engine oil strictly",
+      "Study of relative motion and forces in machine parts",
+      "None"
+    ],
+    "answer": "Study of relative motion and forces in machine parts"
+  },
+  {
+    "id": "mech_tom_02",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "What is a Mechanism?",
+    "options": [
+      "Combination of rigid bodies for desired motion",
+      "A pile of gears strictly",
+      "None",
+      "A broken machine"
+    ],
+    "answer": "Combination of rigid bodies for desired motion"
+  },
+  {
+    "id": "mech_tom_03",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Kinematic Link?",
+    "options": [
+      "None",
+      "A metal wire strictly",
+      "A software link",
+      "Each part of machine having relative motion"
+    ],
+    "answer": "Each part of machine having relative motion"
+  },
+  {
+    "id": "mech_tom_04",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Kinematic Pair?",
+    "options": [
+      "Two links in contact having relative motion",
+      "Two engines strictly",
+      "None",
+      "Two gears only"
+    ],
+    "answer": "Two links in contact having relative motion"
+  },
+  {
+    "id": "mech_tom_05",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Lower Pair contact?",
+    "options": [
+      "Line contact",
+      "Point contact",
+      "None",
+      "Surface contact"
+    ],
+    "answer": "Surface contact"
+  },
+  {
+    "id": "mech_tom_06",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Higher Pair contact?",
+    "options": [
+      "Surface contact strictly",
+      "Point or Line contact",
+      "None",
+      "Circular strictly"
+    ],
+    "answer": "Point or Line contact"
+  },
+  {
+    "id": "mech_tom_07",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "What is a Machine?",
+    "options": [
+      "None",
+      "A toy strictly",
+      "Mechanism that converts energy to work",
+      "A pile of iron strictly"
+    ],
+    "answer": "Mechanism that converts energy to work"
+  },
+  {
+    "id": "mech_tom_08",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Degree of Freedom (DOF)?",
+    "options": [
+      "Number of links strictly",
+      "None",
+      "Speed of machine",
+      "Number of independent coordinates to describe position"
+    ],
+    "answer": "Number of independent coordinates to describe position"
+  },
+  {
+    "id": "mech_tom_09",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Grubler's Criterion?",
+    "options": [
+      "None",
+      "F = 3(n-1) - 2j - h for planar mechanisms",
+      "Work = P*V",
+      "F = ma strictly"
+    ],
+    "answer": "F = 3(n-1) - 2j - h for planar mechanisms"
+  },
+  {
+    "id": "mech_tom_10",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "What is a Kinematic Chain?",
+    "options": [
+      "None",
+      "A gold chain strictly",
+      "A bicycle chain strictly",
+      "Closed loop of links with relative motion"
+    ],
+    "answer": "Closed loop of links with relative motion"
+  },
+  {
+    "id": "mech_tom_11",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Inversion of Mechanism?",
+    "options": [
+      "Deleting links",
+      "Flipping the machine",
+      "Fixing different links to get different motions",
+      "None"
+    ],
+    "answer": "Fixing different links to get different motions"
+  },
+  {
+    "id": "mech_tom_12",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Classic 4-bar mechanism?",
+    "options": [
+      "Four gears strictly",
+      "None",
+      "Four links and four joints",
+      "Four wheels strictly"
+    ],
+    "answer": "Four links and four joints"
+  },
+  {
+    "id": "mech_tom_13",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Grashof's Law?",
+    "options": [
+      "S+L <= P+Q for continuous relative motion",
+      "Force is zero",
+      "None",
+      "Speed is constant strictly"
+    ],
+    "answer": "S+L <= P+Q for continuous relative motion"
+  },
+  {
+    "id": "mech_tom_14",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Explain 'Instantaneous Center' (IC)?",
+    "options": [
+      "None",
+      "Point about which body is in pure rotation at that instant",
+      "A power source",
+      "Center of machine strictly"
+    ],
+    "answer": "Point about which body is in pure rotation at that instant"
+  },
+  {
+    "id": "mech_tom_15",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Kennedy's Theorem?",
+    "options": [
+      "All ICs at origin",
+      "Four links ICs form square",
+      "Three links ICs lie on a straight line",
+      "None"
+    ],
+    "answer": "Three links ICs lie on a straight line"
+  },
+  {
+    "id": "mech_tom_16",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Coriolis Acceleration'?",
+    "options": [
+      "Speed of light strictly",
+      "Acceleration due to rotation of coordinate system",
+      "None",
+      "Gravity strictly"
+    ],
+    "answer": "Acceleration due to rotation of coordinate system"
+  },
+  {
+    "id": "mech_tom_17",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Slider-Crank mechanism?",
+    "options": [
+      "None",
+      "A door hinge strictly",
+      "Converts rotary to reciprocating motion (Engine)",
+      "Only for fans strictly"
+    ],
+    "answer": "Converts rotary to reciprocating motion (Engine)"
+  },
+  {
+    "id": "mech_tom_18",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Pantograph used for?",
+    "options": [
+      "Writing code strictly",
+      "Copying or scaling paths/drawings",
+      "None",
+      "Measuring temp"
+    ],
+    "answer": "Copying or scaling paths/drawings"
+  },
+  {
+    "id": "mech_tom_19",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Hooke's Joint'?",
+    "options": [
+      "None",
+      "Universal joint for non-parallel shafts",
+      "A tool to cut iron",
+      "A type of bridge strictly"
+    ],
+    "answer": "Universal joint for non-parallel shafts"
+  },
+  {
+    "id": "mech_tom_20",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "A Cam and Follower?",
+    "options": [
+      "Mechanism for complex prescribed motion",
+      "A belt drive strictly",
+      "None",
+      "Two gears strictly"
+    ],
+    "answer": "Mechanism for complex prescribed motion"
+  },
+  {
+    "id": "mech_tom_21",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Pressure Angle in Cams?",
+    "options": [
+      "Angle of rotation strictly",
+      "None",
+      "Angle between follower motion and normal to cam profile",
+      "Angle of oil strictly"
+    ],
+    "answer": "Angle between follower motion and normal to cam profile"
+  },
+  {
+    "id": "mech_tom_22",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Wait, what is 'Base Circle' (Cam)?",
+    "options": [
+      "The largest part strictly",
+      "Outer boundary strictly",
+      "None",
+      "Smallest circle centered on cam shaft"
+    ],
+    "answer": "Smallest circle centered on cam shaft"
+  },
+  {
+    "id": "mech_tom_23",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Explain 'Law of Gearing'?",
+    "options": [
+      "Common normal at contact always passes through pitch point",
+      "Gears must turn fast strictly",
+      "Gears must be metal",
+      "None"
+    ],
+    "answer": "Common normal at contact always passes through pitch point"
+  },
+  {
+    "id": "mech_tom_24",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Involute profile feature?",
+    "options": [
+      "None",
+      "Variable speed strictly",
+      "Pressure angle remains constant during engagement",
+      "Better looks"
+    ],
+    "answer": "Pressure angle remains constant during engagement"
+  },
+  {
+    "id": "mech_tom_25",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Interference in gears?",
+    "options": [
+      "When tip of one gear digs into flank of another",
+      "Noise strictly",
+      "Signals crossing strictly",
+      "None"
+    ],
+    "answer": "When tip of one gear digs into flank of another"
+  },
+  {
+    "id": "mech_tom_26",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Epicyclic Gear Train?",
+    "options": [
+      "One gear axis rotates about another",
+      "Fixed axis strictly",
+      "Only 2 gears strictly",
+      "None"
+    ],
+    "answer": "One gear axis rotates about another"
+  },
+  {
+    "id": "mech_tom_27",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Explain 'Differential Gear'?",
+    "options": [
+      "A gear to subtract numbers strictly",
+      "Allows car wheels to rotate at different speeds during turn",
+      "None",
+      "A broken gear"
+    ],
+    "answer": "Allows car wheels to rotate at different speeds during turn"
+  },
+  {
+    "id": "mech_tom_28",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Flywheel purpose?",
+    "options": [
+      "Cools engine",
+      "Stores energy to smooth out speed fluctuations",
+      "Generates electricity strictly",
+      "None"
+    ],
+    "answer": "Stores energy to smooth out speed fluctuations"
+  },
+  {
+    "id": "mech_tom_29",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Governor purpose?",
+    "options": [
+      "Starts engine strictly",
+      "None",
+      "Security tool strictly",
+      "Regulates mean speed by adjusting fuel supply"
+    ],
+    "answer": "Regulates mean speed by adjusting fuel supply"
+  },
+  {
+    "id": "mech_tom_30",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Wait, what is 'Balancing' in machines?",
+    "options": [
+      "None",
+      "Eliminating or reducing inertia forces/couples",
+      "Fixing gears",
+      "Weight measurement strictly"
+    ],
+    "answer": "Eliminating or reducing inertia forces/couples"
+  },
+  {
+    "id": "mech_tom_31",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Which is a power transmission mode?",
+    "options": [
+      "None",
+      "Radio waves strictly",
+      "Only wires strictly",
+      "Belts, Gears, Chains"
+    ],
+    "answer": "Belts, Gears, Chains"
+  },
+  {
+    "id": "mech_tom_32",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Is a wheel a machine?",
+    "options": [
+      "No strictly",
+      "None",
+      "Only if motorized",
+      "Normally considered part of machine (Simple machine)"
+    ],
+    "answer": "Normally considered part of machine (Simple machine)"
+  },
+  {
+    "id": "mech_tom_33",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "What is a Crank?",
+    "options": [
+      "A static frame",
+      "A sliding link strictly",
+      "None",
+      "Link that makes a complete rotation"
+    ],
+    "answer": "Link that makes a complete rotation"
+  },
+  {
+    "id": "mech_tom_34",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "What is a Frame (TOM)?",
+    "options": [
+      "A picture frame strictly",
+      "None",
+      "Fixed link in mechanism",
+      "The follower strictly"
+    ],
+    "answer": "Fixed link in mechanism"
+  },
+  {
+    "id": "mech_tom_35",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Gear Ratio?",
+    "options": [
+      "m / V strictly",
+      "1 always",
+      "None",
+      "N_driven / N_driver"
+    ],
+    "answer": "N_driven / N_driver"
+  },
+  {
+    "id": "mech_tom_36",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Slip in belts?",
+    "options": [
+      "Belt breaking strictly",
+      "Belt is too tight",
+      "Relative motion between belt and pulley",
+      "None"
+    ],
+    "answer": "Relative motion between belt and pulley"
+  },
+  {
+    "id": "mech_tom_37",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Centrifugal tension in belts?",
+    "options": [
+      "Constant always",
+      "Zero strictly",
+      "None",
+      "Depends on speed (mv2)"
+    ],
+    "answer": "Depends on speed (mv2)"
+  },
+  {
+    "id": "mech_tom_38",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Watt Governor is?",
+    "options": [
+      "Simple centrifugal governor",
+      "A digital controller strictly",
+      "None",
+      "A fuel tank strictly"
+    ],
+    "answer": "Simple centrifugal governor"
+  },
+  {
+    "id": "mech_tom_39",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Hunting' in governors?",
+    "options": [
+      "Frequent variations in speed due to oversensitivity",
+      "Getting fuel strictly",
+      "Engine crashing",
+      "None"
+    ],
+    "answer": "Frequent variations in speed due to oversensitivity"
+  },
+  {
+    "id": "mech_tom_40",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Intermediate",
+    "question": "Static Balancing?",
+    "options": [
+      "No motion strictly",
+      "Weight is zero",
+      "None",
+      "CG lies on axis of rotation"
+    ],
+    "answer": "CG lies on axis of rotation"
+  },
+  {
+    "id": "mech_tom_41",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Longitudinal Vibrations?",
+    "options": [
+      "Particles move along axis of beam/rod",
+      "None",
+      "Particles move transverse strictly",
+      "Rotating strictly"
+    ],
+    "answer": "Particles move along axis of beam/rod"
+  },
+  {
+    "id": "mech_tom_42",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Torsional Vibrations?",
+    "options": [
+      "Shaft moves up-down",
+      "Shaft bends strictly",
+      "None",
+      "Shaft twists and untwists"
+    ],
+    "answer": "Shaft twists and untwists"
+  },
+  {
+    "id": "mech_tom_43",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Damping in vibrations?",
+    "options": [
+      "Reduces amplitude of oscillations over time",
+      "None",
+      "Increases speed strictly",
+      "No effect strictly"
+    ],
+    "answer": "Reduces amplitude of oscillations over time"
+  },
+  {
+    "id": "mech_tom_44",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Critical Speed of shaft?",
+    "options": [
+      "Zero speed strictly",
+      "None",
+      "Max speed allowed strictly",
+      "Speed where natural freq matches rotation (Resonance)"
+    ],
+    "answer": "Speed where natural freq matches rotation (Resonance)"
+  },
+  {
+    "id": "mech_tom_45",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Advanced",
+    "question": "Gyroscopic Couple?",
+    "options": [
+      "Tendency of rotating body to maintain axis",
+      "None",
+      "A pair of gears strictly",
+      "Gravity effect strictly"
+    ],
+    "answer": "Tendency of rotating body to maintain axis"
+  },
+  {
+    "id": "mech_tom_46",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Which gear has non-parallel, intersecting shafts?",
+    "options": [
+      "Bevel gears",
+      "Spur gears strictly",
+      "None",
+      "Helical gears strictly"
+    ],
+    "answer": "Bevel gears"
+  },
+  {
+    "id": "mech_tom_47",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Which gear has non-parallel, non-intersecting shafts?",
+    "options": [
+      "None",
+      "Worm and Wheel",
+      "Spur gears strictly",
+      "Bevel gears strictly"
+    ],
+    "answer": "Worm and Wheel"
+  },
+  {
+    "id": "mech_tom_48",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "What is a Lever?",
+    "options": [
+      "Rigid bar capable of turning about fulcrum",
+      "A tyre strictly",
+      "A digital switch strictly",
+      "None"
+    ],
+    "answer": "Rigid bar capable of turning about fulcrum"
+  },
+  {
+    "id": "mech_tom_49",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Force in gears?",
+    "options": [
+      "None",
+      "Zero force strictly",
+      "Only Up-Down strictly",
+      "Tangential, Radial, Axial"
+    ],
+    "answer": "Tangential, Radial, Axial"
+  },
+  {
+    "id": "mech_tom_50",
+    "branch": "MECH",
+    "subject": "Theory of Machines",
+    "level": "Beginner",
+    "question": "Wait, is TOM for robots?",
+    "options": [
+      "Only for cars",
+      "None",
+      "Yes (Kinematics of robots is core TOM)",
+      "No strictly"
+    ],
+    "answer": "Yes (Kinematics of robots is core TOM)"
+  }
+]

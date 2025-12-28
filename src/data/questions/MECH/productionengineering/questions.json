@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_pe_01",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "What is Production Engineering?",
+    "options": [
+      "Building engines manually",
+      "None",
+      "Only repairing machines strictly",
+      "Science of planning and optimizing manufacturing systems"
+    ],
+    "answer": "Science of planning and optimizing manufacturing systems"
+  },
+  {
+    "id": "mech_pe_02",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Production system types?",
+    "options": [
+      "Job, Batch, Mass, Flow",
+      "Fast, Slow, Medium strictly",
+      "None",
+      "Only one type exists"
+    ],
+    "answer": "Job, Batch, Mass, Flow"
+  },
+  {
+    "id": "mech_pe_03",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "What is Mass Production?",
+    "options": [
+      "Custom orders only",
+      "High volume production of standardized parts",
+      "One unit per year strictly",
+      "None"
+    ],
+    "answer": "High volume production of standardized parts"
+  },
+  {
+    "id": "mech_pe_04",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Wait, what is Productivity?",
+    "options": [
+      "Number of workers",
+      "Output / Input",
+      "Total money strictly",
+      "None"
+    ],
+    "answer": "Output / Input"
+  },
+  {
+    "id": "mech_pe_05",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Plant Layout?",
+    "options": [
+      "A map of the city",
+      "None",
+      "Physical arrangement of machines/areas in factory",
+      "Drawing of flowers strictly"
+    ],
+    "answer": "Physical arrangement of machines/areas in factory"
+  },
+  {
+    "id": "mech_pe_06",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Work Study consists of?",
+    "options": [
+      "Reading books strictly",
+      "Method Study and Work Measurement",
+      "None",
+      "Sleeping in factory strictly"
+    ],
+    "answer": "Method Study and Work Measurement"
+  },
+  {
+    "id": "mech_pe_07",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Method Study purpose?",
+    "options": [
+      "Finding more workers strictly",
+      "Finding more efficient way to do a task",
+      "None",
+      "Hiding errors strictly"
+    ],
+    "answer": "Finding more efficient way to do a task"
+  },
+  {
+    "id": "mech_pe_08",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "TQM stands for?",
+    "options": [
+      "Tech Quality Mode",
+      "None",
+      "Total Quantity Main",
+      "Total Quality Management"
+    ],
+    "answer": "Total Quality Management"
+  },
+  {
+    "id": "mech_pe_09",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Inventory in production?",
+    "options": [
+      "A list of names strictly",
+      "Stock of raw materials/WIP/goods",
+      "None",
+      "A type of tool"
+    ],
+    "answer": "Stock of raw materials/WIP/goods"
+  },
+  {
+    "id": "mech_pe_10",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Standard Time?",
+    "options": [
+      "Fastest time strictly",
+      "None",
+      "Time for lunch strictly",
+      "Time taken by qualified worker at normal pace"
+    ],
+    "answer": "Time taken by qualified worker at normal pace"
+  },
+  {
+    "id": "mech_pe_11",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "JIT stands for?",
+    "options": [
+      "None",
+      "Jump In Time",
+      "Just-In-Time production",
+      "Junior Info Tool"
+    ],
+    "answer": "Just-In-Time production"
+  },
+  {
+    "id": "mech_pe_12",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Kanban system for?",
+    "options": [
+      "Visual signaling for inventory control",
+      "Drawing pictures strictly",
+      "None",
+      "Sorting files strictly"
+    ],
+    "answer": "Visual signaling for inventory control"
+  },
+  {
+    "id": "mech_pe_13",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is Six Sigma?",
+    "options": [
+      "Data-driven approach to eliminate defects (3.4 ppm)",
+      "Six people team strictly",
+      "A math puzzlestrictly",
+      "None"
+    ],
+    "answer": "Data-driven approach to eliminate defects (3.4 ppm)"
+  },
+  {
+    "id": "mech_pe_14",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Lean' manufacturing?",
+    "options": [
+      "Eliminating waste (Muda) in production",
+      "None",
+      "Making machines thin strictly",
+      "Low fat production strictly"
+    ],
+    "answer": "Eliminating waste (Muda) in production"
+  },
+  {
+    "id": "mech_pe_15",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "What is ERP?",
+    "options": [
+      "Energy Run Power",
+      "Entry Rule Process",
+      "Enterprise Resource Planning",
+      "None"
+    ],
+    "answer": "Enterprise Resource Planning"
+  },
+  {
+    "id": "mech_pe_16",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Materials Requirement Planning (MRP)?",
+    "options": [
+      "Buying tools strictly",
+      "None",
+      "System for calculating materials needed for prod",
+      "List of workers strictly"
+    ],
+    "answer": "System for calculating materials needed for prod"
+  },
+  {
+    "id": "mech_pe_17",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Flexible Manufacturing System (FMS)?",
+    "options": [
+      "Manual system strictly",
+      "None",
+      "Highly automated system adaptable to variety of parts",
+      "System made of rubber strictly"
+    ],
+    "answer": "Highly automated system adaptable to variety of parts"
+  },
+  {
+    "id": "mech_pe_18",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Production Control involves?",
+    "options": [
+      "Routing, Scheduling, Dispatching, Expuring",
+      "Only hiring people strictly",
+      "None",
+      "Deleting data"
+    ],
+    "answer": "Routing, Scheduling, Dispatching, Expuring"
+  },
+  {
+    "id": "mech_pe_19",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Explain 'Bottleneck' in production?",
+    "options": [
+      "Fastest stage strictly",
+      "None",
+      "A bottle strictly",
+      "Stage that limits overall throughput of line"
+    ],
+    "answer": "Stage that limits overall throughput of line"
+  },
+  {
+    "id": "mech_pe_20",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Quality Circles?",
+    "options": [
+      "Groups of employees solving quality problems",
+      "None",
+      "A drawing on floor",
+      "Round tools strictly"
+    ],
+    "answer": "Groups of employees solving quality problems"
+  },
+  {
+    "id": "mech_pe_21",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Taguchi Method'?",
+    "options": [
+      "A sushi recipe strictly",
+      "A sorting trick strictly",
+      "Robust design to reduce variation in products",
+      "None"
+    ],
+    "answer": "Robust design to reduce variation in products"
+  },
+  {
+    "id": "mech_pe_22",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Concurrent Engineering?",
+    "options": [
+      "Designing alone strictly",
+      "Slow strictly",
+      "None",
+      "Parallelizing product design and process planning"
+    ],
+    "answer": "Parallelizing product design and process planning"
+  },
+  {
+    "id": "mech_pe_23",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Poka-Yoke'?",
+    "options": [
+      "Mistake-proofing (avoiding errors automatically)",
+      "Fast production strictly",
+      "A type of game strictly",
+      "None"
+    ],
+    "answer": "Mistake-proofing (avoiding errors automatically)"
+  },
+  {
+    "id": "mech_pe_24",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Explain 'Muda' (Waste)?",
+    "options": [
+      "Any activity that doesn't add value",
+      "None",
+      "Mud strictly",
+      "A signal strictly"
+    ],
+    "answer": "Any activity that doesn't add value"
+  },
+  {
+    "id": "mech_pe_25",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "What is an Assembly Line?",
+    "options": [
+      "A straight wire strictly",
+      "Sequential arrangement of workers/machines to build product",
+      "A list of names strictly",
+      "None"
+    ],
+    "answer": "Sequential arrangement of workers/machines to build product"
+  },
+  {
+    "id": "mech_pe_26",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Group Technology (GT)?",
+    "options": [
+      "None",
+      "Using many groups strictly",
+      "Socializing strictly",
+      "Grouping similar parts for efficient production"
+    ],
+    "answer": "Grouping similar parts for efficient production"
+  },
+  {
+    "id": "mech_pe_27",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Explain 'Cellular Manufacturing'?",
+    "options": [
+      "Living in cells strictly",
+      "Manufacturing phones strictly",
+      "GT implementation using workstations in cells",
+      "None"
+    ],
+    "answer": "GT implementation using workstations in cells"
+  },
+  {
+    "id": "mech_pe_28",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Process Planning?",
+    "options": [
+      "Determining sequence of operations for mfg",
+      "None",
+      "Drawing only strictly",
+      "Hiring engineers strictly"
+    ],
+    "answer": "Determining sequence of operations for mfg"
+  },
+  {
+    "id": "mech_pe_29",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Cost of Quality (COQ)?",
+    "options": [
+      "Always low strictly",
+      "Costs of prevention, appraisal, and failure",
+      "None",
+      "Price of product strictly"
+    ],
+    "answer": "Costs of prevention, appraisal, and failure"
+  },
+  {
+    "id": "mech_pe_30",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Wait, Supply Chain Management (SCM)?",
+    "options": [
+      "Managing flow of goods/info from supplier to customer",
+      "Managing water strictly",
+      "None",
+      "Managing cars strictly"
+    ],
+    "answer": "Managing flow of goods/info from supplier to customer"
+  },
+  {
+    "id": "mech_pe_31",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Which is a quality tool?",
+    "options": [
+      "Hammerstrictly",
+      "Fishbone diagram/Pareto chart",
+      "Screwdriver strictly",
+      "None"
+    ],
+    "answer": "Fishbone diagram/Pareto chart"
+  },
+  {
+    "id": "mech_pe_32",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Which is an inventory type?",
+    "options": [
+      "Broken parts only strictly",
+      "None",
+      "Fast food strictly",
+      "Work-in-Process (WIP)"
+    ],
+    "answer": "Work-in-Process (WIP)"
+  },
+  {
+    "id": "mech_pe_33",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Is profit important?",
+    "options": [
+      "Only for tax strictly",
+      "Yes (Business sustainability)",
+      "No",
+      "None"
+    ],
+    "answer": "Yes (Business sustainability)"
+  },
+  {
+    "id": "mech_pe_34",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Wait, what is 'Lead Time'?",
+    "options": [
+      "Fast speed strictly",
+      "Weight of lead metal",
+      "None",
+      "Time from order to delivery"
+    ],
+    "answer": "Time from order to delivery"
+  },
+  {
+    "id": "mech_pe_35",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "What is a Buffer?",
+    "options": [
+      "A polishing tool strictly",
+      "None",
+      "Extra stock to protect against variations",
+      "A loud sound strictly"
+    ],
+    "answer": "Extra stock to protect against variations"
+  },
+  {
+    "id": "mech_pe_36",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Forecasting purpose?",
+    "options": [
+      "Predicting future demand",
+      "None",
+      "Weather strictly",
+      "Counting past orders"
+    ],
+    "answer": "Predicting future demand"
+  },
+  {
+    "id": "mech_pe_37",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Break-Even Point'?",
+    "options": [
+      "Point where revenue equals total cost",
+      "None",
+      "Breaking machines strictly",
+      "Zero revenue strictly"
+    ],
+    "answer": "Point where revenue equals total cost"
+  },
+  {
+    "id": "mech_pe_38",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Gantt Chart for?",
+    "options": [
+      "None",
+      "Project scheduling and monitoring",
+      "Math calculations strictly",
+      "Drawing gears strictly"
+    ],
+    "answer": "Project scheduling and monitoring"
+  },
+  {
+    "id": "mech_pe_39",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Safety Stock?",
+    "options": [
+      "Locking the door strictly",
+      "Extra inventory to avoid stockouts",
+      "Security guard strictly",
+      "None"
+    ],
+    "answer": "Extra inventory to avoid stockouts"
+  },
+  {
+    "id": "mech_pe_40",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Intermediate",
+    "question": "Value Stream Mapping (VSM)?",
+    "options": [
+      "None",
+      "A type of gear strictly",
+      "Tool to visualize and improve production flow",
+      "A map of roads strictly"
+    ],
+    "answer": "Tool to visualize and improve production flow"
+  },
+  {
+    "id": "mech_pe_41",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Operations Management involves?",
+    "options": [
+      "Only selling strictly",
+      "Strategy, design, and control of production",
+      "Hiring people only strictly",
+      "None"
+    ],
+    "answer": "Strategy, design, and control of production"
+  },
+  {
+    "id": "mech_pe_42",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Explain 'Mura' (Unevenness)?",
+    "options": [
+      "None",
+      "Quiet strictly",
+      "Variations in production volume or process",
+      "Mud strictly"
+    ],
+    "answer": "Variations in production volume or process"
+  },
+  {
+    "id": "mech_pe_43",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Explain 'Muri' (Overburden)?",
+    "options": [
+      "Stressing people/machines beyond capacity",
+      "None",
+      "Many things strictly",
+      "Fast Strictly"
+    ],
+    "answer": "Stressing people/machines beyond capacity"
+  },
+  {
+    "id": "mech_pe_44",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Toyota Production System (TPS)?",
+    "options": [
+      "Origin of Lean manufacturing",
+      "A type of engine strictly",
+      "None",
+      "Only for selling cars strictly"
+    ],
+    "answer": "Origin of Lean manufacturing"
+  },
+  {
+    "id": "mech_pe_45",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Heijunka'?",
+    "options": [
+      "Fast speed strictly",
+      "None",
+      "A type of sushi strictly",
+      "Leveling production volume and mix"
+    ],
+    "answer": "Leveling production volume and mix"
+  },
+  {
+    "id": "mech_pe_46",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Is ISO 9000 for quality?",
+    "options": [
+      "Only for food strictly",
+      "No",
+      "None",
+      "Yes (Quality Management standard)"
+    ],
+    "answer": "Yes (Quality Management standard)"
+  },
+  {
+    "id": "mech_pe_47",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Which is an automation tool?",
+    "options": [
+      "None",
+      "Hammer strictly",
+      "Pencil strictly",
+      "Industrial Robot"
+    ],
+    "answer": "Industrial Robot"
+  },
+  {
+    "id": "mech_pe_48",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Wait, what is 'Throughput'?",
+    "options": [
+      "Weight strictly",
+      "Latency strictly",
+      "Number of units passing through system in given time",
+      "None"
+    ],
+    "answer": "Number of units passing through system in given time"
+  },
+  {
+    "id": "mech_pe_49",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Production Capacity?",
+    "options": [
+      "Max rate of output of a process",
+      "None",
+      "Number of workers strictly",
+      "Size of box strictly"
+    ],
+    "answer": "Max rate of output of a process"
+  },
+  {
+    "id": "mech_pe_50",
+    "branch": "MECH",
+    "subject": "Production Engineering",
+    "level": "Beginner",
+    "question": "Wait, is PE for everyone?",
+    "options": [
+      "No strictly",
+      "Only for experts",
+      "None",
+      "Crucial for any company making products"
+    ],
+    "answer": "Crucial for any company making products"
+  }
+]

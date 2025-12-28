@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_cs_01",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "What is modulation?",
+    "options": [
+      "None",
+      "Improving sound quality strictly",
+      "Changing frequency only",
+      "Process of varying a carrier signal to transmit info"
+    ],
+    "answer": "Process of varying a carrier signal to transmit info"
+  },
+  {
+    "id": "ece_cs_02",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "AM stands for?",
+    "options": [
+      "Amplitude Modulation",
+      "None",
+      "Active Mode",
+      "Audio Mix"
+    ],
+    "answer": "Amplitude Modulation"
+  },
+  {
+    "id": "ece_cs_03",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "FM stands for?",
+    "options": [
+      "Frequency Modulation",
+      "None",
+      "Fast Message",
+      "Fine Mode"
+    ],
+    "answer": "Frequency Modulation"
+  },
+  {
+    "id": "ece_cs_04",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "What is noise?",
+    "options": [
+      "Unwanted signal interfering with message",
+      "A type of wire",
+      "None",
+      "Loud music strictly"
+    ],
+    "answer": "Unwanted signal interfering with message"
+  },
+  {
+    "id": "ece_cs_05",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Transmitter purpose?",
+    "options": [
+      "Filter power",
+      "None",
+      "Source and process info for channel",
+      "Receive data"
+    ],
+    "answer": "Source and process info for channel"
+  },
+  {
+    "id": "ece_cs_06",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Receiver purpose?",
+    "options": [
+      "Storage",
+      "Extract message from channel",
+      "None",
+      "Send data"
+    ],
+    "answer": "Extract message from channel"
+  },
+  {
+    "id": "ece_cs_07",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Radio waves travel at?",
+    "options": [
+      "None",
+      "1000m/s",
+      "Speed of sound",
+      "Speed of light"
+    ],
+    "answer": "Speed of light"
+  },
+  {
+    "id": "ece_cs_08",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Wait, what is bandwidth?",
+    "options": [
+      "Cable thickness",
+      "None",
+      "Range of frequencies",
+      "Speed of bits strictly"
+    ],
+    "answer": "Range of frequencies"
+  },
+  {
+    "id": "ece_cs_09",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Is fiber optic fast?",
+    "options": [
+      "No",
+      "Yes (using light)",
+      "None",
+      "Slow as copper"
+    ],
+    "answer": "Yes (using light)"
+  },
+  {
+    "id": "ece_cs_10",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Antenna length depends on?",
+    "options": [
+      "None",
+      "Color",
+      "Manufacturer choice",
+      "Wavelength of signal"
+    ],
+    "answer": "Wavelength of signal"
+  },
+  {
+    "id": "ece_cs_11",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "What is ASK?",
+    "options": [
+      "All Stop Key",
+      "None",
+      "Active Signal Key",
+      "Amplitude Shift Keying"
+    ],
+    "answer": "Amplitude Shift Keying"
+  },
+  {
+    "id": "ece_cs_12",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "What is FSK?",
+    "options": [
+      "Fixed Sum Key",
+      "None",
+      "Frequency Shift Keying",
+      "Fast Side Key"
+    ],
+    "answer": "Frequency Shift Keying"
+  },
+  {
+    "id": "ece_cs_13",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "What is PSK?",
+    "options": [
+      "Power Signal Key",
+      "None",
+      "Phase Shift Keying",
+      "Public Site Key"
+    ],
+    "answer": "Phase Shift Keying"
+  },
+  {
+    "id": "ece_cs_14",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Nyquist rate formula?",
+    "options": [
+      "fs = 2fm",
+      "fs = fm/2",
+      "None",
+      "fs = fm"
+    ],
+    "answer": "fs = 2fm"
+  },
+  {
+    "id": "ece_cs_15",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "PAM stands for?",
+    "options": [
+      "Phase Active Mode",
+      "Pulse Amplitude Modulation",
+      "Power Analog Main",
+      "None"
+    ],
+    "answer": "Pulse Amplitude Modulation"
+  },
+  {
+    "id": "ece_cs_16",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "PCM process order?",
+    "options": [
+      "None",
+      "Coding, Sampling, Q",
+      "Random order",
+      "Sampling, Quantizing, Coding"
+    ],
+    "answer": "Sampling, Quantizing, Coding"
+  },
+  {
+    "id": "ece_cs_17",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Signal to Noise Ratio (SNR)?",
+    "options": [
+      "P_noise / P_signal",
+      "P_signal / P_noise",
+      "None",
+      "Sum of power"
+    ],
+    "answer": "P_signal / P_noise"
+  },
+  {
+    "id": "ece_cs_18",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Wait, TDM means?",
+    "options": [
+      "Time Division Multiplexing",
+      "Total Data Main",
+      "None",
+      "Tech Digital Mix"
+    ],
+    "answer": "Time Division Multiplexing"
+  },
+  {
+    "id": "ece_cs_19",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "FDM means?",
+    "options": [
+      "Fast Data Main",
+      "File Digital Management",
+      "None",
+      "Frequency Division Multiplexing"
+    ],
+    "answer": "Frequency Division Multiplexing"
+  },
+  {
+    "id": "ece_cs_20",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Superheterodyne IF freq (standard)?",
+    "options": [
+      "455 kHz (for AM)",
+      "1 MHz",
+      "None",
+      "100 MHz"
+    ],
+    "answer": "455 kHz (for AM)"
+  },
+  {
+    "id": "ece_cs_21",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Shannon's Capacity C = ?",
+    "options": [
+      "B log2(1 + S/N)",
+      "None",
+      "B * S/N",
+      "B + S/N"
+    ],
+    "answer": "B log2(1 + S/N)"
+  },
+  {
+    "id": "ece_cs_22",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "M-ary modulation?",
+    "options": [
+      "Using more than 2 levels/phases to transmit",
+      "None",
+      "Only 2 levels strictly",
+      "Analog strictly"
+    ],
+    "answer": "Using more than 2 levels/phases to transmit"
+  },
+  {
+    "id": "ece_cs_23",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "QAM uses vary in?",
+    "options": [
+      "None",
+      "Only frequency",
+      "Amplitude and Phase",
+      "Only amplitude"
+    ],
+    "answer": "Amplitude and Phase"
+  },
+  {
+    "id": "ece_cs_24",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "CDMA uses?",
+    "options": [
+      "Frequency channels strictly",
+      "None",
+      "Time slots strictly",
+      "Spreading codes to separate users"
+    ],
+    "answer": "Spreading codes to separate users"
+  },
+  {
+    "id": "ece_cs_25",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Intersymbol Interference (ISI)?",
+    "options": [
+      "Frequency shift",
+      "Network noise strictly",
+      "None",
+      "Overlap of adjacent pulses in time"
+    ],
+    "answer": "Overlap of adjacent pulses in time"
+  },
+  {
+    "id": "ece_cs_26",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Eye diagram used for?",
+    "options": [
+      "Analyzing ISI and noise margin",
+      "UI design",
+      "Vision test",
+      "None"
+    ],
+    "answer": "Analyzing ISI and noise margin"
+  },
+  {
+    "id": "ece_cs_27",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Delta modulation is?",
+    "options": [
+      "None",
+      "Encoding difference between current and prev value",
+      "Fast AM",
+      "Phase shift strictly"
+    ],
+    "answer": "Encoding difference between current and prev value"
+  },
+  {
+    "id": "ece_cs_28",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Companding is?",
+    "options": [
+      "A type of filter",
+      "Adding noise",
+      "None",
+      "Compressing and Expanding dyanmic range"
+    ],
+    "answer": "Compressing and Expanding dyanmic range"
+  },
+  {
+    "id": "ece_cs_29",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Wait, Matched Filter?",
+    "options": [
+      "None",
+      "Adds noise",
+      "Maximizes output peak-signal to noise ratio",
+      "Filters dust"
+    ],
+    "answer": "Maximizes output peak-signal to noise ratio"
+  },
+  {
+    "id": "ece_cs_30",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Hamming distance?",
+    "options": [
+      "Number of differing positions in 2 codewords",
+      "Physical distance",
+      "Speed difference",
+      "None"
+    ],
+    "answer": "Number of differing positions in 2 codewords"
+  },
+  {
+    "id": "ece_cs_31",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Which wave travels farthest?",
+    "options": [
+      "Space wave strictly",
+      "Ground wave",
+      "None",
+      "Sky wave (normally)"
+    ],
+    "answer": "Sky wave (normally)"
+  },
+  {
+    "id": "ece_cs_32",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Satellite Comms frequency?",
+    "options": [
+      "KHz range",
+      "None",
+      "Hz range",
+      "GHz range"
+    ],
+    "answer": "GHz range"
+  },
+  {
+    "id": "ece_cs_33",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Cellular network?",
+    "options": [
+      "Network of wires",
+      "Network distributed over cells each with transceiver",
+      "One big tower strictly",
+      "None"
+    ],
+    "answer": "Network distributed over cells each with transceiver"
+  },
+  {
+    "id": "ece_cs_34",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "What is Handover?",
+    "options": [
+      "Giving phone to person",
+      "Ending a call",
+      "Switching user from one cell to another during call",
+      "None"
+    ],
+    "answer": "Switching user from one cell to another during call"
+  },
+  {
+    "id": "ece_cs_35",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Modem stands for?",
+    "options": [
+      "Modulator-Demodulator",
+      "Mode Main",
+      "None",
+      "Monitor Demand"
+    ],
+    "answer": "Modulator-Demodulator"
+  },
+  {
+    "id": "ece_cs_36",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Pilot signal used for?",
+    "options": [
+      "None",
+      "Increasing power",
+      "Flying planes",
+      "Synchronization/Calibration"
+    ],
+    "answer": "Synchronization/Calibration"
+  },
+  {
+    "id": "ece_cs_37",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "White noise PSD?",
+    "options": [
+      "None",
+      "Zero",
+      "Constant",
+      "Varies with f"
+    ],
+    "answer": "Constant"
+  },
+  {
+    "id": "ece_cs_38",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Multipath fading?",
+    "options": [
+      "Signal reaching receiver via multiple paths",
+      "None",
+      "Signal disappearing",
+      "One path only"
+    ],
+    "answer": "Signal reaching receiver via multiple paths"
+  },
+  {
+    "id": "ece_cs_39",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Diversity techniques?",
+    "options": [
+      "None",
+      "Reducing power",
+      "Sending same info multiple times/paths to improve reliability",
+      "Different languages"
+    ],
+    "answer": "Sending same info multiple times/paths to improve reliability"
+  },
+  {
+    "id": "ece_cs_40",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Intermediate",
+    "question": "Pre-emphasis used in?",
+    "options": [
+      "None",
+      "Digital only",
+      "FM (to improve SNR at high freq)",
+      "AM"
+    ],
+    "answer": "FM (to improve SNR at high freq)"
+  },
+  {
+    "id": "ece_cs_41",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Cyclic prefix in OFDM?",
+    "options": [
+      "Adds bits strictly",
+      "Avoids ISI and preserves orthogonality",
+      "None",
+      "Security tool"
+    ],
+    "answer": "Avoids ISI and preserves orthogonality"
+  },
+  {
+    "id": "ece_cs_42",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Explain 'MIMO' benefit?",
+    "options": [
+      "Increases throughput and reliability",
+      "Makes phone small",
+      "Uses less battery",
+      "None"
+    ],
+    "answer": "Increases throughput and reliability"
+  },
+  {
+    "id": "ece_cs_43",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Baud rate?",
+    "options": [
+      "Bits per second strictly",
+      "Hz",
+      "Symbols per second",
+      "None"
+    ],
+    "answer": "Symbols per second"
+  },
+  {
+    "id": "ece_cs_44",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Error Correction Code?",
+    "options": [
+      "A type of firewall",
+      "None",
+      "Adds redundancy to fix errors",
+      "Deletes data"
+    ],
+    "answer": "Adds redundancy to fix errors"
+  },
+  {
+    "id": "ece_cs_45",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Advanced",
+    "question": "Wait, what is 'Turbo Code'?",
+    "options": [
+      "Fast coding",
+      "None",
+      "A type of virus",
+      "High-performance error correction code"
+    ],
+    "answer": "High-performance error correction code"
+  },
+  {
+    "id": "ece_cs_46",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Is WiFi wireless?",
+    "options": [
+      "Partially",
+      "No",
+      "None",
+      "Yes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "ece_cs_47",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Bluetooth range?",
+    "options": [
+      "None",
+      "Infinite",
+      "Short (meters)",
+      "Kms"
+    ],
+    "answer": "Short (meters)"
+  },
+  {
+    "id": "ece_cs_48",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "What is 5G?",
+    "options": [
+      "5th Gen cellular network (High speed)",
+      "None",
+      "5 Gigabytes",
+      "5 Gates"
+    ],
+    "answer": "5th Gen cellular network (High speed)"
+  },
+  {
+    "id": "ece_cs_49",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "SIM card for?",
+    "options": [
+      "Storing many photos",
+      "Identifying user in network",
+      "Powering phone",
+      "None"
+    ],
+    "answer": "Identifying user in network"
+  },
+  {
+    "id": "ece_cs_50",
+    "branch": "ECE",
+    "subject": "Communication Systems",
+    "level": "Beginner",
+    "question": "Wait, is radio AM/FM?",
+    "options": [
+      "Both types used",
+      "Only AM",
+      "None",
+      "Only FM"
+    ],
+    "answer": "Both types used"
+  }
+]

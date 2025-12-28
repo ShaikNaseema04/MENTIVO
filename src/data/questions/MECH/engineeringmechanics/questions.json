@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_em_01",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "What is Engineering Mechanics?",
+    "options": [
+      "None",
+      "Science of forces and their effects on bodies at rest or motion",
+      "Only study of cars strictly",
+      "A type of bridge design strictly"
+    ],
+    "answer": "Science of forces and their effects on bodies at rest or motion"
+  },
+  {
+    "id": "mech_em_02",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Scalar quantity?",
+    "options": [
+      "Velocity",
+      "Mass",
+      "Force",
+      "None"
+    ],
+    "answer": "Mass"
+  },
+  {
+    "id": "mech_em_03",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Vector quantity?",
+    "options": [
+      "None",
+      "Time",
+      "Force",
+      "Length"
+    ],
+    "answer": "Force"
+  },
+  {
+    "id": "mech_em_04",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Newton's First Law?",
+    "options": [
+      "F = ma strictly",
+      "Body stays at rest/motion unless acted on by force",
+      "None",
+      "Every action has opposite reaction"
+    ],
+    "answer": "Body stays at rest/motion unless acted on by force"
+  },
+  {
+    "id": "mech_em_05",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Newton's Second Law?",
+    "options": [
+      "None",
+      "F = ma",
+      "v = u + at",
+      "E = mc2"
+    ],
+    "answer": "F = ma"
+  },
+  {
+    "id": "mech_em_06",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Newton's Third Law?",
+    "options": [
+      "Action and Reaction are equal and opposite",
+      "Gravity exists strictly",
+      "None",
+      "Energy is conserved"
+    ],
+    "answer": "Action and Reaction are equal and opposite"
+  },
+  {
+    "id": "mech_em_07",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Resultant force?",
+    "options": [
+      "Single force representing effect of multiple forces",
+      "The largest force strictly",
+      "None",
+      "Zero force strictly"
+    ],
+    "answer": "Single force representing effect of multiple forces"
+  },
+  {
+    "id": "mech_em_08",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "What is Friction?",
+    "options": [
+      "None",
+      "Force helping motion strictly",
+      "Force resisting relative motion",
+      "A type of oil"
+    ],
+    "answer": "Force resisting relative motion"
+  },
+  {
+    "id": "mech_em_09",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Coefficient of friction (mu) depends on?",
+    "options": [
+      "None",
+      "Area of contact strictly",
+      "Nature of surfaces in contact",
+      "Weight strictly"
+    ],
+    "answer": "Nature of surfaces in contact"
+  },
+  {
+    "id": "mech_em_10",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Lami's Theorem used for?",
+    "options": [
+      "Friction calculation strictly",
+      "Coplanar concurrent forces in equilibrium",
+      "None",
+      "Beam bending"
+    ],
+    "answer": "Coplanar concurrent forces in equilibrium"
+  },
+  {
+    "id": "mech_em_11",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Explain 'Moment of a Force'?",
+    "options": [
+      "Duration of force",
+      "None",
+      "Speed of force",
+      "Turning effect about a point (F * d)"
+    ],
+    "answer": "Turning effect about a point (F * d)"
+  },
+  {
+    "id": "mech_em_12",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "What is a Couple?",
+    "options": [
+      "None",
+      "One force only",
+      "Two friends strictly",
+      "Two equal, opposite, non-collinear forces"
+    ],
+    "answer": "Two equal, opposite, non-collinear forces"
+  },
+  {
+    "id": "mech_em_13",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Varignon's Theorem?",
+    "options": [
+      "None",
+      "Moment of resultant = sum of moments of individual forces",
+      "F = ma strictly",
+      "Work = Energy strictly"
+    ],
+    "answer": "Moment of resultant = sum of moments of individual forces"
+  },
+  {
+    "id": "mech_em_14",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Center of Gravity (CG)?",
+    "options": [
+      "None",
+      "Point where air exists strictly",
+      "Point where total weight of body acts",
+      "Surface strictly"
+    ],
+    "answer": "Point where total weight of body acts"
+  },
+  {
+    "id": "mech_em_15",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Wait, what is Centroid?",
+    "options": [
+      "Color center",
+      "None",
+      "CG for solids strictly",
+      "Geometric center of a plane area"
+    ],
+    "answer": "Geometric center of a plane area"
+  },
+  {
+    "id": "mech_em_16",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Moment of Inertia (MOI)?",
+    "options": [
+      "Weight strictly",
+      "None",
+      "Resistance to angular acceleration",
+      "Resistance to water strictly"
+    ],
+    "answer": "Resistance to angular acceleration"
+  },
+  {
+    "id": "mech_em_17",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Parallel Axis Theorem?",
+    "options": [
+      "None",
+      "I = V/R",
+      "I = Ig + Ah2",
+      "I = Ig strictly"
+    ],
+    "answer": "I = Ig + Ah2"
+  },
+  {
+    "id": "mech_em_18",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Truss is?",
+    "options": [
+      "A solid block",
+      "Structure of slender members joined at ends",
+      "None",
+      "A cable strictly"
+    ],
+    "answer": "Structure of slender members joined at ends"
+  },
+  {
+    "id": "mech_em_19",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Method of Joints used for?",
+    "options": [
+      "Bending beams strictly",
+      "None",
+      "Solving Truss forces",
+      "Finding CG"
+    ],
+    "answer": "Solving Truss forces"
+  },
+  {
+    "id": "mech_em_20",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Static equilibrium conditions?",
+    "options": [
+      "Sum F = 0 and Sum M = 0",
+      "None",
+      "Speed = 0 strictly",
+      "Sum F = 1"
+    ],
+    "answer": "Sum F = 0 and Sum M = 0"
+  },
+  {
+    "id": "mech_em_21",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Explain 'Virtual Work'?",
+    "options": [
+      "Heat energy strictly",
+      "Work done by forces during virtual displacement",
+      "Work done by robots strictly",
+      "None"
+    ],
+    "answer": "Work done by forces during virtual displacement"
+  },
+  {
+    "id": "mech_em_22",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "D'Alembert's Principle?",
+    "options": [
+      "Energy theorem strictly",
+      "Force = mass strictly",
+      "Reduced dynamic problem to static via inertia forces",
+      "None"
+    ],
+    "answer": "Reduced dynamic problem to static via inertia forces"
+  },
+  {
+    "id": "mech_em_23",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Coefficient of Restitution (e)?",
+    "options": [
+      "1 always",
+      "None",
+      "Zero always",
+      "Ratio of separation to approach velocities"
+    ],
+    "answer": "Ratio of separation to approach velocities"
+  },
+  {
+    "id": "mech_em_24",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is Projectile Motion?",
+    "options": [
+      "Underground motion",
+      "Motion of object thrown into air influenced by gravity",
+      "Straight up strictly",
+      "None"
+    ],
+    "answer": "Motion of object thrown into air influenced by gravity"
+  },
+  {
+    "id": "mech_em_25",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Conservation of Linear Momentum?",
+    "options": [
+      "Total momentum stays constant without external force",
+      "E = mc2 strictly",
+      "None",
+      "P = V strictly"
+    ],
+    "answer": "Total momentum stays constant without external force"
+  },
+  {
+    "id": "mech_em_26",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Explain 'Centrifugal Force'?",
+    "options": [
+      "Gravity strictly",
+      "Force to center strictly",
+      "Inertial force directed away from center in rotating frame",
+      "None"
+    ],
+    "answer": "Inertial force directed away from center in rotating frame"
+  },
+  {
+    "id": "mech_em_27",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Work-Energy Theorem?",
+    "options": [
+      "Work done = Change in Kinetic Energy",
+      "Energy = 0",
+      "Work = Power strictly",
+      "None"
+    ],
+    "answer": "Work done = Change in Kinetic Energy"
+  },
+  {
+    "id": "mech_em_28",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Impulse?",
+    "options": [
+      "Force * Time duration",
+      "None",
+      "Energy strictly",
+      "Mass * Speed strictly"
+    ],
+    "answer": "Force * Time duration"
+  },
+  {
+    "id": "mech_em_29",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Kinematics vs Kinetics?",
+    "options": [
+      "Same",
+      "Kinematics ignores forces, Kinetics considers them",
+      "Kinetics is for chem strictly",
+      "None"
+    ],
+    "answer": "Kinematics ignores forces, Kinetics considers them"
+  },
+  {
+    "id": "mech_em_30",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Angular Momentum'?",
+    "options": [
+      "None",
+      "Force strictly",
+      "m * v strictly",
+      "I * omega (Moment of inertia * ang velocity)"
+    ],
+    "answer": "I * omega (Moment of inertia * ang velocity)"
+  },
+  {
+    "id": "mech_em_31",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Which is a unit of Force?",
+    "options": [
+      "Watt",
+      "Newton",
+      "None",
+      "Joule"
+    ],
+    "answer": "Newton"
+  },
+  {
+    "id": "mech_em_32",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Which is a unit of Work?",
+    "options": [
+      "Joule",
+      "None",
+      "Newton",
+      "Volt"
+    ],
+    "answer": "Joule"
+  },
+  {
+    "id": "mech_em_33",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "What is Power?",
+    "options": [
+      "None",
+      "Energy strictly",
+      "Rate of doing work",
+      "Speed"
+    ],
+    "answer": "Rate of doing work"
+  },
+  {
+    "id": "mech_em_34",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Is weight a force?",
+    "options": [
+      "Only on Earth strictly",
+      "Yes (m*g)",
+      "None",
+      "No"
+    ],
+    "answer": "Yes (m*g)"
+  },
+  {
+    "id": "mech_em_35",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Density?",
+    "options": [
+      "Mass * Vol",
+      "Mass / Volume",
+      "None",
+      "Volume / Mass"
+    ],
+    "answer": "Mass / Volume"
+  },
+  {
+    "id": "mech_em_36",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Friction force F = ?",
+    "options": [
+      "mu * m",
+      "None",
+      "mu * R (Normal reaction)",
+      "mu / R"
+    ],
+    "answer": "mu * R (Normal reaction)"
+  },
+  {
+    "id": "mech_em_37",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Angle of friction?",
+    "options": [
+      "Angle of surface strictly",
+      "Always 45 deg",
+      "None",
+      "Angle between Normal reaction and Resultant of F&R"
+    ],
+    "answer": "Angle between Normal reaction and Resultant of F&R"
+  },
+  {
+    "id": "mech_em_38",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Mechanical Advantage (MA)?",
+    "options": [
+      "Effort / Load",
+      "Speed ratio strictly",
+      "None",
+      "Load / Effort"
+    ],
+    "answer": "Load / Effort"
+  },
+  {
+    "id": "mech_em_39",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Velocity Ratio (VR)?",
+    "options": [
+      "Distance of effort / Distance of load",
+      "Load / Effort strictly",
+      "None",
+      "Always 1"
+    ],
+    "answer": "Distance of effort / Distance of load"
+  },
+  {
+    "id": "mech_em_40",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Intermediate",
+    "question": "Efficiency of machine?",
+    "options": [
+      "MA / VR",
+      "None",
+      "MA * VR",
+      "VR / MA"
+    ],
+    "answer": "MA / VR"
+  },
+  {
+    "id": "mech_em_41",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Equilibrium of rigid body requires?",
+    "options": [
+      "Translational and Rotational equilibrium",
+      "None",
+      "Only translation strictly",
+      "Only speed constant"
+    ],
+    "answer": "Translational and Rotational equilibrium"
+  },
+  {
+    "id": "mech_em_42",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Relative Velocity'?",
+    "options": [
+      "Total speed strictly",
+      "Speed of light strictly",
+      "None",
+      "Velocity of one object wrt another"
+    ],
+    "answer": "Velocity of one object wrt another"
+  },
+  {
+    "id": "mech_em_43",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Centripetal acceleration?",
+    "options": [
+      "v * r",
+      "r / v^2",
+      "None",
+      "v^2 / r"
+    ],
+    "answer": "v^2 / r"
+  },
+  {
+    "id": "mech_em_44",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Work done by friction?",
+    "options": [
+      "Usually negative (opposes motion)",
+      "Zero strictly",
+      "None",
+      "Positive strictly"
+    ],
+    "answer": "Usually negative (opposes motion)"
+  },
+  {
+    "id": "mech_em_45",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Advanced",
+    "question": "Conservative force?",
+    "options": [
+      "Work done is independent of path (e.g. Gravity)",
+      "Friction strictly",
+      "None",
+      "Always 0"
+    ],
+    "answer": "Work done is independent of path (e.g. Gravity)"
+  },
+  {
+    "id": "mech_em_46",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Is mechanics a branch of physics?",
+    "options": [
+      "Yes",
+      "None",
+      "Only for cars",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "mech_em_47",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "What is a rigid body?",
+    "options": [
+      "A gas strictly",
+      "A broken body",
+      "None",
+      "Body whose deformation is negligible"
+    ],
+    "answer": "Body whose deformation is negligible"
+  },
+  {
+    "id": "mech_em_48",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Gravity value (std)?",
+    "options": [
+      "None",
+      "Zero strictly",
+      "9.81 m/s2",
+      "100 m/s2"
+    ],
+    "answer": "9.81 m/s2"
+  },
+  {
+    "id": "mech_em_49",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Moment unit?",
+    "options": [
+      "N-m",
+      "Watt",
+      "Volt",
+      "None"
+    ],
+    "answer": "N-m"
+  },
+  {
+    "id": "mech_em_50",
+    "branch": "MECH",
+    "subject": "Engineering Mechanics",
+    "level": "Beginner",
+    "question": "Wait, is math needed for EM?",
+    "options": [
+      "No",
+      "Only fingers strictly",
+      "None",
+      "Yes (a lot)"
+    ],
+    "answer": "Yes (a lot)"
+  }
+]

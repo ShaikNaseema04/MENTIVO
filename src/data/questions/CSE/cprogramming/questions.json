@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_c_01",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Who developed C?",
+    "options": [
+      "Bjarne Stroustrup",
+      "Guido van Rossum",
+      "James Gosling",
+      "Dennis Ritchie"
+    ],
+    "answer": "Dennis Ritchie"
+  },
+  {
+    "id": "cse_c_02",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Which is a valid keyword?",
+    "options": [
+      "integer",
+      "constant",
+      "volatile",
+      "val"
+    ],
+    "answer": "volatile"
+  },
+  {
+    "id": "cse_c_03",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Return type of main?",
+    "options": [
+      "char",
+      "int",
+      "None",
+      "void"
+    ],
+    "answer": "int"
+  },
+  {
+    "id": "cse_c_04",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "How to start comment?",
+    "options": [
+      "--",
+      "#",
+      "/*",
+      "//"
+    ],
+    "answer": "//"
+  },
+  {
+    "id": "cse_c_05",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Function to print?",
+    "options": [
+      "cout",
+      "scanf()",
+      "print()",
+      "printf()"
+    ],
+    "answer": "printf()"
+  },
+  {
+    "id": "cse_c_06",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Function to Read input?",
+    "options": [
+      "read()",
+      "printf()",
+      "input()",
+      "scanf()"
+    ],
+    "answer": "scanf()"
+  },
+  {
+    "id": "cse_c_07",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Size of char?",
+    "options": [
+      "8 bytes",
+      "1 byte",
+      "2 bytes",
+      "4 bytes"
+    ],
+    "answer": "1 byte"
+  },
+  {
+    "id": "cse_c_08",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Format specifier for int?",
+    "options": [
+      "%f",
+      "%d",
+      "%s",
+      "%c"
+    ],
+    "answer": "%d"
+  },
+  {
+    "id": "cse_c_09",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Is C case sensitive?",
+    "options": [
+      "Yes",
+      "No",
+      "None",
+      "Depends"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_c_10",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Header for printf?",
+    "options": [
+      "string.h",
+      "conio.h",
+      "math.h",
+      "stdio.h"
+    ],
+    "answer": "stdio.h"
+  },
+  {
+    "id": "cse_c_11",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "What is a pointer?",
+    "options": [
+      "A constant",
+      "None",
+      "Variable storing address",
+      "A loop"
+    ],
+    "answer": "Variable storing address"
+  },
+  {
+    "id": "cse_c_12",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "What is an array?",
+    "options": [
+      "Collection of same data type",
+      "Collection of different data",
+      "A structure",
+      "None"
+    ],
+    "answer": "Collection of same data type"
+  },
+  {
+    "id": "cse_c_13",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "What is a structure?",
+    "options": [
+      "A union",
+      "None",
+      "Collection of same types",
+      "User defined type with different types"
+    ],
+    "answer": "User defined type with different types"
+  },
+  {
+    "id": "cse_c_14",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "What is a union?",
+    "options": [
+      "Same memory for all members",
+      "None",
+      "A pointer",
+      "Different memory for all"
+    ],
+    "answer": "Same memory for all members"
+  },
+  {
+    "id": "cse_c_15",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Function for dynamic allocation?",
+    "options": [
+      "malloc()",
+      "alloc()",
+      "None",
+      "calc()"
+    ],
+    "answer": "malloc()"
+  },
+  {
+    "id": "cse_c_16",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Function to free memory?",
+    "options": [
+      "free()",
+      "remove()",
+      "delete()",
+      "None"
+    ],
+    "answer": "free()"
+  },
+  {
+    "id": "cse_c_17",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "What is recursion?",
+    "options": [
+      "None",
+      "Function calling itself",
+      "Looping",
+      "Inheritance"
+    ],
+    "answer": "Function calling itself"
+  },
+  {
+    "id": "cse_c_18",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Scope of local variable?",
+    "options": [
+      "None",
+      "Whole file",
+      "Whole program",
+      "Within function"
+    ],
+    "answer": "Within function"
+  },
+  {
+    "id": "cse_c_19",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "What is a macro?",
+    "options": [
+      "None",
+      "A variable",
+      "Predefined code fragment (#define)",
+      "A small function"
+    ],
+    "answer": "Predefined code fragment (#define)"
+  },
+  {
+    "id": "cse_c_20",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Difference between calloc and malloc?",
+    "options": [
+      "None",
+      "calloc initializes to zero",
+      "malloc initializes to zero",
+      "Both same"
+    ],
+    "answer": "calloc initializes to zero"
+  },
+  {
+    "id": "cse_c_21",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is a function pointer?",
+    "options": [
+      "None",
+      "Pointer storing address of function",
+      "Pointer storing int",
+      "A method"
+    ],
+    "answer": "Pointer storing address of function"
+  },
+  {
+    "id": "cse_c_22",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is void pointer?",
+    "options": [
+      "Generic pointer",
+      "None",
+      "Null pointer",
+      "Pointer to nothing"
+    ],
+    "answer": "Generic pointer"
+  },
+  {
+    "id": "cse_c_23",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is storage class?",
+    "options": [
+      "Determines scope and lifetime",
+      "None",
+      "Memory size",
+      "A data type"
+    ],
+    "answer": "Determines scope and lifetime"
+  },
+  {
+    "id": "cse_c_24",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "Explain 'static' in C?",
+    "options": [
+      "None",
+      "Retains value between calls",
+      "Global variable",
+      "Constant"
+    ],
+    "answer": "Retains value between calls"
+  },
+  {
+    "id": "cse_c_25",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is 'extern'?",
+    "options": [
+      "A constant",
+      "Declares variable from another file",
+      "Local variable",
+      "None"
+    ],
+    "answer": "Declares variable from another file"
+  },
+  {
+    "id": "cse_c_26",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is 'register' class?",
+    "options": [
+      "Stores in RAM",
+      "Disk storage",
+      "Stores variable in CPU register",
+      "None"
+    ],
+    "answer": "Stores variable in CPU register"
+  },
+  {
+    "id": "cse_c_27",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "Explain 'typedef'?",
+    "options": [
+      "Creates variables",
+      "A function",
+      "Creates alias for types",
+      "None"
+    ],
+    "answer": "Creates alias for types"
+  },
+  {
+    "id": "cse_c_28",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "Wait, what is bitfield?",
+    "options": [
+      "An array",
+      "None",
+      "Allocating specific bits for members",
+      "A type of file"
+    ],
+    "answer": "Allocating specific bits for members"
+  },
+  {
+    "id": "cse_c_29",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is inline function?",
+    "options": [
+      "A macro",
+      "Function in a line",
+      "None",
+      "Suggested to compiler to integrate at call"
+    ],
+    "answer": "Suggested to compiler to integrate at call"
+  },
+  {
+    "id": "cse_c_30",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "Standard library for strings?",
+    "options": [
+      "math.h",
+      "string.h",
+      "stdio.h",
+      "None"
+    ],
+    "answer": "string.h"
+  },
+  {
+    "id": "cse_c_31",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Which of these is a loop?",
+    "options": [
+      "while",
+      "switch",
+      "if",
+      "return"
+    ],
+    "answer": "while"
+  },
+  {
+    "id": "cse_c_32",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "How to represent 'not equal'?",
+    "options": [
+      "None",
+      "!=",
+      "><",
+      "=="
+    ],
+    "answer": "!="
+  },
+  {
+    "id": "cse_c_33",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Operator for remainder?",
+    "options": [
+      "*",
+      "-",
+      "/",
+      "%"
+    ],
+    "answer": "%"
+  },
+  {
+    "id": "cse_c_34",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "String start indicator?",
+    "options": [
+      "(",
+      "<",
+      "'",
+      "\""
+    ],
+    "answer": "\""
+  },
+  {
+    "id": "cse_c_35",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "What does 'break' do?",
+    "options": [
+      "Nothing",
+      "Restarts",
+      "Deletes",
+      "Exits loop/switch"
+    ],
+    "answer": "Exits loop/switch"
+  },
+  {
+    "id": "cse_c_36",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Array starting index?",
+    "options": [
+      "0",
+      "1",
+      "None",
+      "-1"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": "cse_c_37",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Operator to get address?",
+    "options": [
+      "&",
+      "@",
+      "None",
+      "*"
+    ],
+    "answer": "&"
+  },
+  {
+    "id": "cse_c_38",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Operator to dereference?",
+    "options": [
+      "&",
+      "->",
+      "*",
+      "None"
+    ],
+    "answer": "*"
+  },
+  {
+    "id": "cse_c_39",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Size of int?",
+    "options": [
+      "4 bytes",
+      "Depends on compiler",
+      "2 bytes",
+      "None"
+    ],
+    "answer": "Depends on compiler"
+  },
+  {
+    "id": "cse_c_40",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Intermediate",
+    "question": "Keyword for switch default?",
+    "options": [
+      "None",
+      "finally",
+      "else",
+      "default"
+    ],
+    "answer": "default"
+  },
+  {
+    "id": "cse_c_41",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "Wait, what is NULL pointer?",
+    "options": [
+      "Points to int",
+      "Points to address 0",
+      "Points to random",
+      "None"
+    ],
+    "answer": "Points to address 0"
+  },
+  {
+    "id": "cse_c_42",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is dangling pointer?",
+    "options": [
+      "Points to static",
+      "None",
+      "Points to NULL",
+      "Points to deleted memory"
+    ],
+    "answer": "Points to deleted memory"
+  },
+  {
+    "id": "cse_c_43",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "What is memory leak?",
+    "options": [
+      "Allocated memory not freed",
+      "Crashed program",
+      "File not closed",
+      "None"
+    ],
+    "answer": "Allocated memory not freed"
+  },
+  {
+    "id": "cse_c_44",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "Compiler for C?",
+    "options": [
+      "Python",
+      "JavaVM",
+      "None",
+      "GCC"
+    ],
+    "answer": "GCC"
+  },
+  {
+    "id": "cse_c_45",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Advanced",
+    "question": "Purpose of 'volatile'?",
+    "options": [
+      "Avoid compiler optimization",
+      "Speed up",
+      "None",
+      "Encryption"
+    ],
+    "answer": "Avoid compiler optimization"
+  },
+  {
+    "id": "cse_c_46",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Which of these is not a digit?",
+    "options": [
+      "5",
+      "1",
+      "A",
+      "0"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "cse_c_47",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Single line comment?",
+    "options": [
+      "--",
+      "/*",
+      "//",
+      "#"
+    ],
+    "answer": "//"
+  },
+  {
+    "id": "cse_c_48",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Relational operator?",
+    "options": [
+      "+",
+      "==",
+      "=",
+      "*"
+    ],
+    "answer": "=="
+  },
+  {
+    "id": "cse_c_49",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "Assignment operator?",
+    "options": [
+      "=",
+      "!=",
+      "==",
+      "None"
+    ],
+    "answer": "="
+  },
+  {
+    "id": "cse_c_50",
+    "branch": "CSE",
+    "subject": "C Programming",
+    "level": "Beginner",
+    "question": "End of string char?",
+    "options": [
+      "None",
+      "\\n",
+      "\\0",
+      "\\t"
+    ],
+    "answer": "\\0"
+  }
+]

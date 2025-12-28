@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_ss_01",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "What is a signal?",
+    "options": [
+      "Function of one or more variables conveying info",
+      "A hardware wire",
+      "A loud noise strictly",
+      "None"
+    ],
+    "answer": "Function of one or more variables conveying info"
+  },
+  {
+    "id": "ece_ss_02",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Continuous-time signal?",
+    "options": [
+      "Defined for all values of time",
+      "Defined only at discrete points",
+      "None",
+      "A flat line strictly"
+    ],
+    "answer": "Defined for all values of time"
+  },
+  {
+    "id": "ece_ss_03",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Discrete-time signal?",
+    "options": [
+      "Always zero",
+      "Defined for all time",
+      "Defined at distinct time points",
+      "None"
+    ],
+    "answer": "Defined at distinct time points"
+  },
+  {
+    "id": "ece_ss_04",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Periodic signal?",
+    "options": [
+      "Repeats after specific time",
+      "Always zero",
+      "None",
+      "Never repeats"
+    ],
+    "answer": "Repeats after specific time"
+  },
+  {
+    "id": "ece_ss_05",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Unit step function?",
+    "options": [
+      "1 for t >= 0, 0 otherwise",
+      "Always 1",
+      "None",
+      "Always 0"
+    ],
+    "answer": "1 for t >= 0, 0 otherwise"
+  },
+  {
+    "id": "ece_ss_06",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Unit impulse (Dirac Delta)?",
+    "options": [
+      "Always 1",
+      "None",
+      "Infinite at t=0, zero elsewhere, area=1",
+      "A constant strictly"
+    ],
+    "answer": "Infinite at t=0, zero elsewhere, area=1"
+  },
+  {
+    "id": "ece_ss_07",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "What is a system?",
+    "options": [
+      "A group of people",
+      "None",
+      "Entity processing inputs to produce outputs",
+      "A computer strictly"
+    ],
+    "answer": "Entity processing inputs to produce outputs"
+  },
+  {
+    "id": "ece_ss_08",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Deterministic signal?",
+    "options": [
+      "None",
+      "Completely described by math formula",
+      "Zero",
+      "Random"
+    ],
+    "answer": "Completely described by math formula"
+  },
+  {
+    "id": "ece_ss_09",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Random signal?",
+    "options": [
+      "Fixed",
+      "None",
+      "Zero",
+      "Unpredictable, described statistically"
+    ],
+    "answer": "Unpredictable, described statistically"
+  },
+  {
+    "id": "ece_ss_10",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Power signal average power?",
+    "options": [
+      "Finite and non-zero",
+      "None",
+      "Infinite",
+      "Zero"
+    ],
+    "answer": "Finite and non-zero"
+  },
+  {
+    "id": "ece_ss_11",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "What is LTI system?",
+    "options": [
+      "Linear Total Inversion",
+      "Linear Time-Invariant System",
+      "None",
+      "Large Tech Info"
+    ],
+    "answer": "Linear Time-Invariant System"
+  },
+  {
+    "id": "ece_ss_12",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Convolution is used for?",
+    "options": [
+      "Adding frequencies",
+      "None",
+      "Sorting signals",
+      "Finding output of LTI system"
+    ],
+    "answer": "Finding output of LTI system"
+  },
+  {
+    "id": "ece_ss_13",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Fourier Series for?",
+    "options": [
+      "Representing periodic signals as sines/cosines",
+      "Binary conversion",
+      "None",
+      "Filtering strictly"
+    ],
+    "answer": "Representing periodic signals as sines/cosines"
+  },
+  {
+    "id": "ece_ss_14",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Fourier Transform for?",
+    "options": [
+      "Linear search",
+      "None",
+      "Time delay strictly",
+      "Frequency domain representation of aperiodic signals"
+    ],
+    "answer": "Frequency domain representation of aperiodic signals"
+  },
+  {
+    "id": "ece_ss_15",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is ROC in Laplace?",
+    "options": [
+      "None",
+      "Real Object Code",
+      "Region of Convergence",
+      "Rate of Change"
+    ],
+    "answer": "Region of Convergence"
+  },
+  {
+    "id": "ece_ss_16",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Z-transform used for?",
+    "options": [
+      "Analog circuits",
+      "Power plants",
+      "None",
+      "Discrete-time systems analysis"
+    ],
+    "answer": "Discrete-time systems analysis"
+  },
+  {
+    "id": "ece_ss_17",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Sampling theorem (Nyquist)?",
+    "options": [
+      "fs = fm",
+      "None",
+      "fs >= 2fm",
+      "fs < fm"
+    ],
+    "answer": "fs >= 2fm"
+  },
+  {
+    "id": "ece_ss_18",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is Aliasing?",
+    "options": [
+      "Better sound",
+      "Distortion due to undersampling",
+      "Frequency boost",
+      "None"
+    ],
+    "answer": "Distortion due to undersampling"
+  },
+  {
+    "id": "ece_ss_19",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Impulse response is?",
+    "options": [
+      "Response to zero",
+      "Response to noise",
+      "System response to unit impulse",
+      "None"
+    ],
+    "answer": "System response to unit impulse"
+  },
+  {
+    "id": "ece_ss_20",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Causal system?",
+    "options": [
+      "None",
+      "Output depends on future",
+      "Output depends only on present/past inputs",
+      "Random output"
+    ],
+    "answer": "Output depends only on present/past inputs"
+  },
+  {
+    "id": "ece_ss_21",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Bode plot represents?",
+    "options": [
+      "Pole-zero map strictly",
+      "None",
+      "Time response strictly",
+      "Magnitude and phase vs frequency"
+    ],
+    "answer": "Magnitude and phase vs frequency"
+  },
+  {
+    "id": "ece_ss_22",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Stable LTI system poles location?",
+    "options": [
+      "On imaginary axis strictly",
+      "Right half",
+      "None",
+      "Left half of s-plane"
+    ],
+    "answer": "Left half of s-plane"
+  },
+  {
+    "id": "ece_ss_23",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Parseval's theorem relates?",
+    "options": [
+      "Energy in time and frequency domains",
+      "Voltage and current",
+      "Speed and distance",
+      "None"
+    ],
+    "answer": "Energy in time and frequency domains"
+  },
+  {
+    "id": "ece_ss_24",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Explain 'BIBO' stability?",
+    "options": [
+      "Base Input Base Output",
+      "None",
+      "Bounded Input Bounded Output",
+      "Big Input Big Output"
+    ],
+    "answer": "Bounded Input Bounded Output"
+  },
+  {
+    "id": "ece_ss_25",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "What is Hilbert Transform?",
+    "options": [
+      "None",
+      "Fast Fourier",
+      "Time scale",
+      "Used for finding analytic signals (90 deg shift)"
+    ],
+    "answer": "Used for finding analytic signals (90 deg shift)"
+  },
+  {
+    "id": "ece_ss_26",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Explain 'Matched Filter'?",
+    "options": [
+      "None",
+      "Maximizes SNR at specific time",
+      "Adds noise",
+      "Cleans data strictly"
+    ],
+    "answer": "Maximizes SNR at specific time"
+  },
+  {
+    "id": "ece_ss_27",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Group delay vs Phase delay?",
+    "options": [
+      "Random delay",
+      "Same",
+      "Group delay is rate of change of phase per freq",
+      "None"
+    ],
+    "answer": "Group delay is rate of change of phase per freq"
+  },
+  {
+    "id": "ece_ss_28",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Wait, what is 'State Space' analysis?",
+    "options": [
+      "UI design",
+      "Memory management",
+      "Describing systems with differential/difference equations in matrix",
+      "None"
+    ],
+    "answer": "Describing systems with differential/difference equations in matrix"
+  },
+  {
+    "id": "ece_ss_29",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Dirichlet conditions for?",
+    "options": [
+      "Sorting",
+      "None",
+      "Convergence of Fourier series",
+      "Power law"
+    ],
+    "answer": "Convergence of Fourier series"
+  },
+  {
+    "id": "ece_ss_30",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Discrete Fourier Transform (DFT)?",
+    "options": [
+      "Sorting",
+      "None",
+      "Frequency analysis of discrete signals",
+      "Analog analysis"
+    ],
+    "answer": "Frequency analysis of discrete signals"
+  },
+  {
+    "id": "ece_ss_31",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Even signal?",
+    "options": [
+      "None",
+      "x(t) = x(-t)",
+      "x(t) = 0",
+      "x(t) = -x(-t)"
+    ],
+    "answer": "x(t) = x(-t)"
+  },
+  {
+    "id": "ece_ss_32",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Odd signal?",
+    "options": [
+      "x(t) = -x(-t)",
+      "x(t) = 1",
+      "None",
+      "x(t) = x(-t)"
+    ],
+    "answer": "x(t) = -x(-t)"
+  },
+  {
+    "id": "ece_ss_33",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Signal Energy formula?",
+    "options": [
+      "Integral of |x(t)|^2",
+      "x(t) + 1",
+      "None",
+      "Integral of x(t)"
+    ],
+    "answer": "Integral of |x(t)|^2"
+  },
+  {
+    "id": "ece_ss_34",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Shifted signal x(t-t0) is?",
+    "options": [
+      "Reversed",
+      "Delayed version",
+      "None",
+      "Advanced version"
+    ],
+    "answer": "Delayed version"
+  },
+  {
+    "id": "ece_ss_35",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Reversed signal?",
+    "options": [
+      "x(t)/2",
+      "x(-t)",
+      "None",
+      "x(t+1)"
+    ],
+    "answer": "x(-t)"
+  },
+  {
+    "id": "ece_ss_36",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Transfer function is?",
+    "options": [
+      "Product of inputs",
+      "Laplace of output / Laplace of input",
+      "Voltage/Current strictly",
+      "None"
+    ],
+    "answer": "Laplace of output / Laplace of input"
+  },
+  {
+    "id": "ece_ss_37",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Frequency response?",
+    "options": [
+      "Steady state response to sinusoids",
+      "System error",
+      "None",
+      "Response to clicks"
+    ],
+    "answer": "Steady state response to sinusoids"
+  },
+  {
+    "id": "ece_ss_38",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Ideal low pass filter?",
+    "options": [
+      "Circular response",
+      "Rectangular freq response",
+      "None",
+      "Random response"
+    ],
+    "answer": "Rectangular freq response"
+  },
+  {
+    "id": "ece_ss_39",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Windowing technique for?",
+    "options": [
+      "None",
+      "Adding noise",
+      "FIR filter design",
+      "Speed boost"
+    ],
+    "answer": "FIR filter design"
+  },
+  {
+    "id": "ece_ss_40",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Intermediate",
+    "question": "Damping ratio relates to?",
+    "options": [
+      "Colors",
+      "None",
+      "Oscillations in system",
+      "Speed of light"
+    ],
+    "answer": "Oscillations in system"
+  },
+  {
+    "id": "ece_ss_41",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Fast Fourier Transform (FFT)?",
+    "options": [
+      "Efficient algorithm to compute DFT",
+      "None",
+      "A slow transform",
+      "A type of filter"
+    ],
+    "answer": "Efficient algorithm to compute DFT"
+  },
+  {
+    "id": "ece_ss_42",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Quantization?",
+    "options": [
+      "Mapping continuous range to discrete values",
+      "None",
+      "Changing time",
+      "Encryption"
+    ],
+    "answer": "Mapping continuous range to discrete values"
+  },
+  {
+    "id": "ece_ss_43",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "White Noise?",
+    "options": [
+      "Silence strictly",
+      "None",
+      "Red noise",
+      "Constant power spectral density across freq"
+    ],
+    "answer": "Constant power spectral density across freq"
+  },
+  {
+    "id": "ece_ss_44",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "SNR stands for?",
+    "options": [
+      "Small Net Rate",
+      "None",
+      "System Net Run",
+      "Signal-to-Noise Ratio"
+    ],
+    "answer": "Signal-to-Noise Ratio"
+  },
+  {
+    "id": "ece_ss_45",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Advanced",
+    "question": "Auto-correlation?",
+    "options": [
+      "Two signals",
+      "None",
+      "Signal with noise",
+      "Correlation of signal with itself at different times"
+    ],
+    "answer": "Correlation of signal with itself at different times"
+  },
+  {
+    "id": "ece_ss_46",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Is unit impulse finite?",
+    "options": [
+      "Depends",
+      "None",
+      "No (Infinite at t=0)",
+      "Yes"
+    ],
+    "answer": "No (Infinite at t=0)"
+  },
+  {
+    "id": "ece_ss_47",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Sum of even and odd?",
+    "options": [
+      "Always 1",
+      "None",
+      "Gives original signal strictly if decomposed",
+      "Always zero"
+    ],
+    "answer": "Gives original signal strictly if decomposed"
+  },
+  {
+    "id": "ece_ss_48",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Linear system property?",
+    "options": [
+      "Fixedness",
+      "None",
+      "Complexity",
+      "Superposition and Homogeneity"
+    ],
+    "answer": "Superposition and Homogeneity"
+  },
+  {
+    "id": "ece_ss_49",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Memoryless system?",
+    "options": [
+      "Output depends only on current input",
+      "Has buffer",
+      "None",
+      "Static bypass"
+    ],
+    "answer": "Output depends only on current input"
+  },
+  {
+    "id": "ece_ss_50",
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "level": "Beginner",
+    "question": "Time-invariant system?",
+    "options": [
+      "None",
+      "Time depends on speed",
+      "Shift in input gives same shift in output",
+      "Always fixed"
+    ],
+    "answer": "Shift in input gives same shift in output"
+  }
+]

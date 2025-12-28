@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_de_01",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "What is a binary system?",
+    "options": [
+      "Base 2 system (0 and 1)",
+      "Base 10 system",
+      "Base 16",
+      "None"
+    ],
+    "answer": "Base 2 system (0 and 1)"
+  },
+  {
+    "id": "ece_de_02",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "What is an AND gate?",
+    "options": [
+      "None",
+      "Inverter",
+      "Output 1 if any input is 1",
+      "Output 1 if all inputs are 1"
+    ],
+    "answer": "Output 1 if all inputs are 1"
+  },
+  {
+    "id": "ece_de_03",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "What is an OR gate?",
+    "options": [
+      "Output 1 if any input is 1",
+      "None",
+      "Output 1 only if all 1",
+      "Inverter"
+    ],
+    "answer": "Output 1 if any input is 1"
+  },
+  {
+    "id": "ece_de_04",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "What is a NOT gate?",
+    "options": [
+      "Inverts input",
+      "Adds inputs",
+      "Multiplies",
+      "None"
+    ],
+    "answer": "Inverts input"
+  },
+  {
+    "id": "ece_de_05",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "What is a Flip-Flop?",
+    "options": [
+      "Device storing 1 bit of data",
+      "A type of shoe",
+      "None",
+      "A resistor"
+    ],
+    "answer": "Device storing 1 bit of data"
+  },
+  {
+    "id": "ece_de_06",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "NAND is?",
+    "options": [
+      "NOT of AND",
+      "None",
+      "NOT of OR",
+      "XOR"
+    ],
+    "answer": "NOT of AND"
+  },
+  {
+    "id": "ece_de_07",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "NOR is?",
+    "options": [
+      "NOT of AND",
+      "NOT of OR",
+      "XNOR",
+      "None"
+    ],
+    "answer": "NOT of OR"
+  },
+  {
+    "id": "ece_de_08",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "XOR output for (0,0)?",
+    "options": [
+      "1",
+      "0",
+      "None",
+      "Error"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": "ece_de_09",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "XOR output for (0,1)?",
+    "options": [
+      "1",
+      "0",
+      "None",
+      "Error"
+    ],
+    "answer": "1"
+  },
+  {
+    "id": "ece_de_10",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Decimal 10 in Binary?",
+    "options": [
+      "1111",
+      "1010",
+      "None",
+      "0001"
+    ],
+    "answer": "1010"
+  },
+  {
+    "id": "ece_de_11",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "What is a Multiplexer (MUX)?",
+    "options": [
+      "None",
+      "A gate",
+      "One to many outputs",
+      "Selects one of many inputs"
+    ],
+    "answer": "Selects one of many inputs"
+  },
+  {
+    "id": "ece_de_12",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "What is a Demultiplexer (DEMUX)?",
+    "options": [
+      "Many to one",
+      "A flip flop",
+      "Takes one input and routes to one of many outputs",
+      "None"
+    ],
+    "answer": "Takes one input and routes to one of many outputs"
+  },
+  {
+    "id": "ece_de_13",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "What is a Decoder?",
+    "options": [
+      "None",
+      "Converts coded input to many outputs",
+      "A memory",
+      "Converts many to one"
+    ],
+    "answer": "Converts coded input to many outputs"
+  },
+  {
+    "id": "ece_de_14",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "What is an Encoder?",
+    "options": [
+      "None",
+      "Logic gate",
+      "Converts many inputs to coded output",
+      "Selects input"
+    ],
+    "answer": "Converts many inputs to coded output"
+  },
+  {
+    "id": "ece_de_15",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Difference between latch and flip-flop?",
+    "options": [
+      "Latch is edge",
+      "Flip-flop is edge-triggered, latch is level",
+      "None",
+      "Same"
+    ],
+    "answer": "Flip-flop is edge-triggered, latch is level"
+  },
+  {
+    "id": "ece_de_16",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "What is a counter?",
+    "options": [
+      "Sequential circuit that counts pulses",
+      "A gate",
+      "None",
+      "A person strictly"
+    ],
+    "answer": "Sequential circuit that counts pulses"
+  },
+  {
+    "id": "ece_de_17",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Register is a group of?",
+    "options": [
+      "Cables",
+      "Resistors",
+      "Flip-flops",
+      "None"
+    ],
+    "answer": "Flip-flops"
+  },
+  {
+    "id": "ece_de_18",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Wait, what is Gray code?",
+    "options": [
+      "Color code",
+      "None",
+      "Code where only one bit changes at time",
+      "ASCII"
+    ],
+    "answer": "Code where only one bit changes at time"
+  },
+  {
+    "id": "ece_de_19",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "BCD means?",
+    "options": [
+      "Binary Coded Decimal",
+      "None",
+      "Basic Code Design",
+      "Binary Code Data"
+    ],
+    "answer": "Binary Coded Decimal"
+  },
+  {
+    "id": "ece_de_20",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "De Morgan's Theorem?",
+    "options": [
+      "A AND B = A OR B",
+      "NOT(A AND B) = NOT A OR NOT B",
+      "A = B",
+      "None"
+    ],
+    "answer": "NOT(A AND B) = NOT A OR NOT B"
+  },
+  {
+    "id": "ece_de_21",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Difference between Mealy and Moore?",
+    "options": [
+      "Moore depends on input",
+      "None",
+      "Mealy depends on input and state, Moore only state",
+      "Same"
+    ],
+    "answer": "Mealy depends on input and state, Moore only state"
+  },
+  {
+    "id": "ece_de_22",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "What is a PLA?",
+    "options": [
+      "Programmable List App",
+      "Programmable Logic Array",
+      "None",
+      "Personal Logic Area"
+    ],
+    "answer": "Programmable Logic Array"
+  },
+  {
+    "id": "ece_de_23",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Explain 'Race Around Condition'?",
+    "options": [
+      "Memory leak",
+      "Car race strictly",
+      "None",
+      "Occurs in JK flip-flop when T > delay"
+    ],
+    "answer": "Occurs in JK flip-flop when T > delay"
+  },
+  {
+    "id": "ece_de_24",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Master-Slave flip-flop avoids?",
+    "options": [
+      "Heat",
+      "Race around condition",
+      "Delay strictly",
+      "None"
+    ],
+    "answer": "Race around condition"
+  },
+  {
+    "id": "ece_de_25",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "What is K-Map?",
+    "options": [
+      "None",
+      "A map of Kansas",
+      "Tool for simplifying boolean expressions",
+      "A networking tool"
+    ],
+    "answer": "Tool for simplifying boolean expressions"
+  },
+  {
+    "id": "ece_de_26",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "FPGA stands for?",
+    "options": [
+      "Fast Program Gate Area",
+      "Formal Part Gate Array",
+      "None",
+      "Field Programmable Gate Array"
+    ],
+    "answer": "Field Programmable Gate Array"
+  },
+  {
+    "id": "ece_de_27",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "VHDL is for?",
+    "options": [
+      "None",
+      "Hardware description",
+      "Designing UI",
+      "Writing web pages"
+    ],
+    "answer": "Hardware description"
+  },
+  {
+    "id": "ece_de_28",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Hazard' in digital?",
+    "options": [
+      "A bug strictly",
+      "A dangerous chemical",
+      "None",
+      "Unwanted transition due to path delays"
+    ],
+    "answer": "Unwanted transition due to path delays"
+  },
+  {
+    "id": "ece_de_29",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Magnitude Comparator compares?",
+    "options": [
+      "Two binary numbers",
+      "None",
+      "Speed",
+      "Colors"
+    ],
+    "answer": "Two binary numbers"
+  },
+  {
+    "id": "ece_de_30",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "ADC means?",
+    "options": [
+      "None",
+      "Active Data Code",
+      "Analog to Digital Converter",
+      "Auto Design Center"
+    ],
+    "answer": "Analog to Digital Converter"
+  },
+  {
+    "id": "ece_de_31",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Universal Gates?",
+    "options": [
+      "NAND and NOR",
+      "AND and OR",
+      "XOR only",
+      "None"
+    ],
+    "answer": "NAND and NOR"
+  },
+  {
+    "id": "ece_de_32",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Bit stands for?",
+    "options": [
+      "None",
+      "Big Item",
+      "Binary Digit",
+      "Basic Info Tier"
+    ],
+    "answer": "Binary Digit"
+  },
+  {
+    "id": "ece_de_33",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "1 Byte is?",
+    "options": [
+      "16 bits",
+      "4 bits",
+      "None",
+      "8 bits"
+    ],
+    "answer": "8 bits"
+  },
+  {
+    "id": "ece_de_34",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Complement of 1?",
+    "options": [
+      "0",
+      "Error",
+      "None",
+      "1"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": "ece_de_35",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Hexadecimal base?",
+    "options": [
+      "8",
+      "2",
+      "10",
+      "16"
+    ],
+    "answer": "16"
+  },
+  {
+    "id": "ece_de_36",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Half Adder can add?",
+    "options": [
+      "3 bits",
+      "None",
+      "2 bits",
+      "10 bits"
+    ],
+    "answer": "2 bits"
+  },
+  {
+    "id": "ece_de_37",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Full Adder can add?",
+    "options": [
+      "4 bits",
+      "2 bits strictly",
+      "3 bits (including carry)",
+      "None"
+    ],
+    "answer": "3 bits (including carry)"
+  },
+  {
+    "id": "ece_de_38",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Mod-10 counter counts to?",
+    "options": [
+      "None",
+      "100",
+      "9 (0 to 9)",
+      "10 (0 to 10)"
+    ],
+    "answer": "9 (0 to 9)"
+  },
+  {
+    "id": "ece_de_39",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Propogation delay?",
+    "options": [
+      "Speed of light",
+      "Cost",
+      "Time for output to change after input",
+      "None"
+    ],
+    "answer": "Time for output to change after input"
+  },
+  {
+    "id": "ece_de_40",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Intermediate",
+    "question": "Fan-out means?",
+    "options": [
+      "Number of gates driven by output",
+      "Power use",
+      "Number of fans strictly",
+      "None"
+    ],
+    "answer": "Number of gates driven by output"
+  },
+  {
+    "id": "ece_de_41",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Quine-McCluskey method for?",
+    "options": [
+      "Sorting",
+      "None",
+      "Boolean simplification",
+      "Networking"
+    ],
+    "answer": "Boolean simplification"
+  },
+  {
+    "id": "ece_de_42",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "State table represents?",
+    "options": [
+      "UI layout",
+      "A list of numbers",
+      "None",
+      "Transitions in sequential circuit"
+    ],
+    "answer": "Transitions in sequential circuit"
+  },
+  {
+    "id": "ece_de_43",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Static RAM (SRAM) vs DRAM?",
+    "options": [
+      "SRAM is faster and uses flip-flops",
+      "Both same",
+      "DRAM is faster",
+      "None"
+    ],
+    "answer": "SRAM is faster and uses flip-flops"
+  },
+  {
+    "id": "ece_de_44",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "ROM stands for?",
+    "options": [
+      "Read Only Memory",
+      "Real Office Model",
+      "Random Order Main",
+      "None"
+    ],
+    "answer": "Read Only Memory"
+  },
+  {
+    "id": "ece_de_45",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Advanced",
+    "question": "Parity bit used for?",
+    "options": [
+      "Error detection",
+      "None",
+      "Speed",
+      "Encryption"
+    ],
+    "answer": "Error detection"
+  },
+  {
+    "id": "ece_de_46",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "NOT of TRUE?",
+    "options": [
+      "FALSE",
+      "None",
+      "TRUE",
+      "Error"
+    ],
+    "answer": "FALSE"
+  },
+  {
+    "id": "ece_de_47",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Sum of 1+1 in binary?",
+    "options": [
+      "11",
+      "2",
+      "None",
+      "10"
+    ],
+    "answer": "10"
+  },
+  {
+    "id": "ece_de_48",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Octal base?",
+    "options": [
+      "None",
+      "2",
+      "10",
+      "8"
+    ],
+    "answer": "8"
+  },
+  {
+    "id": "ece_de_49",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Enable input purpose?",
+    "options": [
+      "None",
+      "Changes colors",
+      "Deletes data",
+      "Activates/Deactivates device"
+    ],
+    "answer": "Activates/Deactivates device"
+  },
+  {
+    "id": "ece_de_50",
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "level": "Beginner",
+    "question": "Clock signal is?",
+    "options": [
+      "A time display",
+      "A power wire",
+      "Periodic pulse for sync",
+      "None"
+    ],
+    "answer": "Periodic pulse for sync"
+  }
+]

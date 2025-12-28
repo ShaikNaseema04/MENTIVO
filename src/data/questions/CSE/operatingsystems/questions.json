@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_os_01",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is an OS?",
+    "options": [
+      "None of these",
+      "A spreadsheet",
+      "Hardware",
+      "Program acting as interface between user and hardware"
+    ],
+    "answer": "Program acting as interface between user and hardware"
+  },
+  {
+    "id": "cse_os_02",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Which is an OS?",
+    "options": [
+      "Word",
+      "Python",
+      "Windows",
+      "None"
+    ],
+    "answer": "Windows"
+  },
+  {
+    "id": "cse_os_03",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is kernel?",
+    "options": [
+      "None",
+      "Core part of OS",
+      "User part",
+      "A shell"
+    ],
+    "answer": "Core part of OS"
+  },
+  {
+    "id": "cse_os_04",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is GUI?",
+    "options": [
+      "General User ID",
+      "Graphical User Interface",
+      "Global User Info",
+      "None"
+    ],
+    "answer": "Graphical User Interface"
+  },
+  {
+    "id": "cse_os_05",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is CLI?",
+    "options": [
+      "Current Line Interface",
+      "Code List Info",
+      "None",
+      "Command Line Interface"
+    ],
+    "answer": "Command Line Interface"
+  },
+  {
+    "id": "cse_os_06",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is a process?",
+    "options": [
+      "Hardware part",
+      "None",
+      "Static file",
+      "Program in execution"
+    ],
+    "answer": "Program in execution"
+  },
+  {
+    "id": "cse_os_07",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Main memory is?",
+    "options": [
+      "None",
+      "Hard Disk",
+      "CPU",
+      "RAM"
+    ],
+    "answer": "RAM"
+  },
+  {
+    "id": "cse_os_08",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is booting?",
+    "options": [
+      "Deleting files",
+      "None",
+      "Starting the computer",
+      "Printing"
+    ],
+    "answer": "Starting the computer"
+  },
+  {
+    "id": "cse_os_09",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is multi-tasking?",
+    "options": [
+      "One task only",
+      "Multiple tasks running concurrently",
+      "None",
+      "Buying tasks"
+    ],
+    "answer": "Multiple tasks running concurrently"
+  },
+  {
+    "id": "cse_os_10",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Is Linux open source?",
+    "options": [
+      "Yes",
+      "None",
+      "Depends",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_os_11",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "What is a system call?",
+    "options": [
+      "A phone call",
+      "None",
+      "Interface between process and OS",
+      "A hardware signal"
+    ],
+    "answer": "Interface between process and OS"
+  },
+  {
+    "id": "cse_os_12",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "What is PCB?",
+    "options": [
+      "None",
+      "Process Control Block",
+      "Process Code Base",
+      "Power Control Board"
+    ],
+    "answer": "Process Control Block"
+  },
+  {
+    "id": "cse_os_13",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "What is context switching?",
+    "options": [
+      "Changing users",
+      "None",
+      "Changing themes",
+      "Saving and restoring state of CPU"
+    ],
+    "answer": "Saving and restoring state of CPU"
+  },
+  {
+    "id": "cse_os_14",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is thread?",
+    "options": [
+      "A line of code",
+      "A rope",
+      "Lightweight process",
+      "None"
+    ],
+    "answer": "Lightweight process"
+  },
+  {
+    "id": "cse_os_15",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "Scheduling algorithm?",
+    "options": [
+      "DFS",
+      "Round Robin",
+      "None",
+      "Quicksort"
+    ],
+    "answer": "Round Robin"
+  },
+  {
+    "id": "cse_os_16",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "What is deadlock?",
+    "options": [
+      "Crashed computer",
+      "None",
+      "Circular wait of processes for resources",
+      "Lost files"
+    ],
+    "answer": "Circular wait of processes for resources"
+  },
+  {
+    "id": "cse_os_17",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "What is virtual memory?",
+    "options": [
+      "Using disk as RAM extension",
+      "Fast RAM",
+      "Cloud storage",
+      "None"
+    ],
+    "answer": "Using disk as RAM extension"
+  },
+  {
+    "id": "cse_os_18",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "What is paging?",
+    "options": [
+      "Memory management scheme separating physical/logical",
+      "None",
+      "Printing pages",
+      "Deleting pages"
+    ],
+    "answer": "Memory management scheme separating physical/logical"
+  },
+  {
+    "id": "cse_os_19",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is segmentation?",
+    "options": [
+      "Parallel processing",
+      "None",
+      "Dividing memory into logical segments",
+      "Cutting disk"
+    ],
+    "answer": "Dividing memory into logical segments"
+  },
+  {
+    "id": "cse_os_20",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "Semaphores are for?",
+    "options": [
+      "Process synchronization",
+      "None",
+      "Encryption",
+      "Printing"
+    ],
+    "answer": "Process synchronization"
+  },
+  {
+    "id": "cse_os_21",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Banker's algorithm is for?",
+    "options": [
+      "Sorting",
+      "None",
+      "Deadlock avoidance",
+      "Cash tracking"
+    ],
+    "answer": "Deadlock avoidance"
+  },
+  {
+    "id": "cse_os_22",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Thrashing occurs when?",
+    "options": [
+      "Overheating",
+      "System spends more time paging than executing",
+      "None",
+      "Disk is full"
+    ],
+    "answer": "System spends more time paging than executing"
+  },
+  {
+    "id": "cse_os_23",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "What is dirty bit?",
+    "options": [
+      "None",
+      "Indicates modified page in memory",
+      "Error bit",
+      "Static bit"
+    ],
+    "answer": "Indicates modified page in memory"
+  },
+  {
+    "id": "cse_os_24",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "RAID purpose?",
+    "options": [
+      "Redundancy/Performance in Disks",
+      "Memory speed",
+      "Network security",
+      "None"
+    ],
+    "answer": "Redundancy/Performance in Disks"
+  },
+  {
+    "id": "cse_os_25",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Belady's Anomaly?",
+    "options": [
+      "Decreasing speed",
+      "Increasing page frames increases page faults (FIFO)",
+      "None",
+      "System crash"
+    ],
+    "answer": "Increasing page frames increases page faults (FIFO)"
+  },
+  {
+    "id": "cse_os_26",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Kernel vs Shell?",
+    "options": [
+      "Kernel is core, shell is UI",
+      "Same",
+      "None",
+      "Shell is hardware"
+    ],
+    "answer": "Kernel is core, shell is UI"
+  },
+  {
+    "id": "cse_os_27",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Monolithic kernel?",
+    "options": [
+      "None",
+      "Small kernel",
+      "Divided services",
+      "All OS services in kernel space"
+    ],
+    "answer": "All OS services in kernel space"
+  },
+  {
+    "id": "cse_os_28",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Microkernel?",
+    "options": [
+      "Large kernel",
+      "Minimize kernel space to core functions",
+      "Hardware part",
+      "None"
+    ],
+    "answer": "Minimize kernel space to core functions"
+  },
+  {
+    "id": "cse_os_29",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Wait, what is Spooling?",
+    "options": [
+      "Deleting logs",
+      "Printing strictly",
+      "None",
+      "Overlapping I/O of one job with execution of another"
+    ],
+    "answer": "Overlapping I/O of one job with execution of another"
+  },
+  {
+    "id": "cse_os_30",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "TLB purpose?",
+    "options": [
+      "Cache page table entries",
+      "Cache CPU logs",
+      "None",
+      "Cache files"
+    ],
+    "answer": "Cache page table entries"
+  },
+  {
+    "id": "cse_os_31",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Which is non-volatile?",
+    "options": [
+      "Hard Disk",
+      "RAM",
+      "Registers",
+      "None"
+    ],
+    "answer": "Hard Disk"
+  },
+  {
+    "id": "cse_os_32",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Is Windows open source?",
+    "options": [
+      "Depends",
+      "Yes",
+      "No",
+      "None"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_os_33",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is BIOS?",
+    "options": [
+      "Brief Info System",
+      "Base Internal OS",
+      "Basic Input Output System",
+      "None"
+    ],
+    "answer": "Basic Input Output System"
+  },
+  {
+    "id": "cse_os_34",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Ctrl+Alt+Del in Windows?",
+    "options": [
+      "Shutdown",
+      "None",
+      "Print screen",
+      "Opens security options/task manager"
+    ],
+    "answer": "Opens security options/task manager"
+  },
+  {
+    "id": "cse_os_35",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Desktop is?",
+    "options": [
+      "A physical desk",
+      "None",
+      "A folder",
+      "UI workspace"
+    ],
+    "answer": "UI workspace"
+  },
+  {
+    "id": "cse_os_36",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "Difference between internal and external fragmentation?",
+    "options": [
+      "Same",
+      "None",
+      "Internal is inside allocated block",
+      "External is inside"
+    ],
+    "answer": "Internal is inside allocated block"
+  },
+  {
+    "id": "cse_os_37",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "LRU paging policy?",
+    "options": [
+      "Logical Run Unit",
+      "Least Recently Used",
+      "Last Run Unit",
+      "None"
+    ],
+    "answer": "Least Recently Used"
+  },
+  {
+    "id": "cse_os_38",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "Multi-level queue scheduling?",
+    "options": [
+      "None",
+      "One queue only",
+      "Random queues",
+      "Categories of processes have different queues"
+    ],
+    "answer": "Categories of processes have different queues"
+  },
+  {
+    "id": "cse_os_39",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "Purpose of file system?",
+    "options": [
+      "Speed up CPU",
+      "Store and organize files",
+      "Safety",
+      "None"
+    ],
+    "answer": "Store and organize files"
+  },
+  {
+    "id": "cse_os_40",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Intermediate",
+    "question": "FCFS scheduling?",
+    "options": [
+      "First Come First Served",
+      "None",
+      "Fair Choice Fair Service",
+      "Fast Code Fast Service"
+    ],
+    "answer": "First Come First Served"
+  },
+  {
+    "id": "cse_os_41",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "What is starvation?",
+    "options": [
+      "Lack of power",
+      "Memory leak",
+      "Process waits infinitely for resource",
+      "None"
+    ],
+    "answer": "Process waits infinitely for resource"
+  },
+  {
+    "id": "cse_os_42",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Safe state in Banker's?",
+    "options": [
+      "None",
+      "Fast state",
+      "One where no deadlock occurs",
+      "Locked state"
+    ],
+    "answer": "One where no deadlock occurs"
+  },
+  {
+    "id": "cse_os_43",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Critical Section?",
+    "options": [
+      "Math only",
+      "Code segment accessing shared resources",
+      "None",
+      "Global code"
+    ],
+    "answer": "Code segment accessing shared resources"
+  },
+  {
+    "id": "cse_os_44",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Mutual exclusion means?",
+    "options": [
+      "Only one process can access resource at time",
+      "None",
+      "All can access",
+      "Two can access"
+    ],
+    "answer": "Only one process can access resource at time"
+  },
+  {
+    "id": "cse_os_45",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Advanced",
+    "question": "Hard real-time vs Soft real-time?",
+    "options": [
+      "None",
+      "Hard must meet deadlines strictly",
+      "Same",
+      "Soft must meet strictly"
+    ],
+    "answer": "Hard must meet deadlines strictly"
+  },
+  {
+    "id": "cse_os_46",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Recycle Bin is?",
+    "options": [
+      "Real trash",
+      "Storage for deleted files",
+      "Virus scanner",
+      "None"
+    ],
+    "answer": "Storage for deleted files"
+  },
+  {
+    "id": "cse_os_47",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "What is a file?",
+    "options": [
+      "Named collection of data on disk",
+      "None",
+      "A paper",
+      "A hardware part"
+    ],
+    "answer": "Named collection of data on disk"
+  },
+  {
+    "id": "cse_os_48",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Folder is?",
+    "options": [
+      "None",
+      "Memory bit",
+      "Container for files",
+      "A file itself"
+    ],
+    "answer": "Container for files"
+  },
+  {
+    "id": "cse_os_49",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "RAM is volatile?",
+    "options": [
+      "No",
+      "Depends",
+      "Yes",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_os_50",
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "level": "Beginner",
+    "question": "Restart vs Shutdown?",
+    "options": [
+      "Restart reboots, Shutdown powers off",
+      "Shutdown reboots",
+      "None",
+      "Same"
+    ],
+    "answer": "Restart reboots, Shutdown powers off"
+  }
+]

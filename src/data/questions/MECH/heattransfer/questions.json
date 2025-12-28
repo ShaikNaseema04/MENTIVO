@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_ht_01",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is Heat Transfer?",
+    "options": [
+      "Energy transfer due to temperature difference",
+      "None",
+      "A type of fuel",
+      "Moving objects strictly"
+    ],
+    "answer": "Energy transfer due to temperature difference"
+  },
+  {
+    "id": "mech_ht_02",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Modes of heat transfer?",
+    "options": [
+      "Conduction, Convection, Radiation",
+      "Only fire strictly",
+      "None",
+      "Fast and Slow"
+    ],
+    "answer": "Conduction, Convection, Radiation"
+  },
+  {
+    "id": "mech_ht_03",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is Conduction?",
+    "options": [
+      "Heat in liquids strictly",
+      "None",
+      "Heat from sun",
+      "Heat transfer through solid by molecular vibration"
+    ],
+    "answer": "Conduction, Convection, Radiation"
+  },
+  {
+    "id": "mech_ht_04",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is Convection?",
+    "options": [
+      "None",
+      "Heat through vacuum",
+      "Heat transfer by bulk movement of fluids",
+      "Heat in solids strictly"
+    ],
+    "answer": "Heat transfer by bulk movement of fluids"
+  },
+  {
+    "id": "mech_ht_05",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is Radiation?",
+    "options": [
+      "None",
+      "Sunlight only strictly",
+      "Heat transfer via electromagnetic waves (no medium)",
+      "Heat through pipes"
+    ],
+    "answer": "Heat transfer via electromagnetic waves (no medium)"
+  },
+  {
+    "id": "mech_ht_06",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Wait, what is Fourier's Law?",
+    "options": [
+      "Describes heat conduction (q = -k A dT/dx)",
+      "None",
+      "Describes flight strictly",
+      "Math for circles"
+    ],
+    "answer": "Describes heat conduction (q = -k A dT/dx)"
+  },
+  {
+    "id": "mech_ht_07",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is 'Thermal Conductivity' (k)?",
+    "options": [
+      "Property of material to conduct heat",
+      "Weight of material",
+      "Speed of light strictly",
+      "None"
+    ],
+    "answer": "Property of material to conduct heat"
+  },
+  {
+    "id": "mech_ht_08",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Wait, what is Newton's Law of Cooling?",
+    "options": [
+      "A law for falling apples strictly",
+      "Fast run",
+      "Describes convection (q = h A dT)",
+      "None"
+    ],
+    "answer": "Describes convection (q = h A dT)"
+  },
+  {
+    "id": "mech_ht_09",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is 'Convective Heat Transfer Coefficient' (h)?",
+    "options": [
+      "Volume of fluid",
+      "A constant for sun strictly",
+      "Property of flow/surface for convection",
+      "None"
+    ],
+    "answer": "Property of flow/surface for convection"
+  },
+  {
+    "id": "mech_ht_10",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Wait, what is 'Stefan-Boltzmann Law'?",
+    "options": [
+      "Describes radiation power (P = sigma A T^4)",
+      "Math for stars",
+      "Law of gravity strictly",
+      "None"
+    ],
+    "answer": "Describes radiation power (P = sigma A T^4)"
+  },
+  {
+    "id": "mech_ht_11",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Thermal Resistance' (Rth)?",
+    "options": [
+      "None",
+      "A type of resistor strictly",
+      "Opposition to heat flow per unit temp difference",
+      "Stopping fire strictly"
+    ],
+    "answer": "Opposition to heat flow per unit temp difference"
+  },
+  {
+    "id": "mech_ht_12",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Explain 'Extended Surfaces' (Fins)?",
+    "options": [
+      "Long legs",
+      "Added surface area to increase heat transfer",
+      "Extra skin strictly",
+      "None"
+    ],
+    "answer": "Added surface area to increase heat transfer"
+  },
+  {
+    "id": "mech_ht_13",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Lumped Capacitance Method'?",
+    "options": [
+      "None",
+      "Assumes uniform temp throughout a solid (small Biot number)",
+      "Electrical tool",
+      "Storing heat in bags strictly"
+    ],
+    "answer": "Assumes uniform temp throughout a solid (small Biot number)"
+  },
+  {
+    "id": "mech_ht_14",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "What is 'Biot Number' (Bi)?",
+    "options": [
+      "A biologynumber",
+      "Ratio of internal conduction resistance to external convection",
+      "Price of heat strictly",
+      "None"
+    ],
+    "answer": "Ratio of internal conduction resistance to external convection"
+  },
+  {
+    "id": "mech_ht_15",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Explain 'Nusselt Number' (Nu)?",
+    "options": [
+      "Speed of fluid strictly",
+      "Ratio of convective to conductive heat transfer",
+      "None",
+      "Number of nuts"
+    ],
+    "answer": "Ratio of convective to conductive heat transfer"
+  },
+  {
+    "id": "mech_ht_16",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Prandtl Number' (Pr)?",
+    "options": [
+      "Speed of sound strictly",
+      "None",
+      "Weight of air",
+      "Ratio of momentum to thermal diffusivity"
+    ],
+    "answer": "Ratio of momentum to thermal diffusivity"
+  },
+  {
+    "id": "mech_ht_17",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "What is 'Reynolds Number' (Re)?",
+    "options": [
+      "Number of rain drops strictly",
+      "None",
+      "Ratio of inertial forces to viscous forces (defines flow)",
+      "Age of machine"
+    ],
+    "answer": "Ratio of inertial forces to viscous forces (defines flow)"
+  },
+  {
+    "id": "mech_ht_18",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Heat Exchanger'?",
+    "options": [
+      "A fan strictly",
+      "Device designed to transfer heat between two fluids",
+      "None",
+      "A battery strictly"
+    ],
+    "answer": "Device designed to transfer heat between two fluids"
+  },
+  {
+    "id": "mech_ht_19",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Explain 'LMTD'?",
+    "options": [
+      "Log Mean Temperature Difference",
+      "Light Main Tech Disk",
+      "Large Main Time Data",
+      "None"
+    ],
+    "answer": "Log Mean Temperature Difference"
+  },
+  {
+    "id": "mech_ht_20",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "What is 'NTU' method?",
+    "options": [
+      "Network Tool Unit",
+      "Number of Transfer Units (for heat exchanger analysis)",
+      "New Tech Unit strictly",
+      "None"
+    ],
+    "answer": "Number of Transfer Units (for heat exchanger analysis)"
+  },
+  {
+    "id": "mech_ht_21",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Wait, what is 'Natural Convection'?",
+    "options": [
+      "None",
+      "Still air only",
+      "Fans blowing strictly",
+      "Fluid motion due to density differences from temp gradients"
+    ],
+    "answer": "Fluid motion due to density differences from temp gradients"
+  },
+  {
+    "id": "mech_ht_22",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Explain 'Grashof Number' (Gr)?",
+    "options": [
+      "Ratio of buoyancy forces to viscous forces",
+      "Weight of fluid",
+      "None",
+      "Price of grass strictly"
+    ],
+    "answer": "Ratio of buoyancy forces to viscous forces"
+  },
+  {
+    "id": "mech_ht_23",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "What is 'Critical Thickness of Insulation'?",
+    "options": [
+      "None",
+      "Maximum price strictly",
+      "Radius at which heat transfer is maximum (adding more reduces it)",
+      "Minimum width"
+    ],
+    "answer": "Radius at which heat transfer is maximum (adding more reduces it)"
+  },
+  {
+    "id": "mech_ht_24",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Explain 'Blackbody'?",
+    "options": [
+      "A type of coal",
+      "Ideal surface that absorbs all incident radiation",
+      "A dark room strictly",
+      "None"
+    ],
+    "answer": "Ideal surface that absorbs all incident radiation"
+  },
+  {
+    "id": "mech_ht_25",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Wait, what is 'Emissivity' (epsilon)?",
+    "options": [
+      "None",
+      "Reflectivity strictly",
+      "Speed of light strictly",
+      "Ratio of radiation emitted by surface to that of blackbody"
+    ],
+    "answer": "Ratio of radiation emitted by surface to that of blackbody"
+  },
+  {
+    "id": "mech_ht_26",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Explain 'View Factor' (Shape Factor)?",
+    "options": [
+      "None",
+      "Image quality strictly",
+      "Fraction of radiation leaving one surface that strikes another",
+      "Looking at sun"
+    ],
+    "answer": "Fraction of radiation leaving one surface that strikes another"
+  },
+  {
+    "id": "mech_ht_27",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Wait, what is 'Condensation'?",
+    "options": [
+      "None",
+      "Phase change from vapor to liquid (releases heat)",
+      "Steam rising",
+      "Water freezing strictly"
+    ],
+    "answer": "Phase change from vapor to liquid (releases heat)"
+  },
+  {
+    "id": "mech_ht_28",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "What is 'Boiling'?",
+    "options": [
+      "None",
+      "Still water",
+      "Cooking food strictly",
+      "Phase change from liquid to vapor (absorbs heat)"
+    ],
+    "answer": "Phase change from liquid to vapor (absorbs heat)"
+  },
+  {
+    "id": "mech_ht_29",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Explain 'Nucleate Boiling'?",
+    "options": [
+      "Water boiling fast strictly",
+      "Calm water",
+      "Vapor bubbles form at discrete points on heating surface",
+      "None"
+    ],
+    "answer": "Vapor bubbles form at discrete points on heating surface"
+  },
+  {
+    "id": "mech_ht_30",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Scenario: High temperature furnace wall needs insulation. Material?",
+    "options": [
+      "Plastic",
+      "Steel strictly",
+      "None",
+      "Refractory bricks / Ceramic fiber"
+    ],
+    "answer": "Refractory bricks / Ceramic fiber"
+  },
+  {
+    "id": "mech_ht_31",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Which is a good heat conductor?",
+    "options": [
+      "Wood strictly",
+      "Metal (e.g. Copper)",
+      "None",
+      "Air strictly"
+    ],
+    "answer": "Metal (e.g. Copper)"
+  },
+  {
+    "id": "mech_ht_32",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Which is a good insulator?",
+    "options": [
+      "Glass wool / Cork",
+      "None",
+      "Copper strictly",
+      "Iron strictly"
+    ],
+    "answer": "Glass wool / Cork"
+  },
+  {
+    "id": "mech_ht_33",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Heat flows from?",
+    "options": [
+      "Cold to Hot strictly",
+      "None",
+      "Fast to Slow",
+      "Hot to Cold"
+    ],
+    "answer": "Hot to Cold"
+  },
+  {
+    "id": "mech_ht_34",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Wait, what is 'Temperature'?",
+    "options": [
+      "A type of gear",
+      "Measure of average kinetic energy of molecules",
+      "Total heat strictly",
+      "None"
+    ],
+    "answer": "Measure of average kinetic energy of molecules"
+  },
+  {
+    "id": "mech_ht_35",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is a 'Thermometer'?",
+    "options": [
+      "None",
+      "Device to measure temperature",
+      "A clock",
+      "Device to measure heat strictly"
+    ],
+    "answer": "Device to measure temperature"
+  },
+  {
+    "id": "mech_ht_36",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Thermal Diffusivity' (alpha)?",
+    "options": [
+      "Ratio of thermal conductivity to heat capacity (k / rho Cp)",
+      "Speed of light strictly",
+      "Weight of air",
+      "None"
+    ],
+    "answer": "Ratio of thermal conductivity to heat capacity (k / rho Cp)"
+  },
+  {
+    "id": "mech_ht_37",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Explain 'One-dimensional' heat flow?",
+    "options": [
+      "A small circle",
+      "A straight line strictly",
+      "None",
+      "Temp depends on only one coordinate (e.g. x)"
+    ],
+    "answer": "Temp depends on only one coordinate (e.g. x)"
+  },
+  {
+    "id": "mech_ht_38",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Unsteady State' heat transfer?",
+    "options": [
+      "None",
+      "Temp change with time at a given location",
+      "Static state",
+      "Broken system strictly"
+    ],
+    "answer": "Temp change with time at a given location"
+  },
+  {
+    "id": "mech_ht_39",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "What is 'Heisler Chart' for?",
+    "options": [
+      "Solving transient heat conduction problems",
+      "Drawing map of heat strictly",
+      "None",
+      "Finding roots"
+    ],
+    "answer": "Solving transient heat conduction problems"
+  },
+  {
+    "id": "mech_ht_40",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Intermediate",
+    "question": "Difference: Free vs Forced convection?",
+    "options": [
+      "Forced uses fan/pump, Free uses density change",
+      "Free is zero speed",
+      "Same strictly",
+      "None"
+    ],
+    "answer": "Forced uses fan/pump, Free uses density change"
+  },
+  {
+    "id": "mech_ht_41",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Wait, 'Radiosity' (J)?",
+    "options": [
+      "Light speed",
+      "Radio noise strictly",
+      "None",
+      "Total radiation leaving a surface per unit area/time"
+    ],
+    "answer": "Total radiation leaving a surface per unit area/time"
+  },
+  {
+    "id": "mech_ht_42",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Explain 'Grey Surface'?",
+    "options": [
+      "A gray wall strictly",
+      "Surface where emissivity is independent of wavelength",
+      "Broken surface",
+      "None"
+    ],
+    "answer": "Surface where emissivity is independent of wavelength"
+  },
+  {
+    "id": "mech_ht_43",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "What is 'Kirchhoff's Law' of radiation?",
+    "options": [
+      "Emissivity = Absorptivity at thermal equilibrium",
+      "Sunlight is hot strictly",
+      "Voltage sum is zero strictly",
+      "None"
+    ],
+    "answer": "Emissivity = Absorptivity at thermal equilibrium"
+  },
+  {
+    "id": "mech_ht_44",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "Explain 'Pool Boiling'?",
+    "options": [
+      "Fast water flow",
+      "Boiling in stagnant pool of liquid",
+      "Boiling in swimming pool strictly",
+      "None"
+    ],
+    "answer": "Boiling in stagnant pool of liquid"
+  },
+  {
+    "id": "mech_ht_45",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Advanced",
+    "question": "What is 'Burnout' in boiling?",
+    "options": [
+      "Fire on board strictly",
+      "Battery death",
+      "Onset of film boiling (drastic surface temp rise)",
+      "None"
+    ],
+    "answer": "Onset of film boiling (drastic surface temp rise)"
+  },
+  {
+    "id": "mech_ht_46",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Is heat transfer important for solar panels?",
+    "options": [
+      "None",
+      "No strictly",
+      "Absolutely",
+      "Only for space"
+    ],
+    "answer": "Absolutely"
+  },
+  {
+    "id": "mech_ht_47",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Which is a unit of heat?",
+    "options": [
+      "Newton strictly",
+      "None",
+      "Joule / Calorie / BTU",
+      "Meter"
+    ],
+    "answer": "Joule / Calorie / BTU"
+  },
+  {
+    "id": "mech_ht_48",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Wait, what is 'Specific Heat' (Cp)?",
+    "options": [
+      "Heat needed to raise temp of unit mass by one degree",
+      "Weight of air",
+      "Price of heat strictly",
+      "None"
+    ],
+    "answer": "Heat needed to raise temp of unit mass by one degree"
+  },
+  {
+    "id": "mech_ht_49",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "What is 'Latent Heat'?",
+    "options": [
+      "Hidden heat strictly",
+      "Fast heat",
+      "None",
+      "Heat involved in phase change without temp change"
+    ],
+    "answer": "Heat involved in phase change without temp change"
+  },
+  {
+    "id": "mech_ht_50",
+    "branch": "MECH",
+    "subject": "Heat Transfer",
+    "level": "Beginner",
+    "question": "Wait, is engineering thermodynamics related?",
+    "options": [
+      "Yes (it provides the energy balance basis)",
+      "No strictly",
+      "None",
+      "Old tech"
+    ],
+    "answer": "Yes (it provides the energy balance basis)"
+  }
+]

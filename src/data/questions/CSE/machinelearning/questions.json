@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_ml_01",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "What is ML?",
+    "options": [
+      "None",
+      "Machines learning from data",
+      "Manual learning",
+      "Modern list"
+    ],
+    "answer": "Machines learning from data"
+  },
+  {
+    "id": "cse_ml_02",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Main types of ML?",
+    "options": [
+      "None",
+      "Hard and Soft",
+      "Supervised, Unsupervised, Reinforcement",
+      "Fast and Slow"
+    ],
+    "answer": "Supervised, Unsupervised, Reinforcement"
+  },
+  {
+    "id": "cse_ml_03",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "What is labeled data?",
+    "options": [
+      "Data with known output values",
+      "None",
+      "Data in a box",
+      "Empty data"
+    ],
+    "answer": "Data with known output values"
+  },
+  {
+    "id": "cse_ml_04",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "What is Regression?",
+    "options": [
+      "Predicting continuous values",
+      "Deleting data",
+      "None",
+      "Predicting labels"
+    ],
+    "answer": "Predicting continuous values"
+  },
+  {
+    "id": "cse_ml_05",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "What is Classification?",
+    "options": [
+      "Predicting categorical labels",
+      "None",
+      "Predicting numbers",
+      "Sorting files"
+    ],
+    "answer": "Predicting categorical labels"
+  },
+  {
+    "id": "cse_ml_06",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Example of ML application?",
+    "options": [
+      "Playing a DVD",
+      "Spam detection",
+      "None",
+      "Writing a letter"
+    ],
+    "answer": "Spam detection"
+  },
+  {
+    "id": "cse_ml_07",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Is ML part of AI?",
+    "options": [
+      "Depends",
+      "Yes",
+      "No",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_ml_08",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "What is a feature?",
+    "options": [
+      "A big bug",
+      "Main part of program",
+      "Individual measurable property used as input",
+      "None"
+    ],
+    "answer": "Individual measurable property used as input"
+  },
+  {
+    "id": "cse_ml_09",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Common tool for ML?",
+    "options": [
+      "PowerPoint",
+      "Word",
+      "None",
+      "Scikit-learn"
+    ],
+    "answer": "Scikit-learn"
+  },
+  {
+    "id": "cse_ml_10",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "What is training set?",
+    "options": [
+      "A gym set",
+      "Part of data used to train model",
+      "Shoes for training",
+      "None"
+    ],
+    "answer": "Part of data used to train model"
+  },
+  {
+    "id": "cse_ml_11",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "What is K-Nearest Neighbors (KNN)?",
+    "options": [
+      "Algorithm based on similarity of neighbors",
+      "None",
+      "A sorting tool",
+      "Algorithm for networks"
+    ],
+    "answer": "Algorithm based on similarity of neighbors"
+  },
+  {
+    "id": "cse_ml_12",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "What is Decision Tree?",
+    "options": [
+      "None",
+      "Tree-like model of decisions and consequences",
+      "Flowchart for water",
+      "A graph"
+    ],
+    "answer": "Tree-like model of decisions and consequences"
+  },
+  {
+    "id": "cse_ml_13",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "What is Overfitting?",
+    "options": [
+      "Small model",
+      "Model fits training data 'too well', failing on new data",
+      "None",
+      "Fast model"
+    ],
+    "answer": "Model fits training data 'too well', failing on new data"
+  },
+  {
+    "id": "cse_ml_14",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "What is Underfitting?",
+    "options": [
+      "None",
+      "Large model",
+      "Perfect model",
+      "Model fails to capture data patterns"
+    ],
+    "answer": "Model fails to capture data patterns"
+  },
+  {
+    "id": "cse_ml_15",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "What is Cross-validation?",
+    "options": [
+      "Deleting data",
+      "Checking code",
+      "Method to evaluate model performance on multiple folds",
+      "None"
+    ],
+    "answer": "Method to evaluate model performance on multiple folds"
+  },
+  {
+    "id": "cse_ml_16",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "What is SVM?",
+    "options": [
+      "Support Vector Machine",
+      "Super Visible Model",
+      "None",
+      "Simple Van Model"
+    ],
+    "answer": "Support Vector Machine"
+  },
+  {
+    "id": "cse_ml_17",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Standardization'?",
+    "options": [
+      "Scaling data to mean 0 and variance 1",
+      "Deleting data",
+      "Comparing data",
+      "None"
+    ],
+    "answer": "Scaling data to mean 0 and variance 1"
+  },
+  {
+    "id": "cse_ml_18",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "What is Principal Component Analysis (PCA)?",
+    "options": [
+      "Sorting images",
+      "Dimensionality reduction technique",
+      "None",
+      "Predicting prices"
+    ],
+    "answer": "Dimensionality reduction technique"
+  },
+  {
+    "id": "cse_ml_19",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "Wait, what is Random Forest?",
+    "options": [
+      "A list of numbers",
+      "A park strictly",
+      "None",
+      "Ensemble of decision trees"
+    ],
+    "answer": "Ensemble of decision trees"
+  },
+  {
+    "id": "cse_ml_20",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "Gradient Descent is used for?",
+    "options": [
+      "Sorting",
+      "None",
+      "Printing",
+      "Minimizing loss function"
+    ],
+    "answer": "Minimizing loss function"
+  },
+  {
+    "id": "cse_ml_21",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "What is Deep Learning?",
+    "options": [
+      "Neural networks with many layers",
+      "Reading hard books",
+      "Learning in water",
+      "None"
+    ],
+    "answer": "Neural networks with many layers"
+  },
+  {
+    "id": "cse_ml_22",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Explain 'Backpropagation'?",
+    "options": [
+      "UI tool",
+      "Search method",
+      "Method for computing gradients in neural nets",
+      "None"
+    ],
+    "answer": "Method for computing gradients in neural nets"
+  },
+  {
+    "id": "cse_ml_23",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "What is CNN?",
+    "options": [
+      "Convolutional Neural Network for images",
+      "Core Node Net",
+      "Cable News Net",
+      "None"
+    ],
+    "answer": "Convolutional Neural Network for images"
+  },
+  {
+    "id": "cse_ml_24",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "What is RNN?",
+    "options": [
+      "None",
+      "Random Node Net",
+      "Recurrent Neural Network for sequences",
+      "Real Run Net"
+    ],
+    "answer": "Recurrent Neural Network for sequences"
+  },
+  {
+    "id": "cse_ml_25",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Explain 'Dropout'?",
+    "options": [
+      "Leaving school",
+      "Deleting data",
+      "None",
+      "Regularization technique by randomly ignoring neurons"
+    ],
+    "answer": "Regularization technique by randomly ignoring neurons"
+  },
+  {
+    "id": "cse_ml_26",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "What is Transfer Learning?",
+    "options": [
+      "None",
+      "Downloading model",
+      "Using pre-trained model on new task",
+      "Teaching others"
+    ],
+    "answer": "Using pre-trained model on new task"
+  },
+  {
+    "id": "cse_ml_27",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Explain 'Precision and Recall'?",
+    "options": [
+      "Code metrics",
+      "None",
+      "Speed metrics",
+      "Evaluation metrics for classification"
+    ],
+    "answer": "Evaluation metrics for classification"
+  },
+  {
+    "id": "cse_ml_28",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "What is an Autoencoder?",
+    "options": [
+      "A sorting tool",
+      "Neural net for unsupervised representation learning",
+      "None",
+      "Auto car driver"
+    ],
+    "answer": "Neural net for unsupervised representation learning"
+  },
+  {
+    "id": "cse_ml_29",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Wait, what is Hyperparameter tuning?",
+    "options": [
+      "Optimizing model settings that aren't learned",
+      "None",
+      "Fixing hardware",
+      "UI changes"
+    ],
+    "answer": "Optimizing model settings that aren't learned"
+  },
+  {
+    "id": "cse_ml_30",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "What is Ensemble Learning?",
+    "options": [
+      "None",
+      "Team meeting",
+      "Using one big model",
+      "Combining multiple models for better prediction"
+    ],
+    "answer": "Combining multiple models for better prediction"
+  },
+  {
+    "id": "cse_ml_31",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Which is Unsupervised?",
+    "options": [
+      "Clustering",
+      "Classification",
+      "None",
+      "Regression"
+    ],
+    "answer": "Clustering"
+  },
+  {
+    "id": "cse_ml_32",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Mean Squared Error is?",
+    "options": [
+      "Loss function for regression",
+      "None",
+      "Accuracy metric",
+      "Number of files"
+    ],
+    "answer": "Loss function for regression"
+  },
+  {
+    "id": "cse_ml_33",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "What is 'test set'?",
+    "options": [
+      "Mock test",
+      "None",
+      "Data used to evaluate final model",
+      "Experimental data"
+    ],
+    "answer": "Data used to evaluate final model"
+  },
+  {
+    "id": "cse_ml_34",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Outlier means?",
+    "options": [
+      "A header",
+      "None",
+      "A loser",
+      "Data point far from others"
+    ],
+    "answer": "Data point far from others"
+  },
+  {
+    "id": "cse_ml_35",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Accuracy is?",
+    "options": [
+      "None",
+      "Ratio of correct predictions",
+      "Cost",
+      "Speed"
+    ],
+    "answer": "Ratio of correct predictions"
+  },
+  {
+    "id": "cse_ml_36",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "Sigmoid vs ReLU?",
+    "options": [
+      "Activation functions",
+      "None",
+      "DB types",
+      "Sorting types"
+    ],
+    "answer": "Activation functions"
+  },
+  {
+    "id": "cse_ml_37",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "L1 and L2 are?",
+    "options": [
+      "None",
+      "Regularization techniques",
+      "Gateways",
+      "Cars"
+    ],
+    "answer": "Regularization techniques"
+  },
+  {
+    "id": "cse_ml_38",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "Confusion Matrix?",
+    "options": [
+      "A math puzzle",
+      "Table to describe performance of classifier",
+      "None",
+      "Network diagram"
+    ],
+    "answer": "Table to describe performance of classifier"
+  },
+  {
+    "id": "cse_ml_39",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "Bias-Variance tradeoff?",
+    "options": [
+      "Conflict between error due to simple/complex models",
+      "None",
+      "UI design",
+      "Profit/Loss"
+    ],
+    "answer": "Conflict between error due to simple/complex models"
+  },
+  {
+    "id": "cse_ml_40",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Intermediate",
+    "question": "One-hot encoding?",
+    "options": [
+      "None",
+      "Method to represent categorical variables",
+      "A heater strictly",
+      "Encryption"
+    ],
+    "answer": "Method to represent categorical variables"
+  },
+  {
+    "id": "cse_ml_41",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Explain 'XGBoost'?",
+    "options": [
+      "None",
+      "Game engine",
+      "Fast computer",
+      "Optimized gradient boosting library"
+    ],
+    "answer": "Optimized gradient boosting library"
+  },
+  {
+    "id": "cse_ml_42",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "K-Means Clustering?",
+    "options": [
+      "Partitioning observations into K clusters",
+      "Sorting numbers",
+      "A search tool",
+      "None"
+    ],
+    "answer": "Partitioning observations into K clusters"
+  },
+  {
+    "id": "cse_ml_43",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Word2Vec represents?",
+    "options": [
+      "Words as vectors",
+      "Words as strings",
+      "Words as lists",
+      "None"
+    ],
+    "answer": "Words as vectors"
+  },
+  {
+    "id": "cse_ml_44",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Explain 'Epoch'?",
+    "options": [
+      "A big error",
+      "One full pass over entire training set",
+      "A long time",
+      "None"
+    ],
+    "answer": "One full pass over entire training set"
+  },
+  {
+    "id": "cse_ml_45",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Advanced",
+    "question": "Batch size?",
+    "options": [
+      "Number of training examples used in one iteration",
+      "Gym set",
+      "None",
+      "File size"
+    ],
+    "answer": "Number of training examples used in one iteration"
+  },
+  {
+    "id": "cse_ml_46",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Is ML same as Statistics?",
+    "options": [
+      "None",
+      "Yes",
+      "Unrelated",
+      "No (but closely related)"
+    ],
+    "answer": "No (but closely related)"
+  },
+  {
+    "id": "cse_ml_47",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Wait, what is 'No Free Lunch'?",
+    "options": [
+      "No single algorithm works best for all problems",
+      "ML is hard",
+      "None",
+      "Food is free"
+    ],
+    "answer": "No single algorithm works best for all problems"
+  },
+  {
+    "id": "cse_ml_48",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Data cleaning?",
+    "options": [
+      "Washing PCs",
+      "None",
+      "Removing noise/errors from data",
+      "Encryption"
+    ],
+    "answer": "Removing noise/errors from data"
+  },
+  {
+    "id": "cse_ml_49",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Target variable?",
+    "options": [
+      "None",
+      "A list",
+      "Thing we want to predict",
+      "A goal"
+    ],
+    "answer": "Thing we want to predict"
+  },
+  {
+    "id": "cse_ml_50",
+    "branch": "CSE",
+    "subject": "Machine Learning",
+    "level": "Beginner",
+    "question": "Python library?",
+    "options": [
+      "None",
+      "Pandas",
+      "Excel",
+      "Word"
+    ],
+    "answer": "Pandas"
+  }
+]

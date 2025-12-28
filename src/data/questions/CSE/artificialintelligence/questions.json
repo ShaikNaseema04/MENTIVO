@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_ai_01",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is AI?",
+    "options": [
+      "A new PC brand",
+      "Only robots",
+      "Ability of machines to mimic human intelligence",
+      "None"
+    ],
+    "answer": "Ability of machines to mimic human intelligence"
+  },
+  {
+    "id": "cse_ai_02",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Who is Father of AI?",
+    "options": [
+      "John McCarthy",
+      "Alan Turing",
+      "Elon Musk",
+      "None"
+    ],
+    "answer": "John McCarthy"
+  },
+  {
+    "id": "cse_ai_03",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is Turing Test?",
+    "options": [
+      "Test to see if machine can show human behavior",
+      "UI test",
+      "None",
+      "Math test"
+    ],
+    "answer": "Test to see if machine can show human behavior"
+  },
+  {
+    "id": "cse_ai_04",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is ML?",
+    "options": [
+      "Machine List",
+      "Subset of AI focusing on data-driven learning",
+      "Method Logic",
+      "None"
+    ],
+    "answer": "Subset of AI focusing on data-driven learning"
+  },
+  {
+    "id": "cse_ai_05",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is NLP?",
+    "options": [
+      "New Log Part",
+      "National Linked Program",
+      "None",
+      "Natural Language Processing"
+    ],
+    "answer": "Natural Language Processing"
+  },
+  {
+    "id": "cse_ai_06",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Which is an AI application?",
+    "options": [
+      "Excel",
+      "Siri/Alexa",
+      "None",
+      "Wordpad"
+    ],
+    "answer": "Siri/Alexa"
+  },
+  {
+    "id": "cse_ai_07",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is a chatbot?",
+    "options": [
+      "A robot with legs",
+      "A search engine strictly",
+      "None",
+      "Program designed to simulate conversation"
+    ],
+    "answer": "Program designed to simulate conversation"
+  },
+  {
+    "id": "cse_ai_08",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Is AI same as human?",
+    "options": [
+      "None",
+      "Yes",
+      "No",
+      "Coming soon"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_ai_09",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Common AI language?",
+    "options": [
+      "Python",
+      "C only",
+      "None",
+      "Java only"
+    ],
+    "answer": "Python"
+  },
+  {
+    "id": "cse_ai_10",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is computer vision?",
+    "options": [
+      "None",
+      "Machine eyes strictly",
+      "Analysis of images/videos by machines",
+      "Better monitors"
+    ],
+    "answer": "Analysis of images/videos by machines"
+  },
+  {
+    "id": "cse_ai_11",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is an Expert System?",
+    "options": [
+      "None",
+      "High-end PC",
+      "A pro user",
+      "Program that reasons with knowledge in specific domain"
+    ],
+    "answer": "Program that reasons with knowledge in specific domain"
+  },
+  {
+    "id": "cse_ai_12",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is a Neural Network?",
+    "options": [
+      "Network of wires",
+      "None",
+      "Algorithms inspired by human brain structure",
+      "A type of router"
+    ],
+    "answer": "Algorithms inspired by human brain structure"
+  },
+  {
+    "id": "cse_ai_13",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "Used for board game AI?",
+    "options": [
+      "Minimax algorithm",
+      "Bubble sort",
+      "DFS strictly",
+      "None"
+    ],
+    "answer": "Minimax algorithm"
+  },
+  {
+    "id": "cse_ai_14",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is Heuristic Search?",
+    "options": [
+      "Search using rules of thumb to find solutions faster",
+      "Random search",
+      "DFS",
+      "None"
+    ],
+    "answer": "Search using rules of thumb to find solutions faster"
+  },
+  {
+    "id": "cse_ai_15",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is Knowledge Representation?",
+    "options": [
+      "Ways to store facts for AI reasoning",
+      "Books",
+      "None",
+      "Databases strictly"
+    ],
+    "answer": "Ways to store facts for AI reasoning"
+  },
+  {
+    "id": "cse_ai_16",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is BFS in AI?",
+    "options": [
+      "None",
+      "Breadth-First Search",
+      "Base First System",
+      "Big Fast Search"
+    ],
+    "answer": "Breadth-First Search"
+  },
+  {
+    "id": "cse_ai_17",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "Wait, what is 'fuzzy logic'?",
+    "options": [
+      "Clear logic",
+      "Handles partial truth (0 to 1)",
+      "A mistake",
+      "None"
+    ],
+    "answer": "Handles partial truth (0 to 1)"
+  },
+  {
+    "id": "cse_ai_18",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is an Intelligent Agent?",
+    "options": [
+      "A smart person",
+      "System that perceives and acts on environment",
+      "None",
+      "A virus"
+    ],
+    "answer": "System that perceives and acts on environment"
+  },
+  {
+    "id": "cse_ai_19",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "Wait, what is A* Search?",
+    "options": [
+      "Informed search using cost + heuristic",
+      "Math formula",
+      "None",
+      "Random search"
+    ],
+    "answer": "Informed search using cost + heuristic"
+  },
+  {
+    "id": "cse_ai_20",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is Deep Learning?",
+    "options": [
+      "ML with many-layered neural networks",
+      "None",
+      "Reading books",
+      "Learning in deep sea"
+    ],
+    "answer": "ML with many-layered neural networks"
+  },
+  {
+    "id": "cse_ai_21",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Explain Reinforcement Learning?",
+    "options": [
+      "Reading manual",
+      "Learning by heart",
+      "Learning via rewards and punishments",
+      "None"
+    ],
+    "answer": "Learning via rewards and punishments"
+  },
+  {
+    "id": "cse_ai_22",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "What is GAN?",
+    "options": [
+      "None",
+      "Global Area Net",
+      "General Access Node",
+      "Generative Adversarial Network"
+    ],
+    "answer": "Generative Adversarial Network"
+  },
+  {
+    "id": "cse_ai_23",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Alpha-Beta pruning?",
+    "options": [
+      "Cutting trees",
+      "UI design",
+      "None",
+      "Reducing nodes in Minimax search"
+    ],
+    "answer": "Reducing nodes in Minimax search"
+  },
+  {
+    "id": "cse_ai_24",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Explain 'Singularity'?",
+    "options": [
+      "None",
+      "A bug",
+      "Machines exceeding human intelligence",
+      "Single machine"
+    ],
+    "answer": "Machines exceeding human intelligence"
+  },
+  {
+    "id": "cse_ai_25",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "What is LSTM?",
+    "options": [
+      "List Source Tech Main",
+      "None",
+      "Large Scale Tool",
+      "Long Short-Term Memory (Type of RNN)"
+    ],
+    "answer": "Long Short-Term Memory (Type of RNN)"
+  },
+  {
+    "id": "cse_ai_26",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "What is Transformer architecture?",
+    "options": [
+      "Deep learning model for NLP (Attention)",
+      "None",
+      "Graphics tool",
+      "Electrical device"
+    ],
+    "answer": "Deep learning model for NLP (Attention)"
+  },
+  {
+    "id": "cse_ai_27",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Explain 'Explainable AI' (XAI)?",
+    "options": [
+      "Talking AI",
+      "Simple AI",
+      "AI that provides reasons for actions",
+      "None"
+    ],
+    "answer": "AI that provides reasons for actions"
+  },
+  {
+    "id": "cse_ai_28",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Self-driving cars use?",
+    "options": [
+      "None",
+      "Deep Learning + Computer Vision",
+      "Remote control",
+      "Only GPS"
+    ],
+    "answer": "Deep Learning + Computer Vision"
+  },
+  {
+    "id": "cse_ai_29",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Wait, what is Swarm Intelligence?",
+    "options": [
+      "Collective behavior of decentralized systems (Ants)",
+      "Crowd control",
+      "Smart bees only",
+      "None"
+    ],
+    "answer": "Collective behavior of decentralized systems (Ants)"
+  },
+  {
+    "id": "cse_ai_30",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Bayesian Networks represent?",
+    "options": [
+      "Network of PCs",
+      "List of facts",
+      "Probabilistic relationships among variables",
+      "None"
+    ],
+    "answer": "Probabilistic relationships among variables"
+  },
+  {
+    "id": "cse_ai_31",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Can AI feel emotions?",
+    "options": [
+      "Yes",
+      "No (Normally machines don't)",
+      "Maybe",
+      "None"
+    ],
+    "answer": "No (Normally machines don't)"
+  },
+  {
+    "id": "cse_ai_32",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Which is an AI assistant?",
+    "options": [
+      "None",
+      "Calculator",
+      "MS Paint",
+      "Google Assistant"
+    ],
+    "answer": "Google Assistant"
+  },
+  {
+    "id": "cse_ai_33",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Data needed for AI?",
+    "options": [
+      "Yes (Usually lot of data)",
+      "Only for robots",
+      "No",
+      "None"
+    ],
+    "answer": "Yes (Usually lot of data)"
+  },
+  {
+    "id": "cse_ai_34",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is 'training'?",
+    "options": [
+      "None",
+      "Process of AI learning from data",
+      "Running a race",
+      "Buying data"
+    ],
+    "answer": "Process of AI learning from data"
+  },
+  {
+    "id": "cse_ai_35",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Recommendation system example?",
+    "options": [
+      "None",
+      "Weather report",
+      "Netflix suggestions",
+      "Time display"
+    ],
+    "answer": "Netflix suggestions"
+  },
+  {
+    "id": "cse_ai_36",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "Supervised learning uses?",
+    "options": [
+      "Unlabeled data",
+      "Labeled data",
+      "None",
+      "Random data"
+    ],
+    "answer": "Labeled data"
+  },
+  {
+    "id": "cse_ai_37",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "Unsupervised learning finds?",
+    "options": [
+      "None",
+      "Speed",
+      "Patterns in unlabeled data",
+      "Correct answers"
+    ],
+    "answer": "Patterns in unlabeled data"
+  },
+  {
+    "id": "cse_ai_38",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "What is a Perceptron?",
+    "options": [
+      "Simple artificial neuron",
+      "A sensor",
+      "A type of goal",
+      "None"
+    ],
+    "answer": "Simple artificial neuron"
+  },
+  {
+    "id": "cse_ai_39",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "Sigmoid function range?",
+    "options": [
+      "-1 to 1",
+      "Unbounded",
+      "0 to 1",
+      "None"
+    ],
+    "answer": "0 to 1"
+  },
+  {
+    "id": "cse_ai_40",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Intermediate",
+    "question": "Clustering is part of?",
+    "options": [
+      "Supervised Learning",
+      "Logic strictly",
+      "None",
+      "Unsupervised Learning"
+    ],
+    "answer": "Unsupervised Learning"
+  },
+  {
+    "id": "cse_ai_41",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Backpropagation used for?",
+    "options": [
+      "Training neural networks",
+      "Search",
+      "None",
+      "Graphics"
+    ],
+    "answer": "Training neural networks"
+  },
+  {
+    "id": "cse_ai_42",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Convolutional Neural Networks (CNN) for?",
+    "options": [
+      "Math",
+      "None",
+      "Speech",
+      "Images"
+    ],
+    "answer": "Images"
+  },
+  {
+    "id": "cse_ai_43",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Recurrent Neural Networks (RNN) for?",
+    "options": [
+      "Static facts",
+      "None",
+      "Images",
+      "Sequential data"
+    ],
+    "answer": "Sequential data"
+  },
+  {
+    "id": "cse_ai_44",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Fine-tuning means?",
+    "options": [
+      "Tuning radio",
+      "None",
+      "Adjusting pre-trained model for new task",
+      "Fixing bugs"
+    ],
+    "answer": "Adjusting pre-trained model for new task"
+  },
+  {
+    "id": "cse_ai_45",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Advanced",
+    "question": "Overfitting means?",
+    "options": [
+      "Model is perfect",
+      "Model performs well on training but poorly on new data",
+      "None",
+      "Code is long"
+    ],
+    "answer": "Model performs well on training but poorly on new data"
+  },
+  {
+    "id": "cse_ai_46",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Strong AI vs Weak AI?",
+    "options": [
+      "None",
+      "Same",
+      "Weak is broken",
+      "Strong has consciousness, Weak is targeted"
+    ],
+    "answer": "Strong has consciousness, Weak is targeted"
+  },
+  {
+    "id": "cse_ai_47",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Is AI part of CS?",
+    "options": [
+      "Yes",
+      "No",
+      "Part of Arts",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_ai_48",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "What is 'bias' in AI?",
+    "options": [
+      "None",
+      "Prejudice in data/algorithm",
+      "A speed tool",
+      "A straight line"
+    ],
+    "answer": "Prejudice in data/algorithm"
+  },
+  {
+    "id": "cse_ai_49",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Cloud AI example?",
+    "options": [
+      "Calculator",
+      "None",
+      "Word",
+      "AWS SageMaker"
+    ],
+    "answer": "AWS SageMaker"
+  },
+  {
+    "id": "cse_ai_50",
+    "branch": "CSE",
+    "subject": "Artificial Intelligence",
+    "level": "Beginner",
+    "question": "Future of AI?",
+    "options": [
+      "None",
+      "Machines will eat all",
+      "Promising but needs safety",
+      "Fixed"
+    ],
+    "answer": "Promising but needs safety"
+  }
+]

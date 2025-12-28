@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_se_01",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is Software Engineering?",
+    "options": [
+      "Application of engineering to software development",
+      "Buying software",
+      "Writing code only",
+      "None"
+    ],
+    "answer": "Application of engineering to software development"
+  },
+  {
+    "id": "cse_se_02",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is SDLC?",
+    "options": [
+      "Software Data List Code",
+      "System Design Life Code",
+      "None",
+      "Software Development Life Cycle"
+    ],
+    "answer": "Software Development Life Cycle"
+  },
+  {
+    "id": "cse_se_03",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is Waterfall model?",
+    "options": [
+      "Fast development",
+      "Iterative development",
+      "Linear sequential development",
+      "None"
+    ],
+    "answer": "Linear sequential development"
+  },
+  {
+    "id": "cse_se_04",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is Agile?",
+    "options": [
+      "Fixed development",
+      "None",
+      "Slow development",
+      "Iterative and incremental development"
+    ],
+    "answer": "Iterative and incremental development"
+  },
+  {
+    "id": "cse_se_05",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is SRS?",
+    "options": [
+      "None",
+      "Software Risk Source",
+      "System Run Source",
+      "Software Requirements Specification"
+    ],
+    "answer": "Software Requirements Specification"
+  },
+  {
+    "id": "cse_se_06",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "Who is a stakeholder?",
+    "options": [
+      "None",
+      "Developer only",
+      "Anyone affected by the project",
+      "Client only"
+    ],
+    "answer": "Anyone affected by the project"
+  },
+  {
+    "id": "cse_se_07",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is unit testing?",
+    "options": [
+      "Testing hardware",
+      "Testing individual components",
+      "None",
+      "Testing whole system"
+    ],
+    "answer": "Testing individual components"
+  },
+  {
+    "id": "cse_se_08",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is a bug?",
+    "options": [
+      "An error in software",
+      "None",
+      "A fast runner",
+      "An insect"
+    ],
+    "answer": "An error in software"
+  },
+  {
+    "id": "cse_se_09",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is version control?",
+    "options": [
+      "Deleting code",
+      "None",
+      "Buying code",
+      "Managing changes to code over time"
+    ],
+    "answer": "Managing changes to code over time"
+  },
+  {
+    "id": "cse_se_10",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is Git?",
+    "options": [
+      "A programming language",
+      "None",
+      "A browser",
+      "A distributed version control system"
+    ],
+    "answer": "A distributed version control system"
+  },
+  {
+    "id": "cse_se_11",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is Scrum?",
+    "options": [
+      "An Agile framework for project management",
+      "None",
+      "A testing tool",
+      "A coding language"
+    ],
+    "answer": "An Agile framework for project management"
+  },
+  {
+    "id": "cse_se_12",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is a User Story?",
+    "options": [
+      "A bug report",
+      "None",
+      "User's biography",
+      "Small unit of work expressed from user perspective"
+    ],
+    "answer": "Small unit of work expressed from user perspective"
+  },
+  {
+    "id": "cse_se_13",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is black-box testing?",
+    "options": [
+      "Testing without knowing internal code",
+      "None",
+      "Hardware testing",
+      "Testing code knowledge"
+    ],
+    "answer": "Testing without knowing internal code"
+  },
+  {
+    "id": "cse_se_14",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is white-box testing?",
+    "options": [
+      "Testing with knowledge of internal code",
+      "Deleting code",
+      "None",
+      "Testing UI only"
+    ],
+    "answer": "Testing with knowledge of internal code"
+  },
+  {
+    "id": "cse_se_15",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is refactoring?",
+    "options": [
+      "Rewriting whole code",
+      "Adding new features",
+      "Improving internal structure without changing behavior",
+      "None"
+    ],
+    "answer": "Improving internal structure without changing behavior"
+  },
+  {
+    "id": "cse_se_16",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is technical debt?",
+    "options": [
+      "Buying hardware",
+      "None",
+      "Unpaid bills",
+      "Cost of choosing easy solution over better one"
+    ],
+    "answer": "Cost of choosing easy solution over better one"
+  },
+  {
+    "id": "cse_se_17",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is CI/CD?",
+    "options": [
+      "None",
+      "Continuous Integration / Continuous Deployment",
+      "Critical Input / Critical Data",
+      "Code Info / Code Design"
+    ],
+    "answer": "Continuous Integration / Continuous Deployment"
+  },
+  {
+    "id": "cse_se_18",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is Coupling?",
+    "options": [
+      "None",
+      "Degree of interdependence between modules",
+      "Joining two wires",
+      "Memory allocation"
+    ],
+    "answer": "Degree of interdependence between modules"
+  },
+  {
+    "id": "cse_se_19",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is Cohesion?",
+    "options": [
+      "None",
+      "Merging files",
+      "Degree to which elements inside module belong together",
+      "Breaking modules"
+    ],
+    "answer": "Degree to which elements inside module belong together"
+  },
+  {
+    "id": "cse_se_20",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "Spiral model handles?",
+    "options": [
+      "Speed",
+      "Risk analysis",
+      "None",
+      "Design only"
+    ],
+    "answer": "Risk analysis"
+  },
+  {
+    "id": "cse_se_21",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "What are Design Patterns?",
+    "options": [
+      "Drawing tools",
+      "None",
+      "Reusable solutions to common problems",
+      "UI themes"
+    ],
+    "answer": "Reusable solutions to common problems"
+  },
+  {
+    "id": "cse_se_22",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Explain Singleton pattern?",
+    "options": [
+      "None",
+      "Deletes objects",
+      "Private class",
+      "Ensures class has only one instance"
+    ],
+    "answer": "Ensures class has only one instance"
+  },
+  {
+    "id": "cse_se_23",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "What is SOLID?",
+    "options": [
+      "Hard software",
+      "None",
+      "Static Object List Internal Data",
+      "Acronym for 5 design principles for maintainable code"
+    ],
+    "answer": "Acronym for 5 design principles for maintainable code"
+  },
+  {
+    "id": "cse_se_24",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Explain Regression testing?",
+    "options": [
+      "Verifying that new changes didn't break old features",
+      "None",
+      "Testing speed",
+      "Testing logic"
+    ],
+    "answer": "Verifying that new changes didn't break old features"
+  },
+  {
+    "id": "cse_se_25",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "What is Microservices?",
+    "options": [
+      "None",
+      "Architectural style with small autonomous services",
+      "Small computers",
+      "One large service"
+    ],
+    "answer": "Architectural style with small autonomous services"
+  },
+  {
+    "id": "cse_se_26",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "What is TDD?",
+    "options": [
+      "Test-Driven Development",
+      "Total Design Data",
+      "None",
+      "Tech Data Design"
+    ],
+    "answer": "Test-Driven Development"
+  },
+  {
+    "id": "cse_se_27",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Explain Quality Assurance (QA)?",
+    "options": [
+      "None",
+      "Buying software",
+      "Process focused on providing confidence that quality requirements are met",
+      "Fixing bugs strictly"
+    ],
+    "answer": "Process focused on providing confidence that quality requirements are met"
+  },
+  {
+    "id": "cse_se_28",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is Formal Methods?",
+    "options": [
+      "Mathematical techniques for specification and verification",
+      "Design tools",
+      "None",
+      "Social skills"
+    ],
+    "answer": "Mathematical techniques for specification and verification"
+  },
+  {
+    "id": "cse_se_29",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Software Configuration Management (SCM)?",
+    "options": [
+      "None",
+      "Deletions",
+      "Tracking and controlling changes in software",
+      "Setting up PCs"
+    ],
+    "answer": "Tracking and controlling changes in software"
+  },
+  {
+    "id": "cse_se_30",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "What is Capability Maturity Model (CMM)?",
+    "options": [
+      "Framework to improve development processes",
+      "UI model",
+      "Hard drive model",
+      "None"
+    ],
+    "answer": "Framework to improve development processes"
+  },
+  {
+    "id": "cse_se_31",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "Which is a phase in SDLC?",
+    "options": [
+      "Testing",
+      "Coding",
+      "All of above",
+      "Design"
+    ],
+    "answer": "All of above"
+  },
+  {
+    "id": "cse_se_32",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "Prototype is?",
+    "options": [
+      "Working model of the product",
+      "The final product",
+      "Draft paper",
+      "None"
+    ],
+    "answer": "Working model of the product"
+  },
+  {
+    "id": "cse_se_33",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "Is documentation important?",
+    "options": [
+      "Only for clients",
+      "No",
+      "Yes",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_se_34",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "UML means?",
+    "options": [
+      "User Mark Link",
+      "Unified Modeling Language",
+      "None",
+      "Universal Main Logic"
+    ],
+    "answer": "Unified Modeling Language"
+  },
+  {
+    "id": "cse_se_35",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "Who is a Project Manager?",
+    "options": [
+      "The coder",
+      "None",
+      "The user",
+      "Person responsible for leading the project"
+    ],
+    "answer": "Person responsible for leading the project"
+  },
+  {
+    "id": "cse_se_36",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "Incremental model means?",
+    "options": [
+      "None",
+      "Linear development",
+      "Slow development",
+      "Phased developments delivered in parts"
+    ],
+    "answer": "Phased developments delivered in parts"
+  },
+  {
+    "id": "cse_se_37",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "Integration testing?",
+    "options": [
+      "UI testing",
+      "Testing one unit",
+      "Ensuring modules work together",
+      "None"
+    ],
+    "answer": "Ensuring modules work together"
+  },
+  {
+    "id": "cse_se_38",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is Alpha testing?",
+    "options": [
+      "Testing by developers/in-house",
+      "Testing by users",
+      "None",
+      "Final testing"
+    ],
+    "answer": "Testing by developers/in-house"
+  },
+  {
+    "id": "cse_se_39",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "What is Beta testing?",
+    "options": [
+      "Testing by actual users",
+      "Hardware testing",
+      "In-house testing",
+      "None"
+    ],
+    "answer": "Testing by actual users"
+  },
+  {
+    "id": "cse_se_40",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Intermediate",
+    "question": "Software maintenance Types?",
+    "options": [
+      "Daily and Weekly",
+      "Fast and Slow only",
+      "Corrective, Adaptive, Perfective, Preventive",
+      "None"
+    ],
+    "answer": "Corrective, Adaptive, Perfective, Preventive"
+  },
+  {
+    "id": "cse_se_41",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Case tool purpose?",
+    "options": [
+      "Automate development tasks",
+      "Repair hardware",
+      "None",
+      "Pack software"
+    ],
+    "answer": "Automate development tasks"
+  },
+  {
+    "id": "cse_se_42",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Cyclomatic complexity?",
+    "options": [
+      "None",
+      "Measures bugs",
+      "Measures program complexity via control flow",
+      "Measures lines of code"
+    ],
+    "answer": "Measures program complexity via control flow"
+  },
+  {
+    "id": "cse_se_43",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "State transition testing?",
+    "options": [
+      "None",
+      "Testing UI colors",
+      "Testing speed",
+      "Testing based on state changes"
+    ],
+    "answer": "Testing based on state changes"
+  },
+  {
+    "id": "cse_se_44",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Maintainability means?",
+    "options": [
+      "Ease of use",
+      "Ease with which software can be modified",
+      "Security level",
+      "None"
+    ],
+    "answer": "Ease with which software can be modified"
+  },
+  {
+    "id": "cse_se_45",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Advanced",
+    "question": "Six Sigma in SE?",
+    "options": [
+      "Security protocol",
+      "None",
+      "New language",
+      "Process improvement methodology"
+    ],
+    "answer": "Process improvement methodology"
+  },
+  {
+    "id": "cse_se_46",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "Is coding same as engineering?",
+    "options": [
+      "No (Engineering is broader)",
+      "Depends",
+      "Yes",
+      "None"
+    ],
+    "answer": "No (Engineering is broader)"
+  },
+  {
+    "id": "cse_se_47",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "Smallest unit of code?",
+    "options": [
+      "Program",
+      "Module",
+      "Function/Method",
+      "None"
+    ],
+    "answer": "Function/Method"
+  },
+  {
+    "id": "cse_se_48",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is a deploy?",
+    "options": [
+      "None",
+      "Releasing software to environment",
+      "Testing code",
+      "Deleting code"
+    ],
+    "answer": "Releasing software to environment"
+  },
+  {
+    "id": "cse_se_49",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is scalability?",
+    "options": [
+      "Number of files",
+      "Ability to handle growing work",
+      "Size of screen",
+      "None"
+    ],
+    "answer": "Ability to handle growing work"
+  },
+  {
+    "id": "cse_se_50",
+    "branch": "CSE",
+    "subject": "Software Engineering",
+    "level": "Beginner",
+    "question": "What is a commit?",
+    "options": [
+      "Saving changes to repository",
+      "None",
+      "Sending email",
+      "Crashes"
+    ],
+    "answer": "Saving changes to repository"
+  }
+]

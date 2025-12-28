@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_web_01",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "What does HTML stand for?",
+    "options": [
+      "None",
+      "Hyper Text Markup Language",
+      "Hyper links and Text Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "id": "cse_web_02",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "None",
+      "Creative Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "id": "cse_web_03",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Tag for largest heading?",
+    "options": [
+      "<h6>",
+      "<head>",
+      "<heading>",
+      "<h1>"
+    ],
+    "answer": "<h1>"
+  },
+  {
+    "id": "cse_web_04",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Tag for line break?",
+    "options": [
+      "None",
+      "<break>",
+      "<br>",
+      "<lb>"
+    ],
+    "answer": "<br>"
+  },
+  {
+    "id": "cse_web_05",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Background color in CSS?",
+    "options": [
+      "color",
+      "background-color",
+      "None",
+      "bgcolor"
+    ],
+    "answer": "background-color"
+  },
+  {
+    "id": "cse_web_06",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Hyperlink tag?",
+    "options": [
+      "<href>",
+      "<link>",
+      "None",
+      "<a>"
+    ],
+    "answer": "<a>"
+  },
+  {
+    "id": "cse_web_07",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Image tag?",
+    "options": [
+      "<picture>",
+      "None",
+      "<img>",
+      "<image>"
+    ],
+    "answer": "<img>"
+  },
+  {
+    "id": "cse_web_08",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Correct way to write JS alert?",
+    "options": [
+      "alert('Hi')",
+      "msg('Hi')",
+      "box('Hi')",
+      "None"
+    ],
+    "answer": "alert('Hi')"
+  },
+  {
+    "id": "cse_web_09",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Is HTML6 official?",
+    "options": [
+      "No",
+      "Coming tomorrow",
+      "None",
+      "Yes"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_web_10",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "JS script tag position?",
+    "options": [
+      "Can be in <head> or <body>",
+      "Only in <body>",
+      "None",
+      "Only in <head>"
+    ],
+    "answer": "Can be in <head> or <body>"
+  },
+  {
+    "id": "cse_web_11",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "What is DOM?",
+    "options": [
+      "None",
+      "Data Object Mode",
+      "Digital Object Main",
+      "Document Object Model"
+    ],
+    "answer": "Document Object Model"
+  },
+  {
+    "id": "cse_web_12",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "CSS Flexbox purpose?",
+    "options": [
+      "None",
+      "Layout design",
+      "Coloring",
+      "Animation strictly"
+    ],
+    "answer": "Layout design"
+  },
+  {
+    "id": "cse_web_13",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "What is AJAX?",
+    "options": [
+      "A JS framework",
+      "None",
+      "A CSS tool",
+      "Asynchronous JavaScript And XML"
+    ],
+    "answer": "Asynchronous JavaScript And XML"
+  },
+  {
+    "id": "cse_web_14",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "What is a JSON?",
+    "options": [
+      "Java Script Order Number",
+      "Data format",
+      "None",
+      "JavaScript Object Notation"
+    ],
+    "answer": "JavaScript Object Notation"
+  },
+  {
+    "id": "cse_web_15",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "Responsive Design means?",
+    "options": [
+      "Nice colors",
+      "None",
+      "Fast loading",
+      "Web adapts to different screen sizes"
+    ],
+    "answer": "Web adapts to different screen sizes"
+  },
+  {
+    "id": "cse_web_16",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "Media Query purpose?",
+    "options": [
+      "Add videos",
+      "Apply CSS based on device characteristics",
+      "Play audio",
+      "None"
+    ],
+    "answer": "Apply CSS based on device characteristics"
+  },
+  {
+    "id": "cse_web_17",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "Bootstrap is?",
+    "options": [
+      "Browser",
+      "None",
+      "Programming language",
+      "CSS Framework"
+    ],
+    "answer": "CSS Framework"
+  },
+  {
+    "id": "cse_web_18",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "Wait, what is 'local storage'?",
+    "options": [
+      "Temporary cache",
+      "None",
+      "Storing data in browser without expiration",
+      "Cloud storage"
+    ],
+    "answer": "Storing data in browser without expiration"
+  },
+  {
+    "id": "cse_web_19",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "Wait, what is 'session storage'?",
+    "options": [
+      "Storing data for session duration",
+      "Permanent storage",
+      "Server storage",
+      "None"
+    ],
+    "answer": "Storing data for session duration"
+  },
+  {
+    "id": "cse_web_20",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "What is REST?",
+    "options": [
+      "Safe Tool",
+      "Representational State Transfer",
+      "Real Easy State Tool",
+      "None"
+    ],
+    "answer": "Representational State Transfer"
+  },
+  {
+    "id": "cse_web_21",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "What is React?",
+    "options": [
+      "None",
+      "JS library for building UIs",
+      "A browser",
+      "A Server"
+    ],
+    "answer": "JS library for building UIs"
+  },
+  {
+    "id": "cse_web_22",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Wait, what is Virtual DOM (React)?",
+    "options": [
+      "None",
+      "Lightweight copy of real DOM",
+      "A CSS tool",
+      "A fake website"
+    ],
+    "answer": "Lightweight copy of real DOM"
+  },
+  {
+    "id": "cse_web_23",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "What is Node.js?",
+    "options": [
+      "JS runtime environment for server-side",
+      "A DB",
+      "A browser",
+      "None"
+    ],
+    "answer": "JS runtime environment for server-side"
+  },
+  {
+    "id": "cse_web_24",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "What is TypeScript?",
+    "options": [
+      "Superset of JS with static types",
+      "C++ for web",
+      "New JS version",
+      "None"
+    ],
+    "answer": "Superset of JS with static types"
+  },
+  {
+    "id": "cse_web_25",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Web Workers purpose?",
+    "options": [
+      "None",
+      "Running scripts in background threads",
+      "Creating workers",
+      "Fast UI"
+    ],
+    "answer": "Running scripts in background threads"
+  },
+  {
+    "id": "cse_web_26",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Explain CORS?",
+    "options": [
+      "Cyber Order Security",
+      "None",
+      "Cross-Origin Resource Sharing",
+      "Code Order Resource Source"
+    ],
+    "answer": "Cross-Origin Resource Sharing"
+  },
+  {
+    "id": "cse_web_27",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "What is SEO?",
+    "options": [
+      "Site Easy Online",
+      "None",
+      "Search Engine Optimization",
+      "Secure Engine Order"
+    ],
+    "answer": "Search Engine Optimization"
+  },
+  {
+    "id": "cse_web_28",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Wait, what is PWA?",
+    "options": [
+      "None",
+      "Progressive Web App",
+      "Public Web Area",
+      "Private Web Access"
+    ],
+    "answer": "Progressive Web App"
+  },
+  {
+    "id": "cse_web_29",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "What is JWT?",
+    "options": [
+      "JSON Web Token",
+      "Java Web Tool",
+      "None",
+      "Joint Web Tech"
+    ],
+    "answer": "JSON Web Token"
+  },
+  {
+    "id": "cse_web_30",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "GraphQL is for?",
+    "options": [
+      "None",
+      "Drawing graphs",
+      "Animation",
+      "Query language for APIs"
+    ],
+    "answer": "Query language for APIs"
+  },
+  {
+    "id": "cse_web_31",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Which is for list item?",
+    "options": [
+      "<ul>",
+      "None",
+      "<ol>",
+      "<li>"
+    ],
+    "answer": "<li>"
+  },
+  {
+    "id": "cse_web_32",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Unordered list tag?",
+    "options": [
+      "<ul>",
+      "<list>",
+      "None",
+      "<ol>"
+    ],
+    "answer": "<ul>"
+  },
+  {
+    "id": "cse_web_33",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Ordered list tag?",
+    "options": [
+      "<ul>",
+      "<list>",
+      "None",
+      "<ol>"
+    ],
+    "answer": "<ol>"
+  },
+  {
+    "id": "cse_web_34",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "CSS comment style?",
+    "options": [
+      "None",
+      "/* */",
+      "//",
+      "<!-- -->"
+    ],
+    "answer": "/* */"
+  },
+  {
+    "id": "cse_web_35",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Font size in CSS?",
+    "options": [
+      "None",
+      "text-size",
+      "size",
+      "font-size"
+    ],
+    "answer": "font-size"
+  },
+  {
+    "id": "cse_web_36",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "HTML5 semantic tag?",
+    "options": [
+      "<span>",
+      "<article>",
+      "None",
+      "<div>"
+    ],
+    "answer": "<article>"
+  },
+  {
+    "id": "cse_web_37",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "CSS Grid vs Flexbox?",
+    "options": [
+      "Flex is 3D",
+      "Same",
+      "Grid is 2D, Flex is 1D",
+      "None"
+    ],
+    "answer": "Grid is 2D, Flex is 1D"
+  },
+  {
+    "id": "cse_web_38",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "'defer' in script tag?",
+    "options": [
+      "None",
+      "Stops parsing",
+      "Loads script in background, execute after parse",
+      "Deletes script"
+    ],
+    "answer": "Loads script in background, execute after parse"
+  },
+  {
+    "id": "cse_web_39",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "What is a Polyfill?",
+    "options": [
+      "CSS filter",
+      "None",
+      "A new browser",
+      "Code that provides modern features to old browsers"
+    ],
+    "answer": "Code that provides modern features to old browsers"
+  },
+  {
+    "id": "cse_web_40",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Intermediate",
+    "question": "Sass is?",
+    "options": [
+      "CSS Preprocessor",
+      "None",
+      "A Server",
+      "JS library"
+    ],
+    "answer": "CSS Preprocessor"
+  },
+  {
+    "id": "cse_web_41",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Babel purpose?",
+    "options": [
+      "Security tool",
+      "Transpiling modern JS to old versions",
+      "None",
+      "Design tool"
+    ],
+    "answer": "Transpiling modern JS to old versions"
+  },
+  {
+    "id": "cse_web_42",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Webpack purpose?",
+    "options": [
+      "Testing",
+      "Module bundler",
+      "None",
+      "Editing code"
+    ],
+    "answer": "Module bundler"
+  },
+  {
+    "id": "cse_web_43",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Redux used for?",
+    "options": [
+      "DB connectivity",
+      "None",
+      "UI design",
+      "State management"
+    ],
+    "answer": "State management"
+  },
+  {
+    "id": "cse_web_44",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Docker helps in?",
+    "options": [
+      "None",
+      "Drawing",
+      "Emails",
+      "Containerization"
+    ],
+    "answer": "Containerization"
+  },
+  {
+    "id": "cse_web_45",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Advanced",
+    "question": "Serverless architecture?",
+    "options": [
+      "None",
+      "No servers used ever",
+      "Managing services without managing servers",
+      "Only clients"
+    ],
+    "answer": "Managing services without managing servers"
+  },
+  {
+    "id": "cse_web_46",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Default port for HTTP?",
+    "options": [
+      "22",
+      "443",
+      "None",
+      "80"
+    ],
+    "answer": "80"
+  },
+  {
+    "id": "cse_web_47",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Default port for HTTPS?",
+    "options": [
+      "None",
+      "443",
+      "80",
+      "25"
+    ],
+    "answer": "443"
+  },
+  {
+    "id": "cse_web_48",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "What is <a> tag for?",
+    "options": [
+      "None",
+      "Bold",
+      "Images",
+      "Links"
+    ],
+    "answer": "Links"
+  },
+  {
+    "id": "cse_web_49",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Does CSS need HTML?",
+    "options": [
+      "Only in Java",
+      "Yes (normally)",
+      "No",
+      "None"
+    ],
+    "answer": "Yes (normally)"
+  },
+  {
+    "id": "cse_web_50",
+    "branch": "CSE",
+    "subject": "Web Technologies",
+    "level": "Beginner",
+    "question": "Which is a browser?",
+    "options": [
+      "Windows",
+      "Chrome",
+      "Python",
+      "None"
+    ],
+    "answer": "Chrome"
+  }
+]

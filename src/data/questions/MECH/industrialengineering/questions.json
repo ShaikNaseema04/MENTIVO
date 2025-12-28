@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_ie_01",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "What is Industrial Engineering?",
+    "options": [
+      "Only fixing lights strictly",
+      "None",
+      "Building car engines manually",
+      "Design and improvement of integrated systems of people, materials, info"
+    ],
+    "answer": "Design and improvement of integrated systems of people, materials, info"
+  },
+  {
+    "id": "mech_ie_02",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "What is Method Study?",
+    "options": [
+      "None",
+      "Systematic recording and examination of ways of doing work",
+      "Reading a book strictly",
+      "A type of music strictly"
+    ],
+    "answer": "Systematic recording and examination of ways of doing work"
+  },
+  {
+    "id": "mech_ie_03",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Work Measurement purpose?",
+    "options": [
+      "None",
+      "To measure height of worker strictly",
+      "To determine time for a qualified worker to do a task",
+      "To measure room temp"
+    ],
+    "answer": "To determine time for a qualified worker to do a task"
+  },
+  {
+    "id": "mech_ie_04",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Wait, what is Ergonomics?",
+    "options": [
+      "Design of equipment for human comfort and efficiency",
+      "Study of insects strictly",
+      "None",
+      "A type of fuel"
+    ],
+    "answer": "Design of equipment for human comfort and efficiency"
+  },
+  {
+    "id": "mech_ie_05",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Productivity = ?",
+    "options": [
+      "Fixed 100",
+      "None",
+      "Output / Input",
+      "Money * Time"
+    ],
+    "answer": "Output / Input"
+  },
+  {
+    "id": "mech_ie_06",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "What is an Incentive?",
+    "options": [
+      "Reward to encourage higher productivity",
+      "None",
+      "A type of tool",
+      "A punishment strictly"
+    ],
+    "answer": "Reward to encourage higher productivity"
+  },
+  {
+    "id": "mech_ie_07",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Wait, what is 'Standard Time'?",
+    "options": [
+      "Basic time + Allowances",
+      "None",
+      "Lunch time strictly",
+      "End of day strictly"
+    ],
+    "answer": "Basic time + Allowances"
+  },
+  {
+    "id": "mech_ie_08",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "What are 'Allowances' in work study?",
+    "options": [
+      "Extra time for fatigue, personal needs, etc.",
+      "Spending money strictly",
+      "None",
+      "Bonus salary strictly"
+    ],
+    "answer": "Extra time for fatigue, personal needs, etc."
+  },
+  {
+    "id": "mech_ie_09",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Wait, what is a 'Flow Process Chart'?",
+    "options": [
+      "Graphic representation of sequence of all operations",
+      "A map of the city",
+      "None",
+      "A financial chart strictly"
+    ],
+    "answer": "Graphic representation of sequence of all operations"
+  },
+  {
+    "id": "mech_ie_10",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Multiple Activity Chart used for?",
+    "options": [
+      "Drawing gears strictly",
+      "None",
+      "Playing games strictly",
+      "Studying relationship between man and machine"
+    ],
+    "answer": "Studying relationship between man and machine"
+  },
+  {
+    "id": "mech_ie_11",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Therbligs are?",
+    "options": [
+      "Computer bugs strictly",
+      "Types of engines strictly",
+      "17 basic motions used in time/motion study",
+      "None"
+    ],
+    "answer": "17 basic motions used in time/motion study"
+  },
+  {
+    "id": "mech_ie_12",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Wait, who developed Therbligs?",
+    "options": [
+      "Issac Newton strictly",
+      "None",
+      "Frank and Lillian Gilbreth",
+      "Albert Einstein"
+    ],
+    "answer": "Frank and Lillian Gilbreth"
+  },
+  {
+    "id": "mech_ie_13",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "What is PMTS?",
+    "options": [
+      "Predetermined Motion Time Systems",
+      "Power Main Tech System",
+      "None",
+      "Project Management Tool Set"
+    ],
+    "answer": "Predetermined Motion Time Systems"
+  },
+  {
+    "id": "mech_ie_14",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Line Balancing'?",
+    "options": [
+      "Assigning tasks so workstations have equal work time",
+      "Drawing a straight line",
+      "None",
+      "Walking on a wire strictly"
+    ],
+    "answer": "Assigning tasks so workstations have equal work time"
+  },
+  {
+    "id": "mech_ie_15",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Plant Location choice depends on?",
+    "options": [
+      "Color of land",
+      "CEO's home location strictly",
+      "Raw material availability, market, labor, etc.",
+      "None"
+    ],
+    "answer": "Raw material availability, market, labor, etc."
+  },
+  {
+    "id": "mech_ie_16",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Wait, Product Layout vs Process?",
+    "options": [
+      "Process is for robots only",
+      "Same strictly",
+      "Product is for high volume, Process for variety",
+      "None"
+    ],
+    "answer": "Product is for high volume, Process for variety"
+  },
+  {
+    "id": "mech_ie_17",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Materials Handling principle?",
+    "options": [
+      "Carry manually strictly",
+      "Maximize handling strictly",
+      "None",
+      "Minimize handling distance and cost"
+    ],
+    "answer": "Minimize handling distance and cost"
+  },
+  {
+    "id": "mech_ie_18",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Obsolescence'?",
+    "options": [
+      "None",
+      "Asset becoming outdated due to tech progress",
+      "Asset breaking strictly",
+      "Asset being stolen"
+    ],
+    "answer": "Asset becoming outdated due to tech progress"
+  },
+  {
+    "id": "mech_ie_19",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Depreciation?",
+    "options": [
+      "Total price strictly",
+      "Increase in value strictly",
+      "None",
+      "Decrease in value of asset over time"
+    ],
+    "answer": "Decrease in value of asset over time"
+  },
+  {
+    "id": "mech_ie_20",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is Value Engineering?",
+    "options": [
+      "None",
+      "Drawing engines strictly",
+      "Making things expensive strictly",
+      "Optimizing function vs cost of product"
+    ],
+    "answer": "Optimizing function vs cost of product"
+  },
+  {
+    "id": "mech_ie_21",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Queuing Theory'?",
+    "options": [
+      "Mathematical study of waiting lines",
+      "Study of gears strictly",
+      "None",
+      "Study of colors strictly"
+    ],
+    "answer": "Mathematical study of waiting lines"
+  },
+  {
+    "id": "mech_ie_22",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Linear Programming used for?",
+    "options": [
+      "Drawing lines strictly",
+      "None",
+      "Resource allocation for max profit / min cost",
+      "Programming robots strictly"
+    ],
+    "answer": "Resource allocation for max profit / min cost"
+  },
+  {
+    "id": "mech_ie_23",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is PERT?",
+    "options": [
+      "Power Energy Run Tech",
+      "Program Evaluation and Review Technique",
+      "None",
+      "Project Entry Rule Team"
+    ],
+    "answer": "Program Evaluation and Review Technique"
+  },
+  {
+    "id": "mech_ie_24",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is CPM?",
+    "options": [
+      "Core Power Mode",
+      "Control Process Main",
+      "None",
+      "Critical Path Method"
+    ],
+    "answer": "Critical Path Method"
+  },
+  {
+    "id": "mech_ie_25",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Monte Carlo Simulation?",
+    "options": [
+      "Playing in casino strictly",
+      "None",
+      "Using random numbers to solve deterministic problems",
+      "Building car strictly"
+    ],
+    "answer": "Using random numbers to solve deterministic problems"
+  },
+  {
+    "id": "mech_ie_26",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Decision Theory'?",
+    "options": [
+      "Logic and math approach to decision making under risk",
+      "None",
+      "A game strictly",
+      "Deciding what to eat strictly"
+    ],
+    "answer": "Logic and math approach to decision making under risk"
+  },
+  {
+    "id": "mech_ie_27",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Game Theory'?",
+    "options": [
+      "Building toys strictly",
+      "None",
+      "Math model of strategic interaction among agents",
+      "Gaming on PC strictly"
+    ],
+    "answer": "Math model of strategic interaction among agents"
+  },
+  {
+    "id": "mech_ie_28",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Optimization means?",
+    "options": [
+      "None",
+      "Finding any solution strictly",
+      "Finding best solution among alternatives",
+      "Deleting errors strictly"
+    ],
+    "answer": "Finding best solution among alternatives"
+  },
+  {
+    "id": "mech_ie_29",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, Human Factors Engineering?",
+    "options": [
+      "Painting machines",
+      "Hiring people strictly",
+      "None",
+      "Ensuring machines are compatible with human traits"
+    ],
+    "answer": "Ensuring machines are compatible with human traits"
+  },
+  {
+    "id": "mech_ie_30",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "What is 'Job Evaluation'?",
+    "options": [
+      "Determining relative worth of jobs (for wages)",
+      "Reading news strictly",
+      "None",
+      "Firing people strictly"
+    ],
+    "answer": "Determining relative worth of jobs (for wages)"
+  },
+  {
+    "id": "mech_ie_31",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Which is an IE tool?",
+    "options": [
+      "None",
+      "Hammer strictly",
+      "Screwdriver strictly",
+      "Stopwatch / Time-study board"
+    ],
+    "answer": "Stopwatch / Time-study board"
+  },
+  {
+    "id": "mech_ie_32",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Which is an incentive plan?",
+    "options": [
+      "Halsey / Rowan plans",
+      "Payment plan for car strictly",
+      "Buying tools strictly",
+      "None"
+    ],
+    "answer": "Halsey / Rowan plans"
+  },
+  {
+    "id": "mech_ie_33",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Is IE only for factories?",
+    "options": [
+      "None",
+      "No (Used in hospitals, banks, retail, etc.)",
+      "Yes strictly",
+      "Only for cars"
+    ],
+    "answer": "No (Used in hospitals, banks, retail, etc.)"
+  },
+  {
+    "id": "mech_ie_34",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "What is 'Work-Life Balance' in IE?",
+    "options": [
+      "Balancing on a wire strictly",
+      "Part of Human Factors / Well-being",
+      "Work 24h strictly",
+      "None"
+    ],
+    "answer": "Part of Human Factors / Well-being"
+  },
+  {
+    "id": "mech_ie_35",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "What is a 'Shift'?",
+    "options": [
+      "A type of gear",
+      "Scheduled period of work",
+      "Moving a machine strictly",
+      "None"
+    ],
+    "answer": "Scheduled period of work"
+  },
+  {
+    "id": "mech_ie_36",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "ABC Analysis for?",
+    "options": [
+      "Learning alphabets strictly",
+      "Inventory categorization by value",
+      "None",
+      "Sorting files strictly"
+    ],
+    "answer": "Inventory categorization by value"
+  },
+  {
+    "id": "mech_ie_37",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'EOQ'?",
+    "options": [
+      "Energy Output Quick",
+      "None",
+      "Entry Order Quiz",
+      "Economic Order Quantity (min total cost)"
+    ],
+    "answer": "Economic Order Quantity (min total cost)"
+  },
+  {
+    "id": "mech_ie_38",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Safety First culture?",
+    "options": [
+      "Prioritizing worker safety to avoid accidents",
+      "Speed first strictly",
+      "Safety pin strictly",
+      "None"
+    ],
+    "answer": "Prioritizing worker safety to avoid accidents"
+  },
+  {
+    "id": "mech_ie_39",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Maintenance types?",
+    "options": [
+      "Preventive, Predictive, Breakdown",
+      "Painting only strictly",
+      "None",
+      "Buying new strictly"
+    ],
+    "answer": "Preventive, Predictive, Breakdown"
+  },
+  {
+    "id": "mech_ie_40",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Reliability'?",
+    "options": [
+      "System looks good",
+      "System is fast strictly",
+      "None",
+      "Probability that system performs function for duration"
+    ],
+    "answer": "Probability that system performs function for duration"
+  },
+  {
+    "id": "mech_ie_41",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Supply Chain'?",
+    "options": [
+      "None",
+      "Network between company and suppliers to produce product",
+      "A bicycle part strictly",
+      "A metal chain strictly"
+    ],
+    "answer": "Network between company and suppliers to produce product"
+  },
+  {
+    "id": "mech_ie_42",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Logistics?",
+    "options": [
+      "Math logic strictly",
+      "Electronic part strictly",
+      "Detailed coordination of complex operation (transport)",
+      "None"
+    ],
+    "answer": "Detailed coordination of complex operation (transport)"
+  },
+  {
+    "id": "mech_ie_43",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Waiting time cost?",
+    "options": [
+      "None",
+      "Zero cost strictly",
+      "Opportunity cost and customer dissatisfaction",
+      "Price of clock strictly"
+    ],
+    "answer": "Opportunity cost and customer dissatisfaction"
+  },
+  {
+    "id": "mech_ie_44",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Critical Path'?",
+    "options": [
+      "Shortest path strictly",
+      "Longest sequence of tasks in project",
+      "None",
+      "A road strictly"
+    ],
+    "answer": "Longest sequence of tasks in project"
+  },
+  {
+    "id": "mech_ie_45",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Advanced",
+    "question": "Project Management Body of Knowledge (PMBOK)?",
+    "options": [
+      "A type of bridge",
+      "None",
+      "Standard guide for project management",
+      "A novel strictly"
+    ],
+    "answer": "Standard guide for project management"
+  },
+  {
+    "id": "mech_ie_46",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Is efficiency SAME as productivity?",
+    "options": [
+      "No (Efficiency is doing things right, Productivity is total output)",
+      "Only for robots",
+      "Yes",
+      "None"
+    ],
+    "answer": "No (Efficiency is doing things right, Productivity is total output)"
+  },
+  {
+    "id": "mech_ie_47",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Which is an ergonomist?",
+    "options": [
+      "Person fixing cars",
+      "Person studying bugs strictly",
+      "Person designing workplace for people",
+      "None"
+    ],
+    "answer": "Person designing workplace for people"
+  },
+  {
+    "id": "mech_ie_48",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Wait, what is 'Lean'?",
+    "options": [
+      "Doing more with less resource (Waste removal)",
+      "Making thin machines strictly",
+      "A typo strictly",
+      "None"
+    ],
+    "answer": "Doing more with less resource (Waste removal)"
+  },
+  {
+    "id": "mech_ie_49",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Total Quality is?",
+    "options": [
+      "Customer focus and continuous improvement",
+      "None",
+      "Buying many parts",
+      "Total mass strictly"
+    ],
+    "answer": "Customer focus and continuous improvement"
+  },
+  {
+    "id": "mech_ie_50",
+    "branch": "MECH",
+    "subject": "Industrial Engineering",
+    "level": "Beginner",
+    "question": "Wait, is IE worth learning?",
+    "options": [
+      "No strictly",
+      "Absolutely indispensable for managers/engineers",
+      "None",
+      "Too complex"
+    ],
+    "answer": "Absolutely indispensable for managers/engineers"
+  }
+]

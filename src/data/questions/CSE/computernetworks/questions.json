@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_net_01",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "What is Computer Network?",
+    "options": [
+      "Internet strictly",
+      "None",
+      "Set of devices connected together",
+      "A single PC"
+    ],
+    "answer": "Set of devices connected together"
+  },
+  {
+    "id": "cse_net_02",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "What is IP?",
+    "options": [
+      "Internal Program",
+      "Instance Part",
+      "None",
+      "Internet Protocol"
+    ],
+    "answer": "Internet Protocol"
+  },
+  {
+    "id": "cse_net_03",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Layers in OSI?",
+    "options": [
+      "4",
+      "None",
+      "7",
+      "5"
+    ],
+    "answer": "7"
+  },
+  {
+    "id": "cse_net_04",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Layers in TCP/IP?",
+    "options": [
+      "None",
+      "7",
+      "4 or 5",
+      "10"
+    ],
+    "answer": "4 or 5"
+  },
+  {
+    "id": "cse_net_05",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "What is LAN?",
+    "options": [
+      "Large Area Network",
+      "Local Area Network",
+      "List Access Net",
+      "None"
+    ],
+    "answer": "Local Area Network"
+  },
+  {
+    "id": "cse_net_06",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "What is WAN?",
+    "options": [
+      "Web Area Net",
+      "None",
+      "Wide Area Network",
+      "Wireless Area Net"
+    ],
+    "answer": "Wide Area Network"
+  },
+  {
+    "id": "cse_net_07",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "What is a router?",
+    "options": [
+      "A cable",
+      "Device connecting different networks",
+      "None",
+      "A PC"
+    ],
+    "answer": "Device connecting different networks"
+  },
+  {
+    "id": "cse_net_08",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "What is a switch?",
+    "options": [
+      "Device connecting devices in same LAN",
+      "A monitor",
+      "A power key",
+      "None"
+    ],
+    "answer": "Device connecting devices in same LAN"
+  },
+  {
+    "id": "cse_net_09",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Is internet a network of networks?",
+    "options": [
+      "Yes",
+      "No",
+      "None",
+      "Depends"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_net_10",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Port for HTTP?",
+    "options": [
+      "22",
+      "80",
+      "443",
+      "21"
+    ],
+    "answer": "80"
+  },
+  {
+    "id": "cse_net_11",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Differences between TCP and UDP?",
+    "options": [
+      "None",
+      "TCP is reliable, UDP is not",
+      "UDP is slower",
+      "Same"
+    ],
+    "answer": "TCP is reliable, UDP is not"
+  },
+  {
+    "id": "cse_net_12",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "What is DNS?",
+    "options": [
+      "None",
+      "Data Net System",
+      "Domain Name System",
+      "Digital Name Service"
+    ],
+    "answer": "Domain Name System"
+  },
+  {
+    "id": "cse_net_13",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "What is DHCP?",
+    "options": [
+      "Protects net",
+      "Assigns IP addresses automatically",
+      "None",
+      "Deletes IP"
+    ],
+    "answer": "Assigns IP addresses automatically"
+  },
+  {
+    "id": "cse_net_14",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "What is MAC address?",
+    "options": [
+      "Physical address of device",
+      "None",
+      "User ID",
+      "Logical address"
+    ],
+    "answer": "Physical address of device"
+  },
+  {
+    "id": "cse_net_15",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Wait, what is ICMP?",
+    "options": [
+      "None",
+      "Control Protocol for diagnostics (ping)",
+      "Internet Control Model Part",
+      "Music protocol"
+    ],
+    "answer": "Control Protocol for diagnostics (ping)"
+  },
+  {
+    "id": "cse_net_16",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "What is NAT?",
+    "options": [
+      "None",
+      "Network Address Translation",
+      "New Access Type",
+      "Net Auto tool"
+    ],
+    "answer": "Network Address Translation"
+  },
+  {
+    "id": "cse_net_17",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Purpose of Subnetting?",
+    "options": [
+      "Speed strictly",
+      "Security only",
+      "Divide network into smaller logical parts",
+      "None"
+    ],
+    "answer": "Divide network into smaller logical parts"
+  },
+  {
+    "id": "cse_net_18",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "What is ARP?",
+    "options": [
+      "Maps domain to IP",
+      "Deletes IP",
+      "None",
+      "Maps IP to MAC"
+    ],
+    "answer": "Maps IP to MAC"
+  },
+  {
+    "id": "cse_net_19",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Wait, what is FTP?",
+    "options": [
+      "File Transfer Protocol",
+      "Fast Tech Power",
+      "Flat Transfer Part",
+      "None"
+    ],
+    "answer": "File Transfer Protocol"
+  },
+  {
+    "id": "cse_net_20",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Is HTTPS encrypted?",
+    "options": [
+      "Depends",
+      "None",
+      "No",
+      "Yes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_net_21",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "BGP is used for?",
+    "options": [
+      "Switching",
+      "Routing between autonomous systems (internet)",
+      "Within a LAN",
+      "None"
+    ],
+    "answer": "Routing between autonomous systems (internet)"
+  },
+  {
+    "id": "cse_net_22",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "OSPF vs RIP?",
+    "options": [
+      "None",
+      "Both same",
+      "OSPF is link-state, RIP is distance-vector",
+      "RIP is link-state"
+    ],
+    "answer": "OSPF is link-state, RIP is distance-vector"
+  },
+  {
+    "id": "cse_net_23",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "IPv6 address size?",
+    "options": [
+      "32 bits",
+      "None",
+      "128 bits",
+      "64 bits"
+    ],
+    "answer": "128 bits"
+  },
+  {
+    "id": "cse_net_24",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "Congestion control in TCP?",
+    "options": [
+      "Hardware fix",
+      "None",
+      "Deleting packets",
+      "Window scaling and slow start"
+    ],
+    "answer": "Window scaling and slow start"
+  },
+  {
+    "id": "cse_net_25",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "Explain 'Three-way Handshake'?",
+    "options": [
+      "SYN, ACK, OK",
+      "SYN, SYN-ACK, ACK",
+      "Hi, Bye, Done",
+      "None"
+    ],
+    "answer": "SYN, SYN-ACK, ACK"
+  },
+  {
+    "id": "cse_net_26",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "What is SSL/TLS?",
+    "options": [
+      "New LAN types",
+      "File formats",
+      "Protocols for securing communication",
+      "None"
+    ],
+    "answer": "Protocols for securing communication"
+  },
+  {
+    "id": "cse_net_27",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "Wait, what is Virtual LAN (VLAN)?",
+    "options": [
+      "A fake LAN",
+      "None",
+      "Cloud storage",
+      "Logical grouping of devices on different physical LANs"
+    ],
+    "answer": "Logical grouping of devices on different physical LANs"
+  },
+  {
+    "id": "cse_net_28",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "Hamming distance related to?",
+    "options": [
+      "Speed",
+      "Error detection/correction",
+      "Cost",
+      "None"
+    ],
+    "answer": "Error detection/correction"
+  },
+  {
+    "id": "cse_net_29",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "Carrier Sense Multiple Access (CSMA)?",
+    "options": [
+      "Type of cable",
+      "Protocol for media access control (Ethernet/WiFi)",
+      "None",
+      "A search tool"
+    ],
+    "answer": "Protocol for media access control (Ethernet/WiFi)"
+  },
+  {
+    "id": "cse_net_30",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "What is SD-WAN?",
+    "options": [
+      "Secure Digital WAN",
+      "None",
+      "Static WAN",
+      "Software-Defined Wide Area Network"
+    ],
+    "answer": "Software-Defined Wide Area Network"
+  },
+  {
+    "id": "cse_net_31",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Which is a wireless network?",
+    "options": [
+      "None",
+      "HDMI",
+      "Ethernet",
+      "WiFi"
+    ],
+    "answer": "WiFi"
+  },
+  {
+    "id": "cse_net_32",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "IPv4 address size?",
+    "options": [
+      "64 bits",
+      "16 bits",
+      "32 bits",
+      "128 bits"
+    ],
+    "answer": "32 bits"
+  },
+  {
+    "id": "cse_net_33",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "What is WWW?",
+    "options": [
+      "Wide Word Web",
+      "None",
+      "World Wide Web",
+      "World Web Work"
+    ],
+    "answer": "World Wide Web"
+  },
+  {
+    "id": "cse_net_34",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "URL means?",
+    "options": [
+      "Unique Run Link",
+      "None",
+      "Uniform Resource Locator",
+      "Universal Real List"
+    ],
+    "answer": "Uniform Resource Locator"
+  },
+  {
+    "id": "cse_net_35",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Hub vs Switch efficiency?",
+    "options": [
+      "Switch is more efficient",
+      "Both same",
+      "None",
+      "Hub is more efficient"
+    ],
+    "answer": "Switch is more efficient"
+  },
+  {
+    "id": "cse_net_36",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Application layer protocol?",
+    "options": [
+      "IP",
+      "TCP",
+      "HTTP",
+      "None"
+    ],
+    "answer": "HTTP"
+  },
+  {
+    "id": "cse_net_37",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Transport layer protocol?",
+    "options": [
+      "IP",
+      "TCP",
+      "HTTP",
+      "None"
+    ],
+    "answer": "TCP"
+  },
+  {
+    "id": "cse_net_38",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Network layer protocol?",
+    "options": [
+      "HTTP",
+      "IP",
+      "TCP",
+      "None"
+    ],
+    "answer": "IP"
+  },
+  {
+    "id": "cse_net_39",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "What is a Firewall?",
+    "options": [
+      "None",
+      "A hot cable",
+      "A browser",
+      "Network security system"
+    ],
+    "answer": "Network security system"
+  },
+  {
+    "id": "cse_net_40",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Intermediate",
+    "question": "Default port for HTTPS?",
+    "options": [
+      "21",
+      "22",
+      "80",
+      "443"
+    ],
+    "answer": "443"
+  },
+  {
+    "id": "cse_net_41",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "Wait, what is CDN?",
+    "options": [
+      "None",
+      "Content Delivery Network",
+      "Code Data Net",
+      "Central Data Node"
+    ],
+    "answer": "Content Delivery Network"
+  },
+  {
+    "id": "cse_net_42",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "DDoS attack refers to?",
+    "options": [
+      "Distributed Denial of Service",
+      "Data Deletion over Server",
+      "Digital Disk over Security",
+      "None"
+    ],
+    "answer": "Distributed Denial of Service"
+  },
+  {
+    "id": "cse_net_43",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "MPLS means?",
+    "options": [
+      "Multi-Protocol Label Switching",
+      "Main Plot List Source",
+      "None",
+      "Multi-Power Link System"
+    ],
+    "answer": "Multi-Protocol Label Switching"
+  },
+  {
+    "id": "cse_net_44",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "VPC in cloud?",
+    "options": [
+      "Virtual Private Cloud",
+      "Variable Power Cloud",
+      "None",
+      "Virtual Port Control"
+    ],
+    "answer": "Virtual Private Cloud"
+  },
+  {
+    "id": "cse_net_45",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Advanced",
+    "question": "Load balancing purpose?",
+    "options": [
+      "Save power",
+      "Distribute traffic across multiple servers",
+      "Deleting logs",
+      "None"
+    ],
+    "answer": "Distribute traffic across multiple servers"
+  },
+  {
+    "id": "cse_net_46",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Ping command is for?",
+    "options": [
+      "Printing",
+      "None",
+      "Deleting files",
+      "Testing connectivity"
+    ],
+    "answer": "Testing connectivity"
+  },
+  {
+    "id": "cse_net_47",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Modem purpose?",
+    "options": [
+      "Convert digital to analog and vice-versa",
+      "None",
+      "Speed up CPU",
+      "UI tool"
+    ],
+    "answer": "Convert digital to analog and vice-versa"
+  },
+  {
+    "id": "cse_net_48",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Bluetooth is?",
+    "options": [
+      "A tooth infection",
+      "Cable type",
+      "None",
+      "Short-range wireless technology"
+    ],
+    "answer": "Short-range wireless technology"
+  },
+  {
+    "id": "cse_net_49",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "VPN means?",
+    "options": [
+      "None",
+      "Virtual Private Network",
+      "Visible Part Net",
+      "Variable Power Net"
+    ],
+    "answer": "Virtual Private Network"
+  },
+  {
+    "id": "cse_net_50",
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "level": "Beginner",
+    "question": "Client-Server model?",
+    "options": [
+      "Devices take roles of requester and provider",
+      "Both same",
+      "Circular connectivity",
+      "None"
+    ],
+    "answer": "Devices take roles of requester and provider"
+  }
+]

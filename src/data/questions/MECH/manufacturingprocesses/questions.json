@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_mfg_01",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "What is Manufacturing?",
+    "options": [
+      "Buying products strictly",
+      "Drawing only strictly",
+      "Transformation of raw materials into finished goods",
+      "None"
+    ],
+    "answer": "Transformation of raw materials into finished goods"
+  },
+  {
+    "id": "mech_mfg_02",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "What is Casting?",
+    "options": [
+      "Stretching wires",
+      "None",
+      "Pouring molten metal into a mold for solidification",
+      "Cutting metal strictly"
+    ],
+    "answer": "Pouring molten metal into a mold for solidification"
+  },
+  {
+    "id": "mech_mfg_03",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "What is Forging?",
+    "options": [
+      "None",
+      "Casting strictly",
+      "Shaping metal using compressive forces (hammering)",
+      "Glueing parts"
+    ],
+    "answer": "Shaping metal using compressive forces (hammering)"
+  },
+  {
+    "id": "mech_mfg_04",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Welding purpose?",
+    "options": [
+      "Joining materials by merging them (usually heat)",
+      "Cutting materials strictly",
+      "Painting strictly",
+      "None"
+    ],
+    "answer": "Joining materials by merging them (usually heat)"
+  },
+  {
+    "id": "mech_mfg_05",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Machining?",
+    "options": [
+      "None",
+      "Removing material using cutting tools (turning, milling)",
+      "Drawing only",
+      "Adding material strictly"
+    ],
+    "answer": "Removing material using cutting tools (turning, milling)"
+  },
+  {
+    "id": "mech_mfg_06",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "What is a Lathe?",
+    "options": [
+      "A hammer strictly",
+      "None",
+      "A saw strictly",
+      "Machine tool that rotates workpiece against tool"
+    ],
+    "answer": "Machine tool that rotates workpiece against tool"
+  },
+  {
+    "id": "mech_mfg_07",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "What is Milling?",
+    "options": [
+      "None",
+      "Using rotating cutters to remove material",
+      "Casting strictly",
+      "Turning strictly"
+    ],
+    "answer": "Using rotating cutters to remove material"
+  },
+  {
+    "id": "mech_mfg_08",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Drilling purpose?",
+    "options": [
+      "None",
+      "Flatting strictly",
+      "Polishing strictly",
+      "Creating circular holes"
+    ],
+    "answer": "Creating circular holes"
+  },
+  {
+    "id": "mech_mfg_09",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Grinding?",
+    "options": [
+      "None",
+      "Using abrasive wheels for precision finishing",
+      "Hammering strictly",
+      "Melting strictly"
+    ],
+    "answer": "Using abrasive wheels for precision finishing"
+  },
+  {
+    "id": "mech_mfg_10",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Sheet Metal working?",
+    "options": [
+      "Deep sea mining",
+      "Forming parts from thin metal sheets (bending, shearing)",
+      "Casting strictly",
+      "None"
+    ],
+    "answer": "Forming parts from thin metal sheets (bending, shearing)"
+  },
+  {
+    "id": "mech_mfg_11",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Sand Casting?",
+    "options": [
+      "Using glass strictly",
+      "None",
+      "Using water strictly",
+      "Using sand as mold material"
+    ],
+    "answer": "Using sand as mold material"
+  },
+  {
+    "id": "mech_mfg_12",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Explain 'Pattern' in casting?",
+    "options": [
+      "None",
+      "The final product strictly",
+      "Replica of the object to be cast",
+      "A drawing strictly"
+    ],
+    "answer": "Replica of the object to be cast"
+  },
+  {
+    "id": "mech_mfg_13",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "What is 'Flash' in forging?",
+    "options": [
+      "A fast process",
+      "Excess metal forced out of die cavity",
+      "A light strictly",
+      "None"
+    ],
+    "answer": "Excess metal forced out of die cavity"
+  },
+  {
+    "id": "mech_mfg_14",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Arc Welding?",
+    "options": [
+      "Using fire only strictly",
+      "None",
+      "Using glue strictly",
+      "Using electric arc to melt metals"
+    ],
+    "answer": "Using electric arc to melt metals"
+  },
+  {
+    "id": "mech_mfg_15",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Wait, what is TIG welding?",
+    "options": [
+      "Tungsten Inert Gas welding",
+      "Total Internal Gas",
+      "None",
+      "Time In Gear"
+    ],
+    "answer": "Tungsten Inert Gas welding"
+  },
+  {
+    "id": "mech_mfg_16",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Wait, what is MIG welding?",
+    "options": [
+      "Metal Inert Gas welding",
+      "Machine In Gear",
+      "None",
+      "Main Internal Gas"
+    ],
+    "answer": "Metal Inert Gas welding"
+  },
+  {
+    "id": "mech_mfg_17",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Extrusion process?",
+    "options": [
+      "Forcing material through a die to get specific cross-section",
+      "None",
+      "Polishing strictly",
+      "Cutting strictly"
+    ],
+    "answer": "Forcing material through a die to get specific cross-section"
+  },
+  {
+    "id": "mech_mfg_18",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Wait, what is CNC?",
+    "options": [
+      "Computer Numerical Control",
+      "Cool Next Code",
+      "None",
+      "Core Network Center"
+    ],
+    "answer": "Computer Numerical Control"
+  },
+  {
+    "id": "mech_mfg_19",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Tolerance in mfg?",
+    "options": [
+      "None",
+      "Total size strictly",
+      "Ability to wait strictly",
+      "Allowable variation in dimensions"
+    ],
+    "answer": "Allowable variation in dimensions"
+  },
+  {
+    "id": "mech_mfg_20",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Explain 'Surface Finish'?",
+    "options": [
+      "None",
+      "The price strictly",
+      "The texture and quality of a surface after mfg",
+      "The color strictly"
+    ],
+    "answer": "The texture and quality of a surface after mfg"
+  },
+  {
+    "id": "mech_mfg_21",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Explain 'EDM' (Electrical Discharge Machining)?",
+    "options": [
+      "Using sparks to erode material from workpiece",
+      "Using chemicals strictly",
+      "None",
+      "Using hammers strictly"
+    ],
+    "answer": "Using sparks to erode material from workpiece"
+  },
+  {
+    "id": "mech_mfg_22",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Laser Beam Machining?",
+    "options": [
+      "Using sunlight strictly",
+      "Using concentrated laser light to melt/vaporize material",
+      "Using sound",
+      "None"
+    ],
+    "answer": "Using concentrated laser light to melt/vaporize material"
+  },
+  {
+    "id": "mech_mfg_23",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Wait, what is 'Additive Manufacturing'?",
+    "options": [
+      "Drawing 3D strictly",
+      "3D printing (building layer by layer)",
+      "Subtractive machining strictly",
+      "None"
+    ],
+    "answer": "3D printing (building layer by layer)"
+  },
+  {
+    "id": "mech_mfg_24",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Powder Metallurgy?",
+    "options": [
+      "Mining strictly",
+      "None",
+      "Melting iron strictly",
+      "Creating parts from metal powders using sintering"
+    ],
+    "answer": "Creating parts from metal powders using sintering"
+  },
+  {
+    "id": "mech_mfg_25",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Explain 'Injection Molding'?",
+    "options": [
+      "None",
+      "Injecting water strictly",
+      "Injecting molten plastic into a mold",
+      "Metal casting strictly"
+    ],
+    "answer": "Injecting molten plastic into a mold"
+  },
+  {
+    "id": "mech_mfg_26",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Wait, what is 'Broaching'?",
+    "options": [
+      "Using a multi-tooth tool (broach) to finish surfaces/holes",
+      "None",
+      "Casting strictly",
+      "Using a drill strictly"
+    ],
+    "answer": "Using a multi-tooth tool (broach) to finish surfaces/holes"
+  },
+  {
+    "id": "mech_mfg_27",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Hardening process?",
+    "options": [
+      "None",
+      "Drying strictly",
+      "Heat treatment to increase hardness of steel",
+      "Painting strictly"
+    ],
+    "answer": "Heat treatment to increase hardness of steel"
+  },
+  {
+    "id": "mech_mfg_28",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Annealing?",
+    "options": [
+      "Making it hard strictly",
+      "None",
+      "Melting strictly",
+      "Heat treatment to soften metal and reduce internal stresses"
+    ],
+    "answer": "Heat treatment to soften metal and reduce internal stresses"
+  },
+  {
+    "id": "mech_mfg_29",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Wait, what is 'Jig'?",
+    "options": [
+      "None",
+      "A type of gear",
+      "A dance move strictly",
+      "Tool used to guide cutting tool and hold workpiece"
+    ],
+    "answer": "Tool used to guide cutting tool and hold workpiece"
+  },
+  {
+    "id": "mech_mfg_30",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "What is a Fixture?",
+    "options": [
+      "A lamp strictly",
+      "Tool used to hold and locate workpiece for machining",
+      "None",
+      "A permanent joint"
+    ],
+    "answer": "Tool used to hold and locate workpiece for machining"
+  },
+  {
+    "id": "mech_mfg_31",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Which is a metal joining process?",
+    "options": [
+      "Milling strictly",
+      "None",
+      "Soldering/Brazing",
+      "Drilling strictly"
+    ],
+    "answer": "Soldering/Brazing"
+  },
+  {
+    "id": "mech_mfg_32",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Which tool used for Lathe?",
+    "options": [
+      "Single point cutting tool",
+      "Hammer strictly",
+      "None",
+      "Drill bit only strictly"
+    ],
+    "answer": "Single point cutting tool"
+  },
+  {
+    "id": "mech_mfg_33",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Safety gear in welding?",
+    "options": [
+      "T-shirt strictly",
+      "None",
+      "Sunglasses strictly",
+      "Helmet, Gloves, Apron"
+    ],
+    "answer": "Helmet, Gloves, Apron"
+  },
+  {
+    "id": "mech_mfg_34",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "What is a 'Chuck' in Lathe?",
+    "options": [
+      "A button strictly",
+      "Device to hold workpiece",
+      "A type of gear strictly",
+      "None"
+    ],
+    "answer": "Device to hold workpiece"
+  },
+  {
+    "id": "mech_mfg_35",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Coolant used to?",
+    "options": [
+      "Change color",
+      "Reduce heat and friction during machining",
+      "Start machine",
+      "None"
+    ],
+    "answer": "Reduce heat and friction during machining"
+  },
+  {
+    "id": "mech_mfg_36",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Cold Working?",
+    "options": [
+      "Metal forming below recrystallization temperature",
+      "Forming in ice strictly",
+      "Fast forming strictly",
+      "None"
+    ],
+    "answer": "Metal forming below recrystallization temperature"
+  },
+  {
+    "id": "mech_mfg_37",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Wait, Hot Working?",
+    "options": [
+      "Slow strictly",
+      "Forming above recrystallization temp",
+      "Forming in oven strictly",
+      "None"
+    ],
+    "answer": "Forming above recrystallization temp"
+  },
+  {
+    "id": "mech_mfg_38",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Rolling process?",
+    "options": [
+      "Rotating gears strictly",
+      "Drawing strictly",
+      "Reducing thickness of metal by passing through rollers",
+      "None"
+    ],
+    "answer": "Reducing thickness of metal by passing through rollers"
+  },
+  {
+    "id": "mech_mfg_39",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Draft' in casting?",
+    "options": [
+      "Taper on pattern for easy removal from mold",
+      "A drawing strictly",
+      "None",
+      "Wind in lab"
+    ],
+    "answer": "Taper on pattern for easy removal from mold"
+  },
+  {
+    "id": "mech_mfg_40",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Intermediate",
+    "question": "Core in casting used for?",
+    "options": [
+      "None",
+      "Melting metal",
+      "Holding pattern strictly",
+      "Making internal cavities/holes"
+    ],
+    "answer": "Making internal cavities/holes"
+  },
+  {
+    "id": "mech_mfg_41",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Explain 'G-code' in CNC?",
+    "options": [
+      "Google code strictly",
+      "Command language to move machinery",
+      "Game code strictly",
+      "None"
+    ],
+    "answer": "Command language to move machinery"
+  },
+  {
+    "id": "mech_mfg_42",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Investment Casting (Lost Wax)?",
+    "options": [
+      "None",
+      "Using real gold strictly",
+      "Cheapest casting strictly",
+      "Using wax pattern for high precision castings"
+    ],
+    "answer": "Using wax pattern for high precision castings"
+  },
+  {
+    "id": "mech_mfg_43",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Wait, Die Casting?",
+    "options": [
+      "Casting dead matter strictly",
+      "None",
+      "Forcing molten metal into permanent steel dies",
+      "Using wood dies strictly"
+    ],
+    "answer": "Forcing molten metal into permanent steel dies"
+  },
+  {
+    "id": "mech_mfg_44",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Shot Peening?",
+    "options": [
+      "Painting strictly",
+      "None",
+      "Cleaning with water strictly",
+      "Process to improve fatigue life of metal parts"
+    ],
+    "answer": "Process to improve fatigue life of metal parts"
+  },
+  {
+    "id": "mech_mfg_45",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Advanced",
+    "question": "Wait, what is 'Interchangeability'?",
+    "options": [
+      "Ability to swap parts from same batch without adjustment",
+      "None",
+      "Sharing tools strictly",
+      "Changing colors strictly"
+    ],
+    "answer": "Ability to swap parts from same batch without adjustment"
+  },
+  {
+    "id": "mech_mfg_46",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Which is a non-traditional machining?",
+    "options": [
+      "Ultrasonic Machining (USM)",
+      "Milling strictly",
+      "None",
+      "Turning strictly"
+    ],
+    "answer": "Ultrasonic Machining (USM)"
+  },
+  {
+    "id": "mech_mfg_47",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Is 3D printing manufacturing?",
+    "options": [
+      "Only for toys",
+      "Yes (Additive)",
+      "No",
+      "None"
+    ],
+    "answer": "Yes (Additive)"
+  },
+  {
+    "id": "mech_mfg_48",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Wait, what is a 'Die'?",
+    "options": [
+      "A mistake strictly",
+      "Tool used to cut or shape materials",
+      "An end part strictly",
+      "None"
+    ],
+    "answer": "Tool used to cut or shape materials"
+  },
+  {
+    "id": "mech_mfg_49",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "What is an Alloy?",
+    "options": [
+      "Solid iron strictly",
+      "A type of pipe",
+      "Mixture of metals",
+      "None"
+    ],
+    "answer": "Mixture of metals"
+  },
+  {
+    "id": "mech_mfg_50",
+    "branch": "MECH",
+    "subject": "Manufacturing Processes",
+    "level": "Beginner",
+    "question": "Wait, is mfg fun?",
+    "options": [
+      "Hard for me",
+      "Yes creating things is great!",
+      "No strictly",
+      "None"
+    ],
+    "answer": "Yes creating things is great!"
+  }
+]

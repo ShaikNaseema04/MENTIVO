@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_ae_01",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "What is an amplifier?",
+    "options": [
+      "Circuit that increases signal strength",
+      "Circuit that decreases signal",
+      "A type of wire",
+      "None"
+    ],
+    "answer": "Circuit that increases signal strength"
+  },
+  {
+    "id": "ece_ae_02",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Common emitter gain?",
+    "options": [
+      "None",
+      "No current gain",
+      "High voltage and current gain",
+      "Low gain"
+    ],
+    "answer": "High voltage and current gain"
+  },
+  {
+    "id": "ece_ae_03",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "What is Op-Amp?",
+    "options": [
+      "Operational Amplifier",
+      "Output Amp",
+      "Open App",
+      "None"
+    ],
+    "answer": "Operational Amplifier"
+  },
+  {
+    "id": "ece_ae_04",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Ideal Op-Amp input impedance?",
+    "options": [
+      "100 Ohm",
+      "None",
+      "Zero",
+      "Infinite"
+    ],
+    "answer": "Infinite"
+  },
+  {
+    "id": "ece_ae_05",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Ideal Op-Amp output impedance?",
+    "options": [
+      "50 Ohm",
+      "None",
+      "Zero",
+      "Infinite"
+    ],
+    "answer": "Zero"
+  },
+  {
+    "id": "ece_ae_06",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Feedback in amplifiers?",
+    "options": [
+      "No feedback",
+      "None",
+      "Positive only",
+      "Negative feedback improves stability"
+    ],
+    "answer": "Negative feedback improves stability"
+  },
+  {
+    "id": "ece_ae_07",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "What is bias?",
+    "options": [
+      "DC voltage to set operating point",
+      "None",
+      "A lie",
+      "AC signal"
+    ],
+    "answer": "DC voltage to set operating point"
+  },
+  {
+    "id": "ece_ae_08",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Gain unit?",
+    "options": [
+      "Volts",
+      "None",
+      "Dimensionless/Decibels",
+      "Ohms"
+    ],
+    "answer": "Dimensionless/Decibels"
+  },
+  {
+    "id": "ece_ae_09",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Inverting amp phase shift?",
+    "options": [
+      "None",
+      "90 degrees",
+      "0 degrees",
+      "180 degrees"
+    ],
+    "answer": "180 degrees"
+  },
+  {
+    "id": "ece_ae_10",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Non-inverting phase shift?",
+    "options": [
+      "360 degrees",
+      "None",
+      "0 degrees",
+      "180 degrees"
+    ],
+    "answer": "0 degrees"
+  },
+  {
+    "id": "ece_ae_11",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "What is CMRR?",
+    "options": [
+      "None",
+      "Code Mode Run",
+      "Common Mode Rejection Ratio",
+      "Current Mode Rate"
+    ],
+    "answer": "Common Mode Rejection Ratio"
+  },
+  {
+    "id": "ece_ae_12",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Slew rate is?",
+    "options": [
+      "Max rate of change of output voltage",
+      "None",
+      "Speed of processing",
+      "A filter type"
+    ],
+    "answer": "Max rate of change of output voltage"
+  },
+  {
+    "id": "ece_ae_13",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Barkhausen criterion for?",
+    "options": [
+      "Oscillators",
+      "Filters",
+      "None",
+      "Rectifiers"
+    ],
+    "answer": "Oscillators"
+  },
+  {
+    "id": "ece_ae_14",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "What is a Schmitt trigger?",
+    "options": [
+      "Comparator with hysteresis",
+      "None",
+      "A type of diode",
+      "A switch strictly"
+    ],
+    "answer": "Comparator with hysteresis"
+  },
+  {
+    "id": "ece_ae_15",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Class A efficiency?",
+    "options": [
+      "25% to 50%",
+      "100%",
+      "78.5%",
+      "None"
+    ],
+    "answer": "25% to 50%"
+  },
+  {
+    "id": "ece_ae_16",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Class B efficiency?",
+    "options": [
+      "50%",
+      "None",
+      "78.5%",
+      "25%"
+    ],
+    "answer": "78.5%"
+  },
+  {
+    "id": "ece_ae_17",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Push-pull amplifier uses?",
+    "options": [
+      "None",
+      "A capacitor",
+      "Two transistors (NPN/PNP)",
+      "One diode"
+    ],
+    "answer": "Two transistors (NPN/PNP)"
+  },
+  {
+    "id": "ece_ae_18",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "What is crossover distortion?",
+    "options": [
+      "Distortion in Class B near zero",
+      "Phase shift",
+      "None",
+      "Frequency loss"
+    ],
+    "answer": "Distortion in Class B near zero"
+  },
+  {
+    "id": "ece_ae_19",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Wait, what is bandwidth?",
+    "options": [
+      "Range of freq where gain is constant-ish",
+      "Speed of light",
+      "Cable size",
+      "None"
+    ],
+    "answer": "Range of freq where gain is constant-ish"
+  },
+  {
+    "id": "ece_ae_20",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "What is an integrator?",
+    "options": [
+      "Op-amp circuit where output is integral of input",
+      "A math book",
+      "A summer strictly",
+      "None"
+    ],
+    "answer": "Op-amp circuit where output is integral of input"
+  },
+  {
+    "id": "ece_ae_21",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Miller effect describes?",
+    "options": [
+      "Voltage drop",
+      "Heat loss",
+      "None",
+      "Increase in input capacitance due to gain"
+    ],
+    "answer": "Increase in input capacitance due to gain"
+  },
+  {
+    "id": "ece_ae_22",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Differential amplifier suppresses?",
+    "options": [
+      "None",
+      "Common mode noise",
+      "AC strictly",
+      "Signal"
+    ],
+    "answer": "Common mode noise"
+  },
+  {
+    "id": "ece_ae_23",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Wait, what is biasing compensation?",
+    "options": [
+      "None",
+      "Static bias",
+      "Varying parameters with temperature",
+      "Adding more power"
+    ],
+    "answer": "Varying parameters with temperature"
+  },
+  {
+    "id": "ece_ae_24",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Active load in Op-Amp?",
+    "options": [
+      "None",
+      "A resistor",
+      "A lamp",
+      "Current source used as load for high gain"
+    ],
+    "answer": "Current source used as load for high gain"
+  },
+  {
+    "id": "ece_ae_25",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Current mirror purpose?",
+    "options": [
+      "Measure current",
+      "Reverse current",
+      "None",
+      "Replicate current in different branches"
+    ],
+    "answer": "Replicate current in different branches"
+  },
+  {
+    "id": "ece_ae_26",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Cascode amplifier combines?",
+    "options": [
+      "BJT and FET",
+      "None",
+      "CE and CB stages",
+      "CC and CE"
+    ],
+    "answer": "CE and CB stages"
+  },
+  {
+    "id": "ece_ae_27",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "What is a log amplifier?",
+    "options": [
+      "None",
+      "Math tool strictly",
+      "A type of wood",
+      "Output is proportional to log of input"
+    ],
+    "answer": "Output is proportional to log of input"
+  },
+  {
+    "id": "ece_ae_28",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Precision rectifier uses?",
+    "options": [
+      "None",
+      "Better diodes",
+      "Op-amp to overcome diode drop",
+      "Transformers"
+    ],
+    "answer": "Op-amp to overcome diode drop"
+  },
+  {
+    "id": "ece_ae_29",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Wait, what is Phase Locked Loop (PLL)?",
+    "options": [
+      "None",
+      "System that locks to input signal phase",
+      "A loop of wires",
+      "Static phase"
+    ],
+    "answer": "System that locks to input signal phase"
+  },
+  {
+    "id": "ece_ae_30",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "VCO stands for?",
+    "options": [
+      "Volume Control Option",
+      "Voltage Controlled Oscillator",
+      "None",
+      "Variable Code Object"
+    ],
+    "answer": "Voltage Controlled Oscillator"
+  },
+  {
+    "id": "ece_ae_31",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Unit of gain?",
+    "options": [
+      "Watt",
+      "dB (usually)",
+      "None",
+      "Ohm"
+    ],
+    "answer": "dB (usually)"
+  },
+  {
+    "id": "ece_ae_32",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Ideal Op-Amp gain?",
+    "options": [
+      "10",
+      "Infinite",
+      "0",
+      "100"
+    ],
+    "answer": "Infinite"
+  },
+  {
+    "id": "ece_ae_33",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Emitter follower is?",
+    "options": [
+      "Common Collector amp",
+      "Common Base",
+      "Common Emitter",
+      "None"
+    ],
+    "answer": "Common Collector amp"
+  },
+  {
+    "id": "ece_ae_34",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Darlington pair has?",
+    "options": [
+      "High voltage only",
+      "None",
+      "No gain",
+      "High current gain"
+    ],
+    "answer": "High current gain"
+  },
+  {
+    "id": "ece_ae_35",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Heat sink purpose?",
+    "options": [
+      "Store energy",
+      "Dissipate heat from power devices",
+      "Keep cool drinks",
+      "None"
+    ],
+    "answer": "Dissipate heat from power devices"
+  },
+  {
+    "id": "ece_ae_36",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "RC phase shift oscillator needs?",
+    "options": [
+      "LC tank",
+      "1 stage",
+      "None",
+      "3 RC stages for 180 degrees"
+    ],
+    "answer": "3 RC stages for 180 degrees"
+  },
+  {
+    "id": "ece_ae_37",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Wien bridge oscillator used for?",
+    "options": [
+      "Low frequencies (Audio)",
+      "High frequencies (RF)",
+      "DC strictly",
+      "None"
+    ],
+    "answer": "Low frequencies (Audio)"
+  },
+  {
+    "id": "ece_ae_38",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Colpitts oscillator uses?",
+    "options": [
+      "Inductors only",
+      "Resistors only",
+      "Capacitive voltage divider in feedback",
+      "None"
+    ],
+    "answer": "Capacitive voltage divider in feedback"
+  },
+  {
+    "id": "ece_ae_39",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Hartley oscillator uses?",
+    "options": [
+      "A heart strictly",
+      "None",
+      "Capacitors only",
+      "Inductive voltage divider"
+    ],
+    "answer": "Inductive voltage divider"
+  },
+  {
+    "id": "ece_ae_40",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Intermediate",
+    "question": "Crystal oscillator is?",
+    "options": [
+      "None",
+      "A type of radio",
+      "Unstable",
+      "Very stable due to high Q factor"
+    ],
+    "answer": "Very stable due to high Q factor"
+  },
+  {
+    "id": "ece_ae_41",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Thermal runaway in BJT?",
+    "options": [
+      "None",
+      "Cold BJT",
+      "Temp increase leads to current increase and more heat",
+      "Static temp"
+    ],
+    "answer": "Temp increase leads to current increase and more heat"
+  },
+  {
+    "id": "ece_ae_42",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Instrumentation amplifier has?",
+    "options": [
+      "Single op-amp only",
+      "None",
+      "High input impedance and precise gain",
+      "Low gain strictly"
+    ],
+    "answer": "High input impedance and precise gain"
+  },
+  {
+    "id": "ece_ae_43",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "What is a Peak Detector?",
+    "options": [
+      "Circuit that stores highest input voltage",
+      "None",
+      "A resistor",
+      "A radar strictly"
+    ],
+    "answer": "Circuit that stores highest input voltage"
+  },
+  {
+    "id": "ece_ae_44",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Anti-log amplifier?",
+    "options": [
+      "Output is exponential of input",
+      "None",
+      "A log book strictly",
+      "Standard amp"
+    ],
+    "answer": "Output is exponential of input"
+  },
+  {
+    "id": "ece_ae_45",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Advanced",
+    "question": "Virtual ground concept?",
+    "options": [
+      "Input nodes of ideal Op-Amp at same potential",
+      "Real ground strictly",
+      "A hole in ground",
+      "None"
+    ],
+    "answer": "Input nodes of ideal Op-Amp at same potential"
+  },
+  {
+    "id": "ece_ae_46",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Which is a power amplifier?",
+    "options": [
+      "Small signal amp",
+      "Class AB",
+      "None",
+      "Resistor"
+    ],
+    "answer": "Class AB"
+  },
+  {
+    "id": "ece_ae_47",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "What is a buffer?",
+    "options": [
+      "Multiplier",
+      "Unity gain amplifier",
+      "None",
+      "Adder"
+    ],
+    "answer": "Unity gain amplifier"
+  },
+  {
+    "id": "ece_ae_48",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "What is a summer?",
+    "options": [
+      "Op-amp circuit adding inputs",
+      "None",
+      "A season",
+      "A clock"
+    ],
+    "answer": "Op-amp circuit adding inputs"
+  },
+  {
+    "id": "ece_ae_49",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "What is a comparator?",
+    "options": [
+      "Compares two voltages",
+      "Deletes voltage",
+      "Adds voltages",
+      "None"
+    ],
+    "answer": "Compares two voltages"
+  },
+  {
+    "id": "ece_ae_50",
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "level": "Beginner",
+    "question": "Is BJT voltage controlled?",
+    "options": [
+      "None",
+      "Depends",
+      "Yes",
+      "No (Current controlled)"
+    ],
+    "answer": "No (Current controlled)"
+  }
+]

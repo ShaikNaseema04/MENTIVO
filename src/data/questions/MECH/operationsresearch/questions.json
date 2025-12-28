@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_or_01",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "What is Operations Research?",
+    "options": [
+      "Building engines manually",
+      "Using math and logic to make better decisions",
+      "None",
+      "Repairing cars strictly"
+    ],
+    "answer": "Using math and logic to make better decisions"
+  },
+  {
+    "id": "mech_or_02",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "What is Linear Programming (LP)?",
+    "options": [
+      "Drawing lines strictly",
+      "Optimizing linear objective function under linear constraints",
+      "Programming in C++ strictly",
+      "None"
+    ],
+    "answer": "Optimizing linear objective function under linear constraints"
+  },
+  {
+    "id": "mech_or_03",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Wait, what is 'Decision Variable'?",
+    "options": [
+      "Quantity that decision maker controls/chooses",
+      "A random number",
+      "A variable in code strictly",
+      "None"
+    ],
+    "answer": "Quantity that decision maker controls/chooses"
+  },
+  {
+    "id": "mech_or_04",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Objective Function?",
+    "options": [
+      "A function in math strictly",
+      "The start of the program",
+      "Goal to minimize or maximize (e.g. Profit)",
+      "None"
+    ],
+    "answer": "Goal to minimize or maximize (e.g. Profit)"
+  },
+  {
+    "id": "mech_or_05",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Constraints in LP?",
+    "options": [
+      "Rules for colors strictly",
+      "None",
+      "Total price strictly",
+      "Limitations or restrictions on variables"
+    ],
+    "answer": "Limitations or restrictions on variables"
+  },
+  {
+    "id": "mech_or_06",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Feasible Region?",
+    "options": [
+      "The largest area strictly",
+      "None",
+      "Set of all points satisfying all constraints",
+      "The center of graph strictly"
+    ],
+    "answer": "Set of all points satisfying all constraints"
+  },
+  {
+    "id": "mech_or_07",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Optimal Solution?",
+    "options": [
+      "None",
+      "Feasible solution that gives best objective value",
+      "First solution found",
+      "Any solution strictly"
+    ],
+    "answer": "Feasible solution that gives best objective value"
+  },
+  {
+    "id": "mech_or_08",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "What is Simplex Method?",
+    "options": [
+      "A tool to fix engines",
+      "Algorithm for solving LP problems",
+      "None",
+      "A simple way to draw strictly"
+    ],
+    "answer": "Algorithm for solving LP problems"
+  },
+  {
+    "id": "mech_or_09",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Wait, what is Transportation Problem?",
+    "options": [
+      "Finding roads strictly",
+      "Moving cars strictly",
+      "Distributing goods from sources to destinations at min cost",
+      "None"
+    ],
+    "answer": "Distributing goods from sources to destinations at min cost"
+  },
+  {
+    "id": "mech_or_10",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Assignment Problem?",
+    "options": [
+      "None",
+      "Allocating tasks to people/machines for min cost/time",
+      "A list of names strictly",
+      "Giving homework strictly"
+    ],
+    "answer": "Allocating tasks to people/machines for min cost/time"
+  },
+  {
+    "id": "mech_or_11",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Explain 'Duality' in LP?",
+    "options": [
+      "Splitting variables strictly",
+      "Two solutions strictly",
+      "Every LP has a corresponding 'Dual' (Max becomes Min)",
+      "None"
+    ],
+    "answer": "Every LP has a corresponding 'Dual' (Max becomes Min)"
+  },
+  {
+    "id": "mech_or_12",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Slack Variable'?",
+    "options": [
+      "A lazy worker strictly",
+      "Extra space strictly",
+      "None",
+      "Variable added to convert inequality (<=) to equality"
+    ],
+    "answer": "Variable added to convert inequality (<=) to equality"
+  },
+  {
+    "id": "mech_or_13",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Artificial Variable used for?",
+    "options": [
+      "Drawing bots strictly",
+      "Getting initial feasible solution (Big M method)",
+      "None",
+      "Hiding errors strictly"
+    ],
+    "answer": "Getting initial feasible solution (Big M method)"
+  },
+  {
+    "id": "mech_or_14",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Wait, Degeneracy in LP?",
+    "options": [
+      "Too many variables strictly",
+      "None",
+      "When one or more basic variables are zero",
+      "A broken algorithm strictly"
+    ],
+    "answer": "When one or more basic variables are zero"
+  },
+  {
+    "id": "mech_or_15",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Shadow Price?",
+    "options": [
+      "Discount price strictly",
+      "Increase in objective value per unit increase in constraint",
+      "Price in shadow strictly",
+      "None"
+    ],
+    "answer": "Increase in objective value per unit increase in constraint"
+  },
+  {
+    "id": "mech_or_16",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Wait, Sensitivity Analysis?",
+    "options": [
+      "Testing machines strictly",
+      "Measuring emotions strictly",
+      "Studying how changes in parameters affect optimal solution",
+      "None"
+    ],
+    "answer": "Studying how changes in parameters affect optimal solution"
+  },
+  {
+    "id": "mech_or_17",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Vogel's Approximation Method (VAM)?",
+    "options": [
+      "Heuristic for initial feasible solution in transportation",
+      "None",
+      "A type of bridge strictly",
+      "Measuring wind strictly"
+    ],
+    "answer": "Heuristic for initial feasible solution in transportation"
+  },
+  {
+    "id": "mech_or_18",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "What is 'Hungarian Method'?",
+    "options": [
+      "None",
+      "Language study strictly",
+      "Algorithm for solving assignment problems",
+      "A type of food strictly"
+    ],
+    "answer": "Algorithm for solving assignment problems"
+  },
+  {
+    "id": "mech_or_19",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Wait, what is a 'Queue'?",
+    "options": [
+      "A set of data strictly",
+      "Waiting line of customers for service",
+      "A line of gears strictly",
+      "None"
+    ],
+    "answer": "Waiting line of customers for service"
+  },
+  {
+    "id": "mech_or_20",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Kendall's Notation?",
+    "options": [
+      "None",
+      "Music notes strictly",
+      "Color codes strictly",
+      "Standard system for describing queues (M/M/1)"
+    ],
+    "answer": "Standard system for describing queues (M/M/1)"
+  },
+  {
+    "id": "mech_or_21",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Wait, what is PERT?",
+    "options": [
+      "Project Entry Rule Tool",
+      "Project evaluation using probabilistic time estimates",
+      "None",
+      "Power Energy Run Team"
+    ],
+    "answer": "Project evaluation using probabilistic time estimates"
+  },
+  {
+    "id": "mech_or_22",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "CPM stands for?",
+    "options": [
+      "Core Power Main",
+      "Critical Path Method (uses deterministic times)",
+      "None",
+      "Control Process Mod"
+    ],
+    "answer": "Critical Path Method (uses deterministic times)"
+  },
+  {
+    "id": "mech_or_23",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Wait, what is 'Float' (Slack) in project management?",
+    "options": [
+      "None",
+      "Floating on water strictly",
+      "Time a task can be delayed without delaying project",
+      "Price change strictly"
+    ],
+    "answer": "Time a task can be delayed without delaying project"
+  },
+  {
+    "id": "mech_or_24",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Game Theory - Zero Sum Game?",
+    "options": [
+      "Zero profit strictly",
+      "Game over strictly",
+      "None",
+      "One player's gain is exactly equal to other's loss"
+    ],
+    "answer": "One player's gain is exactly equal to other's loss"
+  },
+  {
+    "id": "mech_or_25",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Wait, what is 'Saddle Point'?",
+    "options": [
+      "Point where min of rows = max of columns",
+      "None",
+      "A chair for horse strictly",
+      "Center of graph strictly"
+    ],
+    "answer": "Point where min of rows = max of columns"
+  },
+  {
+    "id": "mech_or_26",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Dynamic Programming (DP)?",
+    "options": [
+      "Solving complex problems by breaking into simpler subproblems",
+      "Programming gears strictly",
+      "None",
+      "A fast PC program strictly"
+    ],
+    "answer": "Solving complex problems by breaking into simpler subproblems"
+  },
+  {
+    "id": "mech_or_27",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Wait, what is 'Bellman's Principle of Optimality'?",
+    "options": [
+      "An optimal policy has property that past doesn't matter",
+      "None",
+      "A fuel rule strictly",
+      "A law of gravity strictly"
+    ],
+    "answer": "An optimal policy has property that past doesn't matter"
+  },
+  {
+    "id": "mech_or_28",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Integer Programming?",
+    "options": [
+      "None",
+      "Programming numbers strictly",
+      "Coding in Java strictly",
+      "Optimization where variables must be integers"
+    ],
+    "answer": "Optimization where variables must be integers"
+  },
+  {
+    "id": "mech_or_29",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Wait, what is 'Goal Programming'?",
+    "options": [
+      "Scoring goals strictly",
+      "Future planning strictly",
+      "Optimization with multiple, potentially conflicting goals",
+      "None"
+    ],
+    "answer": "Optimization with multiple, potentially conflicting goals"
+  },
+  {
+    "id": "mech_or_30",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Simulation Modeling?",
+    "options": [
+      "None",
+      "Drawing cars strictly",
+      "Using computer models to imitate behavior of real system",
+      "Playing video games strictly"
+    ],
+    "answer": "Using computer models to imitate behavior of real system"
+  },
+  {
+    "id": "mech_or_31",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Which is an OR tool?",
+    "options": [
+      "Linear Programming / Simulation",
+      "Screwdriver strictly",
+      "None",
+      "Hammer strictly"
+    ],
+    "answer": "Linear Programming / Simulation"
+  },
+  {
+    "id": "mech_or_32",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Which is a project scheduling tool?",
+    "options": [
+      "Inventory list strictly",
+      "Map strictly",
+      "Gantt Chart",
+      "None"
+    ],
+    "answer": "Gantt Chart"
+  },
+  {
+    "id": "mech_or_33",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Is OR used in logistics?",
+    "options": [
+      "No",
+      "None",
+      "Yes (for route optimization)",
+      "Only for math strictly"
+    ],
+    "answer": "Yes (for route optimization)"
+  },
+  {
+    "id": "mech_or_34",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "What is a 'Model' in OR?",
+    "options": [
+      "Simplified representation of real world",
+      "A fashion model strictly",
+      "None",
+      "A toy car strictly"
+    ],
+    "answer": "Simplified representation of real world"
+  },
+  {
+    "id": "mech_or_35",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "What is 'Arrival Rate' (lambda)?",
+    "options": [
+      "Speed strictly",
+      "Rate at which customers join a queue",
+      "Rate of cars strictly",
+      "None"
+    ],
+    "answer": "Rate at which customers join a queue"
+  },
+  {
+    "id": "mech_or_36",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Service Rate (mu)?",
+    "options": [
+      "Rate at which customers are served",
+      "Number of workers strictly",
+      "None",
+      "Price of service strictly"
+    ],
+    "answer": "Rate at which customers are served"
+  },
+  {
+    "id": "mech_or_37",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Traffic Intensity' (rho)?",
+    "options": [
+      "Density strictly",
+      "Speed of cars strictly",
+      "None",
+      "lambda / mu (utilization)"
+    ],
+    "answer": "lambda / mu (utilization)"
+  },
+  {
+    "id": "mech_or_38",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Little's Law?",
+    "options": [
+      "F = ma strictly",
+      "E = mc2 strictly",
+      "L = lambda * W (Mean number = rate * wait time)",
+      "None"
+    ],
+    "answer": "L = lambda * W (Mean number = rate * wait time)"
+  },
+  {
+    "id": "mech_or_39",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Northwest Corner Rule used for?",
+    "options": [
+      "Initial feasible solution for transportation",
+      "None",
+      "Finding directions strictly",
+      "Building walls strictly"
+    ],
+    "answer": "Initial feasible solution for transportation"
+  },
+  {
+    "id": "mech_or_40",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Intermediate",
+    "question": "Wait, Least Cost Method?",
+    "options": [
+      "Lowest price store strictly",
+      "Zero cost strictly",
+      "Assigning max units to cell with lowest unit cost",
+      "None"
+    ],
+    "answer": "Assigning max units to cell with lowest unit cost"
+  },
+  {
+    "id": "mech_or_41",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Non-linear Programming?",
+    "options": [
+      "None",
+      "Programming robots strictly",
+      "Drawing circles strictly",
+      "Optimization where objective or constraints are non-linear"
+    ],
+    "answer": "Optimization where objective or constraints are non-linear"
+  },
+  {
+    "id": "mech_or_42",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Wait, what is 'Quadratic Programming'?",
+    "options": [
+      "Optimization with quadratic objective function",
+      "None",
+      "Solving x^2 strictly",
+      "Drawing squares strictly"
+    ],
+    "answer": "Optimization with quadratic objective function"
+  },
+  {
+    "id": "mech_or_43",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Markov Chains used for?",
+    "options": [
+      "Cryptography strictly",
+      "Stochastic processes where future depends only on present",
+      "Building chains strictly",
+      "None"
+    ],
+    "answer": "Stochastic processes where future depends only on present"
+  },
+  {
+    "id": "mech_or_44",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Wait, what is 'Branch and Bound'?",
+    "options": [
+      "None",
+      "Bounding boxes strictly",
+      "Growing trees strictly",
+      "Algorithm for solving integer programming"
+    ],
+    "answer": "Algorithm for solving integer programming"
+  },
+  {
+    "id": "mech_or_45",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Advanced",
+    "question": "Project Crashing?",
+    "options": [
+      "Shortening project duration by adding resources",
+      "None",
+      "Failing project strictly",
+      "Breaking computers strictly"
+    ],
+    "answer": "Shortening project duration by adding resources"
+  },
+  {
+    "id": "mech_or_46",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Is math core of OR?",
+    "options": [
+      "Yes",
+      "Only for experts strictly",
+      "None",
+      "No"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "mech_or_47",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Which is a 'Mixed Strategy' in games?",
+    "options": [
+      "Choosing actions with certain probabilities",
+      "None",
+      "Doing everything strictly",
+      "Randomly failing"
+    ],
+    "answer": "Choosing actions with certain probabilities"
+  },
+  {
+    "id": "mech_or_48",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Wait, what is 'Utility'?",
+    "options": [
+      "Measure of satisfaction or value",
+      "None",
+      "Electricity Strictly",
+      "A type of truck strictly"
+    ],
+    "answer": "Measure of satisfaction or value"
+  },
+  {
+    "id": "mech_or_49",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "What is 'Trade-off'?",
+    "options": [
+      "Giving up one thing to get another",
+      "None",
+      "Buying things strictly",
+      "Flipping gears"
+    ],
+    "answer": "Giving up one thing to get another"
+  },
+  {
+    "id": "mech_or_50",
+    "branch": "MECH",
+    "subject": "Operations Research",
+    "level": "Beginner",
+    "question": "Wait, is OR for everyone?",
+    "options": [
+      "None",
+      "Too hard",
+      "No strictly",
+      "Vital for managers and engineers in any industry"
+    ],
+    "answer": "Vital for managers and engineers in any industry"
+  }
+]

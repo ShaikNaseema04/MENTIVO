@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_sec_01",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is Cyber Security?",
+    "options": [
+      "Protecting food",
+      "Protection of internet-connected systems from cyberthreats",
+      "A new PC part",
+      "None"
+    ],
+    "answer": "Protection of internet-connected systems from cyberthreats"
+  },
+  {
+    "id": "cse_sec_02",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is CIA triad?",
+    "options": [
+      "Confidentiality, Integrity, Availability",
+      "None",
+      "Central Intelligence Agency",
+      "Core Info Access"
+    ],
+    "answer": "Confidentiality, Integrity, Availability"
+  },
+  {
+    "id": "cse_sec_03",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is a virus?",
+    "options": [
+      "None",
+      "A fast program",
+      "A biological cold",
+      "Malicious software that replicates"
+    ],
+    "answer": "Malicious software that replicates"
+  },
+  {
+    "id": "cse_sec_04",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is a firewall?",
+    "options": [
+      "Network security system that monitors traffic",
+      "A browser",
+      "None",
+      "A hot wall"
+    ],
+    "answer": "Network security system that monitors traffic"
+  },
+  {
+    "id": "cse_sec_05",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is Phishing?",
+    "options": [
+      "None",
+      "Catching fish",
+      "Deleting files",
+      "Attempting to acquire sensitive info by pretending to be trustworthy"
+    ],
+    "answer": "Attempting to acquire sensitive info by pretending to be trustworthy"
+  },
+  {
+    "id": "cse_sec_06",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Strong password should have?",
+    "options": [
+      "Mixed case, numbers, symbols",
+      "None",
+      "Only name",
+      "'1234'"
+    ],
+    "answer": "Mixed case, numbers, symbols"
+  },
+  {
+    "id": "cse_sec_07",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is MFA?",
+    "options": [
+      "Multi-Factor Authentication",
+      "Main File Access",
+      "None",
+      "My Fast App"
+    ],
+    "answer": "Multi-Factor Authentication"
+  },
+  {
+    "id": "cse_sec_08",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is Encryption?",
+    "options": [
+      "Printing info",
+      "None",
+      "Deleting info",
+      "Converting info into secret code"
+    ],
+    "answer": "Converting info into secret code"
+  },
+  {
+    "id": "cse_sec_09",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Who is a Hacker?",
+    "options": [
+      "A woodcutter",
+      "None",
+      "Someone who gains unauthorized access to data",
+      "A coder strictly"
+    ],
+    "answer": "Someone who gains unauthorized access to data"
+  },
+  {
+    "id": "cse_sec_10",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is a Malware?",
+    "options": [
+      "Malicious Software",
+      "Mail Ware",
+      "Mall Software",
+      "None"
+    ],
+    "answer": "Malicious Software"
+  },
+  {
+    "id": "cse_sec_11",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is DDoS?",
+    "options": [
+      "Data Delete over Server",
+      "None",
+      "Distributed Denial of Service",
+      "Digital Dynamic System"
+    ],
+    "answer": "Distributed Denial of Service"
+  },
+  {
+    "id": "cse_sec_12",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is Ransomware?",
+    "options": [
+      "System update",
+      "Free software",
+      "Malware that demands money for data release",
+      "None"
+    ],
+    "answer": "Malware that demands money for data release"
+  },
+  {
+    "id": "cse_sec_13",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is VPN?",
+    "options": [
+      "None",
+      "Visible Part Net",
+      "Variable Port Node",
+      "Virtual Private Network"
+    ],
+    "answer": "Virtual Private Network"
+  },
+  {
+    "id": "cse_sec_14",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is SQL Injection?",
+    "options": [
+      "Deleting DB",
+      "None",
+      "Faster DB",
+      "Attacker inserts malicious SQL in query"
+    ],
+    "answer": "Attacker inserts malicious SQL in query"
+  },
+  {
+    "id": "cse_sec_15",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is Cross-Site Scripting (XSS)?",
+    "options": [
+      "Injecting scripts into web pages viewed by others",
+      "A CSS bug",
+      "Changing UI colors",
+      "None"
+    ],
+    "answer": "Injecting scripts into web pages viewed by others"
+  },
+  {
+    "id": "cse_sec_16",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is Hashing (Security)?",
+    "options": [
+      "Irreversible conversion of data to unique string",
+      "None",
+      "Data sorting",
+      "Deleting data"
+    ],
+    "answer": "Irreversible conversion of data to unique string"
+  },
+  {
+    "id": "cse_sec_17",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Brute Force'?",
+    "options": [
+      "A physical hit",
+      "None",
+      "Powerful computer",
+      "Trying all possible passwords"
+    ],
+    "answer": "Trying all possible passwords"
+  },
+  {
+    "id": "cse_sec_18",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is IDS?",
+    "options": [
+      "None",
+      "Intrusion Detection System",
+      "Internet Design Source",
+      "Internal Data System"
+    ],
+    "answer": "Intrusion Detection System"
+  },
+  {
+    "id": "cse_sec_19",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "Explain 'Social Engineering'?",
+    "options": [
+      "Coding for people",
+      "None",
+      "Building social apps",
+      "Manipulating people into divising info"
+    ],
+    "answer": "Manipulating people into divising info"
+  },
+  {
+    "id": "cse_sec_20",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is TLS?",
+    "options": [
+      "None",
+      "Tech Link Source",
+      "Transport Layer Security",
+      "Time List System"
+    ],
+    "answer": "Transport Layer Security"
+  },
+  {
+    "id": "cse_sec_21",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is 'Zero-Day' exploit?",
+    "options": [
+      "None",
+      "A bug from day zero",
+      "A fast fix",
+      "Vulnerability exploited before fix is available"
+    ],
+    "answer": "Vulnerability exploited before fix is available"
+  },
+  {
+    "id": "cse_sec_22",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "Explain 'Man-in-the-Middle' (MitM)?",
+    "options": [
+      "None",
+      "Network error",
+      "Third person help",
+      "Intercepting communication between two parties"
+    ],
+    "answer": "Intercepting communication between two parties"
+  },
+  {
+    "id": "cse_sec_23",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is Penetration Testing?",
+    "options": [
+      "Authorized simulated attack to evaluate security",
+      "None",
+      "Breaking things strictly",
+      "Virus testing"
+    ],
+    "answer": "Authorized simulated attack to evaluate security"
+  },
+  {
+    "id": "cse_sec_24",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "Explain 'Stuxnet'?",
+    "options": [
+      "Security tool",
+      "None",
+      "A new OS",
+      "Malicious worm targeting industrial systems"
+    ],
+    "answer": "Malicious worm targeting industrial systems"
+  },
+  {
+    "id": "cse_sec_25",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is Honeypot?",
+    "options": [
+      "None",
+      "Deceptive system to attract and study hackers",
+      "A storage tool",
+      "Food strictly"
+    ],
+    "answer": "Deceptive system to attract and study hackers"
+  },
+  {
+    "id": "cse_sec_26",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "Explain 'Endpoint Security'?",
+    "options": [
+      "Securing internet strictly",
+      "Closing the network",
+      "Securing devices (laptops/phones)",
+      "None"
+    ],
+    "answer": "Securing devices (laptops/phones)"
+  },
+  {
+    "id": "cse_sec_27",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is SOC?",
+    "options": [
+      "Security Operations Center",
+      "None",
+      "Social Order Code",
+      "System on Chip"
+    ],
+    "answer": "Security Operations Center"
+  },
+  {
+    "id": "cse_sec_28",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "Wait, what is 'Steganography'?",
+    "options": [
+      "None",
+      "Encryption strictly",
+      "Hiding info inside other files (images)",
+      "Writing logs"
+    ],
+    "answer": "Hiding info inside other files (images)"
+  },
+  {
+    "id": "cse_sec_29",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is SIEM?",
+    "options": [
+      "Simple Internet Energy Main",
+      "Security Information and Event Management",
+      "None",
+      "System Internal Error Main"
+    ],
+    "answer": "Security Information and Event Management"
+  },
+  {
+    "id": "cse_sec_30",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is Blockchain for security?",
+    "options": [
+      "A type of chain",
+      "None",
+      "Immutable decentralized ledger",
+      "List of blocks"
+    ],
+    "answer": "Immutable decentralized ledger"
+  },
+  {
+    "id": "cse_sec_31",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Which is an Antivirus?",
+    "options": [
+      "Norton/McAfee",
+      "None",
+      "Chrome",
+      "VLC"
+    ],
+    "answer": "Norton/McAfee"
+  },
+  {
+    "id": "cse_sec_32",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Incognito mode hides path from?",
+    "options": [
+      "None",
+      "Local browser history only",
+      "ISP",
+      "Government"
+    ],
+    "answer": "Local browser history only"
+  },
+  {
+    "id": "cse_sec_33",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Padlock in browser means?",
+    "options": [
+      "Secure PC",
+      "HTTPS connection",
+      "None",
+      "Site is perfect"
+    ],
+    "answer": "HTTPS connection"
+  },
+  {
+    "id": "cse_sec_34",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Cookie is?",
+    "options": [
+      "None",
+      "Food strictly",
+      "Small piece of data from website",
+      "A virus"
+    ],
+    "answer": "Small piece of data from website"
+  },
+  {
+    "id": "cse_sec_35",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Spam is?",
+    "options": [
+      "A search tool",
+      "None",
+      "Unsolicited junk mail",
+      "Spicy ham strictly"
+    ],
+    "answer": "Unsolicited junk mail"
+  },
+  {
+    "id": "cse_sec_36",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "Asymmetric encryption uses?",
+    "options": [
+      "Three keys",
+      "None",
+      "Same key",
+      "Public and Private keys"
+    ],
+    "answer": "Public and Private keys"
+  },
+  {
+    "id": "cse_sec_37",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "Symmetric encryption uses?",
+    "options": [
+      "None",
+      "Different keys",
+      "No keys",
+      "Same key for both"
+    ],
+    "answer": "Same key for both"
+  },
+  {
+    "id": "cse_sec_38",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is a Trojan?",
+    "options": [
+      "Malware disguised as legitimate software",
+      "A fast car",
+      "None",
+      "A greek story only"
+    ],
+    "answer": "Malware disguised as legitimate software"
+  },
+  {
+    "id": "cse_sec_39",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "Wait, what is BCP?",
+    "options": [
+      "None",
+      "Board Center Part",
+      "Business Continuity Plan",
+      "Base Code Part"
+    ],
+    "answer": "Business Continuity Plan"
+  },
+  {
+    "id": "cse_sec_40",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Intermediate",
+    "question": "What is a Buffer Overflow?",
+    "options": [
+      "Memory leak",
+      "Writing more data to buffer than it can hold",
+      "Fast printing",
+      "None"
+    ],
+    "answer": "Writing more data to buffer than it can hold"
+  },
+  {
+    "id": "cse_sec_41",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "Explain 'Rootkit'?",
+    "options": [
+      "Software giving unauthorized admin access",
+      "None",
+      "Part of a plant",
+      "Fixing tool"
+    ],
+    "answer": "Software giving unauthorized admin access"
+  },
+  {
+    "id": "cse_sec_42",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is Keylogging?",
+    "options": [
+      "Recording every keystroke",
+      "Deleting keys",
+      "Logging into PC",
+      "None"
+    ],
+    "answer": "Recording every keystroke"
+  },
+  {
+    "id": "cse_sec_43",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "Explain 'Sandboxing'?",
+    "options": [
+      "Running code in isolated environment",
+      "Building boxes",
+      "Playing in sand",
+      "None"
+    ],
+    "answer": "Running code in isolated environment"
+  },
+  {
+    "id": "cse_sec_44",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is OAuth?",
+    "options": [
+      "Old App Tech",
+      "Only Access Tool",
+      "None",
+      "Open Authorization standard"
+    ],
+    "answer": "Open Authorization standard"
+  },
+  {
+    "id": "cse_sec_45",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Advanced",
+    "question": "What is a BIOS password?",
+    "options": [
+      "Folder lock",
+      "None",
+      "Password to prevent unauthorized booting",
+      "Windows login"
+    ],
+    "answer": "Password to prevent unauthorized booting"
+  },
+  {
+    "id": "cse_sec_46",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Is WiFi without password safe?",
+    "options": [
+      "No",
+      "Sometimes",
+      "Yes",
+      "None"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_sec_47",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is 'logout'?",
+    "options": [
+      "Deleting account",
+      "Ending current session",
+      "None",
+      "Turning off PC"
+    ],
+    "answer": "Ending current session"
+  },
+  {
+    "id": "cse_sec_48",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Should you click random links?",
+    "options": [
+      "Yes",
+      "Only on Sundays",
+      "None",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_sec_49",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "What is an attachment?",
+    "options": [
+      "Bonding",
+      "File sent with email",
+      "A connector",
+      "None"
+    ],
+    "answer": "File sent with email"
+  },
+  {
+    "id": "cse_sec_50",
+    "branch": "CSE",
+    "subject": "Cyber Security",
+    "level": "Beginner",
+    "question": "Why update software?",
+    "options": [
+      "To get new colors",
+      "To use more disk",
+      "To fix security holes",
+      "None"
+    ],
+    "answer": "To fix security holes"
+  }
+]

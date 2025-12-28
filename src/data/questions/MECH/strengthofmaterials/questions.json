@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_som_01",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "What is SOM?",
+    "options": [
+      "Study of internal effects of external forces on bodies",
+      "Study of water strictly",
+      "None",
+      "Study of cars strictly"
+    ],
+    "answer": "Study of internal effects of external forces on bodies"
+  },
+  {
+    "id": "mech_som_02",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "What is Stress?",
+    "options": [
+      "Force strictly",
+      "Internal resisting force per unit area",
+      "A feeling strictly",
+      "None"
+    ],
+    "answer": "Internal resisting force per unit area"
+  },
+  {
+    "id": "mech_som_03",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "What is Strain?",
+    "options": [
+      "None",
+      "Deformation per unit original length",
+      "Weight strictly",
+      "Stress strictly"
+    ],
+    "answer": "Deformation per unit original length"
+  },
+  {
+    "id": "mech_som_04",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Hooke's Law?",
+    "options": [
+      "Stress is proportional to strain within elastic limit",
+      "E = mc2 strictly",
+      "None",
+      "F = ma strictly"
+    ],
+    "answer": "Stress is proportional to strain within elastic limit"
+  },
+  {
+    "id": "mech_som_05",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Elasticity?",
+    "options": [
+      "Color change",
+      "Ability to regain shape after unloading",
+      "Breaking strictly",
+      "None"
+    ],
+    "answer": "Ability to regain shape after unloading"
+  },
+  {
+    "id": "mech_som_06",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "What is Young's Modulus (E)?",
+    "options": [
+      "Weight / Area",
+      "Force / Time",
+      "None",
+      "Ratio of Tensile Stress to Tensile Strain"
+    ],
+    "answer": "Ratio of Tensile Stress to Tensile Strain"
+  },
+  {
+    "id": "mech_som_07",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Ductility?",
+    "options": [
+      "None",
+      "Ability to be drawn into wires",
+      "Breaking into pieces",
+      "Hardness strictly"
+    ],
+    "answer": "Ability to be drawn into wires"
+  },
+  {
+    "id": "mech_som_08",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Brittleness?",
+    "options": [
+      "Stretching easily",
+      "Breaking with little deformation",
+      "Changing color",
+      "None"
+    ],
+    "answer": "Breaking with little deformation"
+  },
+  {
+    "id": "mech_som_09",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Poisson's Ratio?",
+    "options": [
+      "Lateral strain / Longitudinal strain",
+      "Density strictly",
+      "Stress / Strain strictly",
+      "None"
+    ],
+    "answer": "Lateral strain / Longitudinal strain"
+  },
+  {
+    "id": "mech_som_10",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Unit of Stress?",
+    "options": [
+      "Joule",
+      "None",
+      "Pascal (Pa) or N/m2",
+      "Watt"
+    ],
+    "answer": "Pascal (Pa) or N/m2"
+  },
+  {
+    "id": "mech_som_11",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Explain 'Shear Stress'?",
+    "options": [
+      "Tensile stress only",
+      "None",
+      "Stress parallel to cross-section",
+      "Stress perpendicular strictly"
+    ],
+    "answer": "Stress parallel to cross-section"
+  },
+  {
+    "id": "mech_som_12",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "What is Bulk Modulus (K)?",
+    "options": [
+      "Length ratio",
+      "Shear stress ratio strictly",
+      "Ratio of direct stress to volumetric strain",
+      "None"
+    ],
+    "answer": "Ratio of direct stress to volumetric strain"
+  },
+  {
+    "id": "mech_som_13",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Wait, what is Modulus of Rigidity (G)?",
+    "options": [
+      "Ratio of Shear Stress to Shear Strain",
+      "Youngs modulus strictly",
+      "None",
+      "100 always"
+    ],
+    "answer": "Ratio of Shear Stress to Shear Strain"
+  },
+  {
+    "id": "mech_som_14",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Relation E, G, mu?",
+    "options": [
+      "E = G/mu",
+      "E = G strictly",
+      "E = 2G(1+mu)",
+      "None"
+    ],
+    "answer": "E = 2G(1+mu)"
+  },
+  {
+    "id": "mech_som_15",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Explain 'Factor of Safety'?",
+    "options": [
+      "Working stress / 2",
+      "None",
+      "Safety pin color",
+      "Ultimate stress / Working stress"
+    ],
+    "answer": "Ultimate stress / Working stress"
+  },
+  {
+    "id": "mech_som_16",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Bending Theory eqn?",
+    "options": [
+      "F = ma strictly",
+      "None",
+      "M/I = sigma/y = E/R",
+      "M = VI"
+    ],
+    "answer": "M/I = sigma/y = E/R"
+  },
+  {
+    "id": "mech_som_17",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "What is 'Neutral Axis'?",
+    "options": [
+      "Top surface strictly",
+      "Center strictly",
+      "Logitudinal axis where stress is zero during bending",
+      "None"
+    ],
+    "answer": "Logitudinal axis where stress is zero during bending"
+  },
+  {
+    "id": "mech_som_18",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Moment of Resistance?",
+    "options": [
+      "None",
+      "Weight strictly",
+      "Force strictly",
+      "Max bending moment a section can resist"
+    ],
+    "answer": "Max bending moment a section can resist"
+  },
+  {
+    "id": "mech_som_19",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Section Modulus (Z)?",
+    "options": [
+      "y_max / I",
+      "I * y",
+      "I / y_max",
+      "None"
+    ],
+    "answer": "I / y_max"
+  },
+  {
+    "id": "mech_som_20",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Torsion eqn for shafts?",
+    "options": [
+      "T/J = tau/r = G*theta/L",
+      "None",
+      "M = VI",
+      "F = ma"
+    ],
+    "answer": "T/J = tau/r = G*theta/L"
+  },
+  {
+    "id": "mech_som_21",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Principal Stresses?",
+    "options": [
+      "Max and Min normal stresses on specific planes",
+      "Normal stresses strictly",
+      "None",
+      "Zero stresses"
+    ],
+    "answer": "Max and Min normal stresses on specific planes"
+  },
+  {
+    "id": "mech_som_22",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Mohr's Circle used for?",
+    "options": [
+      "Graphical determination of stresses on any plane",
+      "Calculating gravity strictly",
+      "None",
+      "Drawing cars"
+    ],
+    "answer": "Graphical determination of stresses on any plane"
+  },
+  {
+    "id": "mech_som_23",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Strain Energy?",
+    "options": [
+      "Chemical energy",
+      "None",
+      "Heat energy strictly",
+      "Energy stored in body due to deformation"
+    ],
+    "answer": "Energy stored in body due to deformation"
+  },
+  {
+    "id": "mech_som_24",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Rankine's Theory for?",
+    "options": [
+      "None",
+      "Ductile only strictly",
+      "Water only",
+      "Brittle materials (Max Principal Stress)"
+    ],
+    "answer": "Brittle materials (Max Principal Stress)"
+  },
+  {
+    "id": "mech_som_25",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Guest's Theory (Tresca)?",
+    "options": [
+      "Static loads only",
+      "Ductile materials (Max Shear Stress)",
+      "Brittle strictly",
+      "None"
+    ],
+    "answer": "Ductile materials (Max Shear Stress)"
+  },
+  {
+    "id": "mech_som_26",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Euler's Buckling Load for?",
+    "options": [
+      "Short columns strictly",
+      "Long columns",
+      "None",
+      "Thin plates"
+    ],
+    "answer": "Long columns"
+  },
+  {
+    "id": "mech_som_27",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Slenderness Ratio?",
+    "options": [
+      "Radius / Length",
+      "Effective length / Min radius of gyration",
+      "None",
+      "Length / Area strictly"
+    ],
+    "answer": "Effective length / Min radius of gyration"
+  },
+  {
+    "id": "mech_som_28",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Wait, what is 'Proof Stress'?",
+    "options": [
+      "Zero stress",
+      "Stress that produces small specified permanent set",
+      "Final stress strictly",
+      "None"
+    ],
+    "answer": "Stress that produces small specified permanent set"
+  },
+  {
+    "id": "mech_som_29",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Hardness means?",
+    "options": [
+      "Stretching strictly",
+      "Breaking strictly",
+      "Resistance to surface indentation/scratching",
+      "None"
+    ],
+    "answer": "Resistance to surface indentation/scratching"
+  },
+  {
+    "id": "mech_som_30",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Wait, what is 'Fatigue'?",
+    "options": [
+      "None",
+      "Getting tired strictly",
+      "Slow speed",
+      "Failure under cyclic loading"
+    ],
+    "answer": "Failure under cyclic loading"
+  },
+  {
+    "id": "mech_som_31",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Unit of Strain?",
+    "options": [
+      "Newton",
+      "Pascal",
+      "None",
+      "Dimensionless (No unit)"
+    ],
+    "answer": "Dimensionless (No unit)"
+  },
+  {
+    "id": "mech_som_32",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Which material is highly elastic?",
+    "options": [
+      "None",
+      "Steel",
+      "Wood",
+      "Rubber (comparatively less for E)"
+    ],
+    "answer": "Steel"
+  },
+  {
+    "id": "mech_som_33",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Point of Contraflexure?",
+    "options": [
+      "None",
+      "Point where bending moment changes sign",
+      "Breaking point",
+      "Max bending point"
+    ],
+    "answer": "Point where bending moment changes sign"
+  },
+  {
+    "id": "mech_som_34",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Malleability?",
+    "options": [
+      "Ability to be hammered into thin sheets",
+      "None",
+      "Breaking easily",
+      "Ductility strictly"
+    ],
+    "answer": "Ability to be hammered into thin sheets"
+  },
+  {
+    "id": "mech_som_35",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Wait, is glass brittle?",
+    "options": [
+      "No",
+      "None",
+      "Yes",
+      "Elastic strictly"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "mech_som_36",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Yield Point?",
+    "options": [
+      "None",
+      "Start point",
+      "Breaking point strictly",
+      "Point where significant deformation occurs without stress increase"
+    ],
+    "answer": "Point where significant deformation occurs without stress increase"
+  },
+  {
+    "id": "mech_som_37",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Ultimate Tensile Strength (UTS)?",
+    "options": [
+      "Max stress material can withstand",
+      "Yield stress strictly",
+      "None",
+      "Breaking stress strictly"
+    ],
+    "answer": "Max stress material can withstand"
+  },
+  {
+    "id": "mech_som_38",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Modulus of Resilience?",
+    "options": [
+      "Weight strictly",
+      "Strain energy stored within elastic limit per vol",
+      "None",
+      "Total energy strictly"
+    ],
+    "answer": "Strain energy stored within elastic limit per vol"
+  },
+  {
+    "id": "mech_som_39",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "What is Toughness?",
+    "options": [
+      "Hardness strictly",
+      "Ability to absorb energy up to fracture",
+      "None",
+      "Smoothness strictly"
+    ],
+    "answer": "Ability to absorb energy up to fracture"
+  },
+  {
+    "id": "mech_som_40",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Intermediate",
+    "question": "Hoop Stress in thin cylinders?",
+    "options": [
+      "2Pd/t",
+      "None",
+      "Pd / 4t",
+      "Pd / 2t"
+    ],
+    "answer": "Pd / 2t"
+  },
+  {
+    "id": "mech_som_41",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Longitudinal Stress in thin cylinders?",
+    "options": [
+      "Pd / 4t",
+      "Pd / 2t",
+      "Pd/t",
+      "None"
+    ],
+    "answer": "Pd / 4t"
+  },
+  {
+    "id": "mech_som_42",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Thick vs Thin cylinder?",
+    "options": [
+      "Same strictly",
+      "Thin has t < D/20",
+      "None",
+      "Thin is always heavy"
+    ],
+    "answer": "Thin has t < D/20"
+  },
+  {
+    "id": "mech_som_43",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Von Mises Stress?",
+    "options": [
+      "Gravity strictly",
+      "None",
+      "Equivalent stress used for ductile failure criteria",
+      "Shear stress strictly"
+    ],
+    "answer": "Equivalent stress used for ductile failure criteria"
+  },
+  {
+    "id": "mech_som_44",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Creep?",
+    "options": [
+      "Slow permanent deformation under constant load over time",
+      "Fast cracking",
+      "Sound noise",
+      "None"
+    ],
+    "answer": "Slow permanent deformation under constant load over time"
+  },
+  {
+    "id": "mech_som_45",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Advanced",
+    "question": "Wait, Macaulay's method used for?",
+    "options": [
+      "Torsion strictly",
+      "Deflection of beams",
+      "None",
+      "Tension strictly"
+    ],
+    "answer": "Deflection of beams"
+  },
+  {
+    "id": "mech_som_46",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Is tension a stress?",
+    "options": [
+      "Yes",
+      "None",
+      "No",
+      "Only in cables strictly"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "mech_som_47",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Compression?",
+    "options": [
+      "Rotating forces",
+      "Forces pulling outward",
+      "Forces pushing inward",
+      "None"
+    ],
+    "answer": "Forces pushing inward"
+  },
+  {
+    "id": "mech_som_48",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Is air a material for SOM?",
+    "options": [
+      "No (usually fluids)",
+      "Only if high pressure",
+      "None",
+      "Yes strictly"
+    ],
+    "answer": "No (usually fluids)"
+  },
+  {
+    "id": "mech_som_49",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Linear strain e = ?",
+    "options": [
+      "delta L / L",
+      "delta L * L",
+      "L / delta L",
+      "None"
+    ],
+    "answer": "delta L / L"
+  },
+  {
+    "id": "mech_som_50",
+    "branch": "MECH",
+    "subject": "Strength of Materials",
+    "level": "Beginner",
+    "question": "Wait, is SOM hard?",
+    "options": [
+      "It's fascinating!",
+      "None",
+      "Very Easy",
+      "No strictly"
+    ],
+    "answer": "It's fascinating!"
+  }
+]

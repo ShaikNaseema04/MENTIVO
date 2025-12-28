@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_mc_01",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "What is a Microcontroller?",
+    "options": [
+      "Only a CPU strictly",
+      "Computer on a single chip with CPU, RAM, I/O",
+      "A type of remote",
+      "None"
+    ],
+    "answer": "Computer on a single chip with CPU, RAM, I/O"
+  },
+  {
+    "id": "ece_mc_02",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Wait, Microprocessor vs Microcontroller?",
+    "options": [
+      "None",
+      "Microcontroller has on-chip RAM/ROM/IO",
+      "Microprocessor has more legs strictly",
+      "Same thing"
+    ],
+    "answer": "Microcontroller has on-chip RAM/ROM/IO"
+  },
+  {
+    "id": "ece_mc_03",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "What is 8051?",
+    "options": [
+      "A phone model strictly",
+      "Popular 8-bit microcontroller",
+      "None",
+      "A car speed strictly"
+    ],
+    "answer": "Popular 8-bit microcontroller"
+  },
+  {
+    "id": "ece_mc_04",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "What is a 'GPIO' pin?",
+    "options": [
+      "General Purpose Input Output",
+      "Global Power Internal Off",
+      "Green Point In Out",
+      "None"
+    ],
+    "answer": "General Purpose Input Output"
+  },
+  {
+    "id": "ece_mc_05",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Baud rate refers to?",
+    "options": [
+      "Data transmission speed",
+      "None",
+      "Price of chip strictly",
+      "Weight of chip"
+    ],
+    "answer": "Data transmission speed"
+  },
+  {
+    "id": "ece_mc_06",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Which is a common microcontroller family?",
+    "options": [
+      "AVR / PIC / ARM",
+      "Pentium strictly",
+      "None",
+      "Intel i7 strictly"
+    ],
+    "answer": "AVR / PIC / ARM"
+  },
+  {
+    "id": "ece_mc_07",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Wait, what is 'Embedded System'?",
+    "options": [
+      "Computer system within a larger machine",
+      "A mobile app only",
+      "None",
+      "A game on PC strictly"
+    ],
+    "answer": "Computer system within a larger machine"
+  },
+  {
+    "id": "ece_mc_08",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Flash memory purpose?",
+    "options": [
+      "A type of camera",
+      "None",
+      "Storing program code",
+      "Fast run strictly"
+    ],
+    "answer": "Storing program code"
+  },
+  {
+    "id": "ece_mc_09",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "RAM in microcontroller?",
+    "options": [
+      "Temporary data storage (volatile)",
+      "None",
+      "Permanent code strictly",
+      "A type of motor"
+    ],
+    "answer": "Temporary data storage (volatile)"
+  },
+  {
+    "id": "ece_mc_10",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Crystal oscillator used for?",
+    "options": [
+      "Cleaning the chip",
+      "Providing timing clock for CPU",
+      "None",
+      "Measuring light strictly"
+    ],
+    "answer": "Providing timing clock for CPU"
+  },
+  {
+    "id": "ece_mc_11",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, what is 'ADC'?",
+    "options": [
+      "None",
+      "Auto Design Code",
+      "Analog-to-Digital Converter",
+      "Advance Data Center"
+    ],
+    "answer": "Analog-to-Digital Converter"
+  },
+  {
+    "id": "ece_mc_12",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, what is 'DAC'?",
+    "options": [
+      "Digital-to-Analog Converter",
+      "None",
+      "Data Area Code",
+      "Direct Auto Control"
+    ],
+    "answer": "Digital-to-Analog Converter"
+  },
+  {
+    "id": "ece_mc_13",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "UART protocol for?",
+    "options": [
+      "Fast parallel strictly",
+      "Music only",
+      "None",
+      "Asynchronous serial communication"
+    ],
+    "answer": "Asynchronous serial communication"
+  },
+  {
+    "id": "ece_mc_14",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, what is 'I2C'?",
+    "options": [
+      "Inter-Integrated Circuit (2 wire bus)",
+      "Inter Internal Code",
+      "Internet to Car",
+      "None"
+    ],
+    "answer": "Inter-Integrated Circuit (2 wire bus)"
+  },
+  {
+    "id": "ece_mc_15",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "SPI protocol stands for?",
+    "options": [
+      "None",
+      "Super Power Internal",
+      "Serial Peripheral Interface",
+      "Small Part Info"
+    ],
+    "answer": "Serial Peripheral Interface"
+  },
+  {
+    "id": "ece_mc_16",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, what is 'PWM'?",
+    "options": [
+      "Plant Water Main",
+      "Power Wave Mode",
+      "None",
+      "Pulse Width Modulation (for control)"
+    ],
+    "answer": "Pulse Width Modulation (for control)"
+  },
+  {
+    "id": "ece_mc_17",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Timers in microcontroller?",
+    "options": [
+      "Clocks for wall strictly",
+      "Used for delays or counting events",
+      "None",
+      "Stopwatches for games"
+    ],
+    "answer": "Used for delays or counting events"
+  },
+  {
+    "id": "ece_mc_18",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Watchdog Timer'?",
+    "options": [
+      "None",
+      "Timer that resets system if it hangs",
+      "A timer for pets strictly",
+      "Static clock"
+    ],
+    "answer": "Timer that resets system if it hangs"
+  },
+  {
+    "id": "ece_mc_19",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Interrupt Service Routine (ISR)?",
+    "options": [
+      "None",
+      "A police report strictly",
+      "System boot strictly",
+      "Function called when interrupt occurs"
+    ],
+    "answer": "Function called when interrupt occurs"
+  },
+  {
+    "id": "ece_mc_20",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, internal vs external interrupt?",
+    "options": [
+      "Same strictly",
+      "External is faster",
+      "None",
+      "Internal is by timers/peripherals, External by pins"
+    ],
+    "answer": "Internal is by timers/peripherals, External by pins"
+  },
+  {
+    "id": "ece_mc_21",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Wait, what is 'RTOS'?",
+    "options": [
+      "None",
+      "Real-Time Operating System",
+      "Run Time Open Source",
+      "Road Traffic On System"
+    ],
+    "answer": "Real-Time Operating System"
+  },
+  {
+    "id": "ece_mc_22",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Explain 'DMA' in microcontrollers?",
+    "options": [
+      "None",
+      "A way to buy RAM strictly",
+      "Fast run",
+      "Direct Memory Access for high speed transfers"
+    ],
+    "answer": "Direct Memory Access for high speed transfers"
+  },
+  {
+    "id": "ece_mc_23",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "What is 'In-Circuit Serial Programming' (ICSP)?",
+    "options": [
+      "None",
+      "Drawing circuits strictly",
+      "Programming over internet",
+      "Programming chip while it is on circuit board"
+    ],
+    "answer": "Programming chip while it is on circuit board"
+  },
+  {
+    "id": "ece_mc_24",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Wait, what is 'CAN' bus?",
+    "options": [
+      "Can of soda strictly",
+      "None",
+      "Core Area Net",
+      "Controller Area Network (for cars/industry)"
+    ],
+    "answer": "Controller Area Network (for cars/industry)"
+  },
+  {
+    "id": "ece_mc_25",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Explain 'Bootloader'?",
+    "options": [
+      "None",
+      "Small program to load the main application",
+      "Starting the engine strictly",
+      "Cleaning code"
+    ],
+    "answer": "Small program to load the main application"
+  },
+  {
+    "id": "ece_mc_26",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "What is JTAG for?",
+    "options": [
+      "Drawing tags strictly",
+      "Fast run",
+      "None",
+      "Testing and debugging circuits/chips"
+    ],
+    "answer": "Testing and debugging circuits/chips"
+  },
+  {
+    "id": "ece_mc_27",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Wait, 'Sleep Mode' purpose?",
+    "options": [
+      "Turn off lights",
+      "None",
+      "Reduce power consumption when idle",
+      "Pause PC strictly"
+    ],
+    "answer": "Reduce power consumption when idle"
+  },
+  {
+    "id": "ece_mc_28",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Explain 'Brown-out' detection?",
+    "options": [
+      "Dust in chip",
+      "Color change strictly",
+      "None",
+      "Resets system if supply voltage drops below limit"
+    ],
+    "answer": "Resets system if supply voltage drops below limit"
+  },
+  {
+    "id": "ece_mc_29",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Wait, 'Pull-up' resistor purpose?",
+    "options": [
+      "Keeping input pin at stable high logic when disconnected",
+      "Drawing lines",
+      "None",
+      "Lifting the board strictly"
+    ],
+    "answer": "Keeping input pin at stable high logic when disconnected"
+  },
+  {
+    "id": "ece_mc_30",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Scenario: High noisy environment. How to read pins?",
+    "options": [
+      "Just read once strictly",
+      "More power",
+      "Hardware filtering + Software debouncing",
+      "None"
+    ],
+    "answer": "Hardware filtering + Software debouncing"
+  },
+  {
+    "id": "ece_mc_31",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Which tool for hobbyists?",
+    "options": [
+      "Large server strictly",
+      "Math book",
+      "Arduino / ESP32",
+      "None"
+    ],
+    "answer": "Arduino / ESP32"
+  },
+  {
+    "id": "ece_mc_32",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Which is a 32-bit microcontroller?",
+    "options": [
+      "8051 strictly",
+      "None",
+      "i5 strictly",
+      "STM32 / ESP32"
+    ],
+    "answer": "STM32 / ESP32"
+  },
+  {
+    "id": "ece_mc_33",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Is Raspberry Pi a microcontroller?",
+    "options": [
+      "Partially",
+      "None",
+      "Yes strictly",
+      "No (It is a single board computer)"
+    ],
+    "answer": "No (It is a single board computer)"
+  },
+  {
+    "id": "ece_mc_34",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Wait, what is 'Breadboard'?",
+    "options": [
+      "None",
+      "Wooden board for food strictly",
+      "Type of gear",
+      "Tool for prototyping electronic circuits"
+    ],
+    "answer": "Tool for prototyping electronic circuits"
+  },
+  {
+    "id": "ece_mc_35",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "What is an 'LDR'?",
+    "options": [
+      "None",
+      "Long Data Run",
+      "Light Dependent Resistor",
+      "Low Drive Rule"
+    ],
+    "answer": "Light Dependent Resistor"
+  },
+  {
+    "id": "ece_mc_36",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Resolution of 10-bit ADC?",
+    "options": [
+      "512 levels",
+      "256 levels",
+      "1024 levels",
+      "None"
+    ],
+    "answer": "1024 levels"
+  },
+  {
+    "id": "ece_mc_37",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Optocoupler'?",
+    "options": [
+      "Mirror strictly",
+      "None",
+      "Device isolating two circuits using light",
+      "Connecting wires"
+    ],
+    "answer": "Device isolating two circuits using light"
+  },
+  {
+    "id": "ece_mc_38",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Difference: Harvard vs Von Neumann?",
+    "options": [
+      "None",
+      "Same strictly",
+      "Harvard has separate buses for code and data",
+      "Von Neumann is faster strictly"
+    ],
+    "answer": "Harvard has separate buses for code and data"
+  },
+  {
+    "id": "ece_mc_39",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Debouncing'?",
+    "options": [
+      "Reducing volume",
+      "Cleaning signals from mechanical switch clicks",
+      "Making ball bounce strictly",
+      "None"
+    ],
+    "answer": "Cleaning signals from mechanical switch clicks"
+  },
+  {
+    "id": "ece_mc_40",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Intermediate",
+    "question": "H-Bridge used for?",
+    "options": [
+      "None",
+      "Controlling DC motor direction",
+      "Building bridge strictly",
+      "Measuring temp"
+    ],
+    "answer": "Controlling DC motor direction"
+  },
+  {
+    "id": "ece_mc_41",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Wait, what is 'DMA controller'?",
+    "options": [
+      "Hardware handling DMA transfers",
+      "A music app strictly",
+      "A game controller",
+      "None"
+    ],
+    "answer": "Hardware handling DMA transfers"
+  },
+  {
+    "id": "ece_mc_42",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Explain 'Firmware'?",
+    "options": [
+      "Hard metal strictly",
+      "None",
+      "Permanent software programmed into ROM/Flash",
+      "Type of pipe"
+    ],
+    "answer": "Permanent software programmed into ROM/Flash"
+  },
+  {
+    "id": "ece_mc_43",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "What is 'EEPROM'?",
+    "options": [
+      "Fast RAM strictly",
+      "Type of gear",
+      "None",
+      "Electrically Erasable Programmable Read-Only Memory"
+    ],
+    "answer": "Electrically Erasable Programmable Read-Only Memory"
+  },
+  {
+    "id": "ece_mc_44",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Wait, what is 'Boundary Scan'?",
+    "options": [
+      "None",
+      "Testing pins of high density chips",
+      "Scanning papers",
+      "Drawing borders strictly"
+    ],
+    "answer": "Testing pins of high density chips"
+  },
+  {
+    "id": "ece_mc_45",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Advanced",
+    "question": "Explain 'Real-time' constraint?",
+    "options": [
+      "Time in the room strictly",
+      "None",
+      "Ensuring system responds within fixed time limits",
+      "Watch time"
+    ],
+    "answer": "Ensuring system responds within fixed time limits"
+  },
+  {
+    "id": "ece_mc_46",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Which part stores program?",
+    "options": [
+      "Battery strictly",
+      "Monitor strictly",
+      "None",
+      "Flash Memory"
+    ],
+    "answer": "Flash Memory"
+  },
+  {
+    "id": "ece_mc_47",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Which part stores data?",
+    "options": [
+      "RAM",
+      "None",
+      "Flash strictly",
+      "Input pin"
+    ],
+    "answer": "RAM"
+  },
+  {
+    "id": "ece_mc_48",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Wait, what is an 'LED'?",
+    "options": [
+      "Long Energy Drive",
+      "Light Emitting Diode",
+      "None",
+      "Low Edit Data"
+    ],
+    "answer": "Light Emitting Diode"
+  },
+  {
+    "id": "ece_mc_49",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "What is a 'Resistor'?",
+    "options": [
+      "Component that limits current flow",
+      "A type of pipe strictly",
+      "A fast tool",
+      "None"
+    ],
+    "answer": "Component that limits current flow"
+  },
+  {
+    "id": "ece_mc_50",
+    "branch": "ECE",
+    "subject": "Microcontrollers",
+    "level": "Beginner",
+    "question": "Wait, is mechatronics used in cars?",
+    "options": [
+      "Only for space",
+      "None",
+      "Absolutely (Modern cars have 50+ microcontrollers)",
+      "No strictly"
+    ],
+    "answer": "Absolutely (Modern cars have 50+ microcontrollers)"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_mt_01",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "What is Mechatronics?",
+    "options": [
+      "None",
+      "Synergistic integration of mechanical, electronics, and CS",
+      "A type of gear",
+      "Only fixing cars strictly"
+    ],
+    "answer": "Synergistic integration of mechanical, electronics, and CS"
+  },
+  {
+    "id": "mech_mt_02",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Key component of mechatronic system?",
+    "options": [
+      "Only wheels strictly",
+      "Sensors, Actuators, Controllers",
+      "None",
+      "Static wires"
+    ],
+    "answer": "Sensors, Actuators, Controllers"
+  },
+  {
+    "id": "mech_mt_03",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Wait, what is a Sensor?",
+    "options": [
+      "Device that detects environmental changes and sends info",
+      "A tool to cut strictly",
+      "A power source",
+      "None"
+    ],
+    "answer": "Device that detects environmental changes and sends info"
+  },
+  {
+    "id": "mech_mt_04",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "What is an Actuator?",
+    "options": [
+      "A sensor strictly",
+      "None",
+      "A list of actors strictly",
+      "Device that converts signal into physical motion"
+    ],
+    "answer": "Device that converts signal into physical motion"
+  },
+  {
+    "id": "mech_mt_05",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Common example of mechatronic system?",
+    "options": [
+      "Robot / ABS in cars / Washing machine",
+      "None",
+      "A hammer strictly",
+      "A book strictly"
+    ],
+    "answer": "Robot / ABS in cars / Washing machine"
+  },
+  {
+    "id": "mech_mt_06",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Wait, what is 'Automation'?",
+    "options": [
+      "Using control systems to operate equipment with minimal human intervention",
+      "Drawing lines",
+      "Cars moving strictly",
+      "None"
+    ],
+    "answer": "Using control systems to operate equipment with minimal human intervention"
+  },
+  {
+    "id": "mech_mt_07",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "What is a 'Transducer'?",
+    "options": [
+      "A type of pipe",
+      "None",
+      "Device that converts one form of energy to another",
+      "A radio transmitter strictly"
+    ],
+    "answer": "Device that converts one form of energy to another"
+  },
+  {
+    "id": "mech_mt_08",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Wait, what is 'Feedback'?",
+    "options": [
+      "Using output info to adjust input",
+      "None",
+      "Noise strictly",
+      "A loud sound"
+    ],
+    "answer": "Using output info to adjust input"
+  },
+  {
+    "id": "mech_mt_09",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "What is a 'Microcontroller'?",
+    "options": [
+      "None",
+      "A screen size",
+      "A small engine strictly",
+      "Compact IC designed to govern specific operation in system"
+    ],
+    "answer": "Compact IC designed to govern specific operation in system"
+  },
+  {
+    "id": "mech_mt_10",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Wait, is mechatronics interdisciplinary?",
+    "options": [
+      "None",
+      "Only for space",
+      "Yes (Mech + Elect + CS)",
+      "No strictly"
+    ],
+    "answer": "Yes (Mech + Elect + CS)"
+  },
+  {
+    "id": "mech_mt_11",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Signal Conditioning'?",
+    "options": [
+      "Cleaning the circuit strictly",
+      "Manipulating analog signals to meet requirements of next stage (filtering, etc)",
+      "None",
+      "Adding data"
+    ],
+    "answer": "Manipulating analog signals to meet requirements of next stage (filtering, etc)"
+  },
+  {
+    "id": "mech_mt_12",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'PLC'?",
+    "options": [
+      "Programmable Logic Controller",
+      "Public Logic Code",
+      "Power List Center",
+      "None"
+    ],
+    "answer": "Programmable Logic Controller"
+  },
+  {
+    "id": "mech_mt_13",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Explain 'Stepper Motor'?",
+    "options": [
+      "Motor that moves in discrete steps (precise position)",
+      "Fastest motor",
+      "None",
+      "Motor that steps on things strictly"
+    ],
+    "answer": "Motor that moves in discrete steps (precise position)"
+  },
+  {
+    "id": "mech_mt_14",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Servo Motor'?",
+    "options": [
+      "Motor with feedback for precise control of position/speed",
+      "None",
+      "Noisiest motor",
+      "A servant motor strictly"
+    ],
+    "answer": "Motor with feedback for precise control of position/speed"
+  },
+  {
+    "id": "mech_mt_15",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is an 'Encoder'?",
+    "options": [
+      "A coder strictly",
+      "A type of gear",
+      "Device that converts motion to electrical signal (position sensor)",
+      "None"
+    ],
+    "answer": "Device that converts motion to electrical signal (position sensor)"
+  },
+  {
+    "id": "mech_mt_16",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Explain 'Damping' in mechatronics?",
+    "options": [
+      "Restraining of vibratory motion",
+      "None",
+      "Wetting the system strictly",
+      "Speeding up strictly"
+    ],
+    "answer": "Restraining of vibratory motion"
+  },
+  {
+    "id": "mech_mt_17",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Hysteresis'?",
+    "options": [
+      "Lag between input change and output response",
+      "None",
+      "A medical condition strictly",
+      "Zero speed"
+    ],
+    "answer": "Lag between input change and output response"
+  },
+  {
+    "id": "mech_mt_18",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "What is 'LVDT'?",
+    "options": [
+      "None",
+      "Low Voltage Device Tech",
+      "Linear Variable Differential Transformer (Position sensor)",
+      "Long Video Data Tool"
+    ],
+    "answer": "Linear Variable Differential Transformer (Position sensor)"
+  },
+  {
+    "id": "mech_mt_19",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Resolution' of sensor?",
+    "options": [
+      "None",
+      "Price of sensor",
+      "Picture quality strictly",
+      "Smallest change in input that can be detected"
+    ],
+    "answer": "Smallest change in input that can be detected"
+  },
+  {
+    "id": "mech_mt_20",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "What is 'Sensitivity' of sensor?",
+    "options": [
+      "None",
+      "Speed strictly",
+      "Ratio of output change to input change",
+      "Feelings of sensor strictly"
+    ],
+    "answer": "Ratio of output change to input change"
+  },
+  {
+    "id": "mech_mt_21",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Wait, what is 'MEMS'?",
+    "options": [
+      "Micro-Electro-Mechanical Systems",
+      "None",
+      "Memory Engine Main Set",
+      "Multi Energy Management System"
+    ],
+    "answer": "Micro-Electro-Mechanical Systems"
+  },
+  {
+    "id": "mech_mt_22",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Explain 'State-Space' modeling?",
+    "options": [
+      "None",
+      "Math model using state variables to describe system behavior",
+      "Drawing map of space strictly",
+      "Finding location"
+    ],
+    "answer": "Math model using state variables to describe system behavior"
+  },
+  {
+    "id": "mech_mt_23",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "What is 'Digital Control' system?",
+    "options": [
+      "Control using discrete-time signals/digital computers",
+      "None",
+      "Broken control",
+      "Using fingers to control strictly"
+    ],
+    "answer": "Control using discrete-time signals/digital computers"
+  },
+  {
+    "id": "mech_mt_24",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Kalman Filter' used for?",
+    "options": [
+      "Filtering air",
+      "Cleaning water strictly",
+      "None",
+      "Optimal estimation of state from noisy data"
+    ],
+    "answer": "Optimal estimation of state from noisy data"
+  },
+  {
+    "id": "mech_mt_25",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Explain 'Haptics'?",
+    "options": [
+      "Music tool",
+      "None",
+      "Tech that simulates sense of touch",
+      "A type of gear strictly"
+    ],
+    "answer": "Tech that simulates sense of touch"
+  },
+  {
+    "id": "mech_mt_26",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "What is 'Robot Kinematics'?",
+    "options": [
+      "Breaking robots strictly",
+      "None",
+      "Study of motion of robots without considering forces",
+      "Drawing robots"
+    ],
+    "answer": "Study of motion of robots without considering forces"
+  },
+  {
+    "id": "mech_mt_27",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Wait, 'Inverse Kinematics' purpose?",
+    "options": [
+      "Walking backward strictly",
+      "Zero speed",
+      "None",
+      "Calculating joint angles for a desired end-effector position"
+    ],
+    "answer": "Calculating joint angles for a desired end-effector position"
+  },
+  {
+    "id": "mech_mt_28",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Explain 'Human-Machine Interface' (HMI)?",
+    "options": [
+      "Interface allowing human interaction with machine",
+      "A type of gear",
+      "None",
+      "Human brain chip strictly"
+    ],
+    "answer": "Interface allowing human interaction with machine"
+  },
+  {
+    "id": "mech_mt_29",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Real-time' processing?",
+    "options": [
+      "None",
+      "Slow processing",
+      "Time in the room strictly",
+      "System response within guaranteed time constraints"
+    ],
+    "answer": "System response within guaranteed time constraints"
+  },
+  {
+    "id": "mech_mt_30",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Scenario: Automated drone needs to avoid buildings. Sensor?",
+    "options": [
+      "LiDAR / Ultrasonic / Vision",
+      "None",
+      "Scale strictly",
+      "Thermometer strictly"
+    ],
+    "answer": "LiDAR / Ultrasonic / Vision"
+  },
+  {
+    "id": "mech_mt_31",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Which part acts as 'brain'?",
+    "options": [
+      "None",
+      "Battery",
+      "Motor strictly",
+      "Controller (Microprocessor/PLC)"
+    ],
+    "answer": "Controller (Microprocessor/PLC)"
+  },
+  {
+    "id": "mech_mt_32",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Which part acts as 'muscles'?",
+    "options": [
+      "Sensors strictly",
+      "Wires strictly",
+      "None",
+      "Actuators (Motors/Cylinders)"
+    ],
+    "answer": "Actuators (Motors/Cylinders)"
+  },
+  {
+    "id": "mech_mt_33",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Which part acts as 'nerves'?",
+    "options": [
+      "Wiring / Communication bus",
+      "None",
+      "Fuel",
+      "Screws strictly"
+    ],
+    "answer": "Wiring / Communication bus"
+  },
+  {
+    "id": "mech_mt_34",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Wait, what is a 'Cylinder' in pneumatic?",
+    "options": [
+      "A type of wheel",
+      "A container for gas strictly",
+      "Actuator using air pressure for linear motion",
+      "None"
+    ],
+    "answer": "Actuator using air pressure for linear motion"
+  },
+  {
+    "id": "mech_mt_35",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "What is a 'Limit Switch'?",
+    "options": [
+      "A power switch strictly",
+      "Sensor detecting presence/absence of object at a point",
+      "None",
+      "A type of gear"
+    ],
+    "answer": "Sensor detecting presence/absence of object at a point"
+  },
+  {
+    "id": "mech_mt_36",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Signal-to-Noise Ratio' (SNR)?",
+    "options": [
+      "Length of wire strictly",
+      "Ratio of signal power to noise power",
+      "Number of bits",
+      "None"
+    ],
+    "answer": "Ratio of signal power to noise power"
+  },
+  {
+    "id": "mech_mt_37",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Aliasing'?",
+    "options": [
+      "Drawing lines",
+      "Artifact when sampling frequency is too low (Nyquist)",
+      "None",
+      "A fake name strictly"
+    ],
+    "answer": "Artifact when sampling frequency is too low (Nyquist)"
+  },
+  {
+    "id": "mech_mt_38",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "What is 'Data Acquisition' (DAQ)?",
+    "options": [
+      "Converting signals from sensors into digital data on PC",
+      "Reading books",
+      "Buying data strictly",
+      "None"
+    ],
+    "answer": "Converting signals from sensors into digital data on PC"
+  },
+  {
+    "id": "mech_mt_39",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'LabVIEW'?",
+    "options": [
+      "System-design platform using graphical language (G)",
+      "A lab manual strictly",
+      "None",
+      "A type of view"
+    ],
+    "answer": "System-design platform using graphical language (G)"
+  },
+  {
+    "id": "mech_mt_40",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Intermediate",
+    "question": "Difference: Pneumatic vs Hydraulic?",
+    "options": [
+      "Air is stronger strictly",
+      "Same strictly",
+      "Pneumatic uses air, Hydraulic uses liquid",
+      "None"
+    ],
+    "answer": "Pneumatic uses air, Hydraulic uses liquid"
+  },
+  {
+    "id": "mech_mt_41",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Wait, 'Closed-loop' control involves?",
+    "options": [
+      "Manual control strictly",
+      "None",
+      "A circle of wires strictly",
+      "Feedback loop to minimize error"
+    ],
+    "answer": "Feedback loop to minimize error"
+  },
+  {
+    "id": "mech_mt_42",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Explain 'PID' control?",
+    "options": [
+      "None",
+      "Control based on error, integral and derivative",
+      "Power Internal Data strictly",
+      "Public Info Display"
+    ],
+    "answer": "Control based on error, integral and derivative"
+  },
+  {
+    "id": "mech_mt_43",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "What is 'Fuzzy Logic' in Mechatronics?",
+    "options": [
+      "Static logic",
+      "Control based on degrees of truth (IF-THEN rules)",
+      "None",
+      "Broken logic strictly"
+    ],
+    "answer": "Control based on degrees of truth (IF-THEN rules)"
+  },
+  {
+    "id": "mech_mt_44",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Artificial Neural Network' (ANN) for?",
+    "options": [
+      "A brain map strictly",
+      "None",
+      "Drawing lines",
+      "Complex pattern recognition and control"
+    ],
+    "answer": "Complex pattern recognition and control"
+  },
+  {
+    "id": "mech_mt_45",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Advanced",
+    "question": "Explain 'Internet of Things' (IoT) in Mechatronics?",
+    "options": [
+      "Internet for people strictly",
+      "Fast run",
+      "Connecting mechatronic systems to network for data exchange",
+      "None"
+    ],
+    "answer": "Connecting mechatronic systems to network for data exchange"
+  },
+  {
+    "id": "mech_mt_46",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Is mechatronics the future of engineering?",
+    "options": [
+      "Old tech",
+      "None",
+      "Absolutely",
+      "No strictly"
+    ],
+    "answer": "Absolutely"
+  },
+  {
+    "id": "mech_mt_47",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Which is an input signal?",
+    "options": [
+      "Motor rotation strictly",
+      "None",
+      "Sensor data",
+      "Battery strictly"
+    ],
+    "answer": "Sensor data"
+  },
+  {
+    "id": "mech_mt_48",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Which is an output signal?",
+    "options": [
+      "Sensor data strictly",
+      "None",
+      "Actuator command",
+      "Ambient light"
+    ],
+    "answer": "Actuator command"
+  },
+  {
+    "id": "mech_mt_49",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Wait, what is 'Prototyping'?",
+    "options": [
+      "None",
+      "Writing manual",
+      "Building preliminary model of a system",
+      "Final product strictly"
+    ],
+    "answer": "Building preliminary model of a system"
+  },
+  {
+    "id": "mech_mt_50",
+    "branch": "MECH",
+    "subject": "Mechatronics",
+    "level": "Beginner",
+    "question": "Wait, are mechatronic systems smart?",
+    "options": [
+      "No strictly",
+      "Yes (due to embedded controllers and sensors)",
+      "None",
+      "Only if connected to PC"
+    ],
+    "answer": "Yes (due to embedded controllers and sensors)"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_vlsi_01",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "What is VLSI?",
+    "options": [
+      "Very Low System Info",
+      "Visual Logic System Interaction",
+      "Very Large Scale Integration",
+      "None"
+    ],
+    "answer": "Very Large Scale Integration"
+  },
+  {
+    "id": "ece_vlsi_02",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Main component in VLSI?",
+    "options": [
+      "MOSFET",
+      "None",
+      "Vacuum tube",
+      "Resistor strictly"
+    ],
+    "answer": "MOSFET"
+  },
+  {
+    "id": "ece_vlsi_03",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Moore's Law predicts?",
+    "options": [
+      "Halving of speed",
+      "None",
+      "Doubling of transistors on chip approx every 2 years",
+      "Transistors stay same"
+    ],
+    "answer": "Doubling of transistors on chip approx every 2 years"
+  },
+  {
+    "id": "ece_vlsi_04",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "What is an IC?",
+    "options": [
+      "None",
+      "Instant Connection",
+      "Internal Code",
+      "Integrated Circuit"
+    ],
+    "answer": "Integrated Circuit"
+  },
+  {
+    "id": "ece_vlsi_05",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Wafer material?",
+    "options": [
+      "Copper",
+      "Silicon",
+      "Iron",
+      "Wood"
+    ],
+    "answer": "Silicon"
+  },
+  {
+    "id": "ece_vlsi_06",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "What is CMOS?",
+    "options": [
+      "None",
+      "Circuit Mode Output Source",
+      "Complementary Metal-Oxide-Semiconductor",
+      "Core Main Operating System"
+    ],
+    "answer": "Complementary Metal-Oxide-Semiconductor"
+  },
+  {
+    "id": "ece_vlsi_07",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "NMOS and PMOS combination?",
+    "options": [
+      "BJT",
+      "None",
+      "Diode",
+      "CMOS"
+    ],
+    "answer": "CMOS"
+  },
+  {
+    "id": "ece_vlsi_08",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "What is a 'die'?",
+    "options": [
+      "A tool to cut wires",
+      "Individual IC on a wafer",
+      "A mistake",
+      "None"
+    ],
+    "answer": "Individual IC on a wafer"
+  },
+  {
+    "id": "ece_vlsi_09",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "VLSI design flow?",
+    "options": [
+      "None",
+      "Coding strictly",
+      "Spec -> Design -> Verification -> Fab",
+      "Testing first"
+    ],
+    "answer": "Spec -> Design -> Verification -> Fab"
+  },
+  {
+    "id": "ece_vlsi_10",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "HDL stands for?",
+    "options": [
+      "None",
+      "High Data List",
+      "Hardware Description Language",
+      "Hard Drive Link"
+    ],
+    "answer": "Hardware Description Language"
+  },
+  {
+    "id": "ece_vlsi_11",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "What is a Standard Cell?",
+    "options": [
+      "A battery strictly",
+      "A jail cell strictly",
+      "None",
+      "Pre-designed logic block for chip layout"
+    ],
+    "answer": "Pre-designed logic block for chip layout"
+  },
+  {
+    "id": "ece_vlsi_12",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Stick Diagram'?",
+    "options": [
+      "A drawing of wood",
+      "Simplified representation of layout using lines/colors",
+      "None",
+      "Network diagram"
+    ],
+    "answer": "Simplified representation of layout using lines/colors"
+  },
+  {
+    "id": "ece_vlsi_13",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Explain 'Logic Synthesis'?",
+    "options": [
+      "None",
+      "Physical layout strictly",
+      "Converting HDL code to gate-level netlist",
+      "Adding code"
+    ],
+    "answer": "Converting HDL code to gate-level netlist"
+  },
+  {
+    "id": "ece_vlsi_14",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Static vs Dynamic power?",
+    "options": [
+      "Same",
+      "Static is leakage, Dynamic is switching",
+      "Static is faster",
+      "None"
+    ],
+    "answer": "Static is leakage, Dynamic is switching"
+  },
+  {
+    "id": "ece_vlsi_15",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Fan-out'?",
+    "options": [
+      "Speed strictly",
+      "Number of fans in PC",
+      "None",
+      "Number of gates driven by current output"
+    ],
+    "answer": "Number of gates driven by current output"
+  },
+  {
+    "id": "ece_vlsi_16",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Explain 'Layout vs Schematic' (LVS)?",
+    "options": [
+      "None",
+      "Comparing prices",
+      "Drawing tool strictly",
+      "Verification that physical layout matches circuit"
+    ],
+    "answer": "Verification that physical layout matches circuit"
+  },
+  {
+    "id": "ece_vlsi_17",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "What is DRC?",
+    "options": [
+      "None",
+      "Data Run Code",
+      "Digital Run Center",
+      "Design Rule Check"
+    ],
+    "answer": "Design Rule Check"
+  },
+  {
+    "id": "ece_vlsi_18",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Wait, Threshold Voltage (Vt)?",
+    "options": [
+      "Max speed",
+      "Min gate voltage to turn on MOSFET",
+      "Battery voltage",
+      "None"
+    ],
+    "answer": "Min gate voltage to turn on MOSFET"
+  },
+  {
+    "id": "ece_vlsi_19",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Drain current depends on?",
+    "options": [
+      "Color strictly",
+      "Gate-Source voltage and Drain-Source",
+      "None",
+      "Weight of IC"
+    ],
+    "answer": "Gate-Source voltage and Drain-Source"
+  },
+  {
+    "id": "ece_vlsi_20",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "VLSI vs LSI?",
+    "options": [
+      "None",
+      "VLSI has many more transistors (>10k-100k)",
+      "LSI is bigger strictly",
+      "Same"
+    ],
+    "answer": "VLSI has many more transistors (>10k-100k)"
+  },
+  {
+    "id": "ece_vlsi_21",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Explain 'Scaling' in VLSI?",
+    "options": [
+      "Reducing device dimensions for better performance/density",
+      "Adding more heat",
+      "Making chip bigger",
+      "None"
+    ],
+    "answer": "Reducing device dimensions for better performance/density"
+  },
+  {
+    "id": "ece_vlsi_22",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "What is 'Short Channel Effect'?",
+    "options": [
+      "Speed boost",
+      "Physical effects when channel length is very small",
+      "None",
+      "Short circuit strictly"
+    ],
+    "answer": "Physical effects when channel length is very small"
+  },
+  {
+    "id": "ece_vlsi_23",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Explain 'DFT' (Design for Testability)?",
+    "options": [
+      "Techniques to make it easier to test manufactured ICs",
+      "Data Fast Tool",
+      "Design Tool strictly",
+      "None"
+    ],
+    "answer": "Techniques to make it easier to test manufactured ICs"
+  },
+  {
+    "id": "ece_vlsi_24",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "What is Scan Path?",
+    "options": [
+      "Path to find ICs",
+      "None",
+      "DFT technique to link flip-flops into chain for testing",
+      "Scanning documents"
+    ],
+    "answer": "DFT technique to link flip-flops into chain for testing"
+  },
+  {
+    "id": "ece_vlsi_25",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Explain 'Crosstalk'?",
+    "options": [
+      "None",
+      "People talking strictly",
+      "Sound effect",
+      "Unwanted signal interference between adjacent wires"
+    ],
+    "answer": "Unwanted signal interference between adjacent wires"
+  },
+  {
+    "id": "ece_vlsi_26",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "What is 'Floorplanning'?",
+    "options": [
+      "None",
+      "Design strictly",
+      "Cleaning floor",
+      "Arranging blocks on the chip area for efficiency"
+    ],
+    "answer": "Arranging blocks on the chip area for efficiency"
+  },
+  {
+    "id": "ece_vlsi_27",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Routing in VLSI?",
+    "options": [
+      "None",
+      "A router device strictly",
+      "Moving data strictly",
+      "Process of connecting blocks with metal wires"
+    ],
+    "answer": "Process of connecting blocks with metal wires"
+  },
+  {
+    "id": "ece_vlsi_28",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Wait, what is 'FinFET'?",
+    "options": [
+      "A fast network",
+      "None",
+      "A type of fish strictly",
+      "3D transistor structure for better control at small nodes"
+    ],
+    "answer": "3D transistor structure for better control at small nodes"
+  },
+  {
+    "id": "ece_vlsi_29",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "What is Photolithography?",
+    "options": [
+      "Taking photos",
+      "None",
+      "Writing code strictly",
+      "Process of transferring circuit patterns onto wafer using light"
+    ],
+    "answer": "Process of transferring circuit patterns onto wafer using light"
+  },
+  {
+    "id": "ece_vlsi_30",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Explain 'Yield' in semiconductor?",
+    "options": [
+      "Power strictly",
+      "Driving term",
+      "Fraction of functional ICs on a wafer",
+      "None"
+    ],
+    "answer": "Fraction of functional ICs on a wafer"
+  },
+  {
+    "id": "ece_vlsi_31",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Which is an HDL?",
+    "options": [
+      "Verilog/VHDL",
+      "Python strictly",
+      "HTML",
+      "None"
+    ],
+    "answer": "Verilog/VHDL"
+  },
+  {
+    "id": "ece_vlsi_32",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "FPGA stands for?",
+    "options": [
+      "None",
+      "Fast Program Gate Area",
+      "Formal Part Gate Array",
+      "Field Programmable Gate Array"
+    ],
+    "answer": "Field Programmable Gate Array"
+  },
+  {
+    "id": "ece_vlsi_33",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "ASIC stands for?",
+    "options": [
+      "Auto Site Info center",
+      "Active System Info Code",
+      "None",
+      "Application Specific Integrated Circuit"
+    ],
+    "answer": "Application Specific Integrated Circuit"
+  },
+  {
+    "id": "ece_vlsi_34",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Is transistor a switch?",
+    "options": [
+      "No",
+      "None",
+      "Yes (in digital)",
+      "Only if manual"
+    ],
+    "answer": "Yes (in digital)"
+  },
+  {
+    "id": "ece_awp_35",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "What is a Logic Gate?",
+    "options": [
+      "A type of bridge",
+      "A wooden gate",
+      "None",
+      "Basic building block of digital circuits"
+    ],
+    "answer": "Basic building block of digital circuits"
+  },
+  {
+    "id": "ece_vlsi_36",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Difference between Latch and FF?",
+    "options": [
+      "Latch is faster strictly",
+      "Same",
+      "None",
+      "FF is edge-triggered, Latch is level"
+    ],
+    "answer": "FF is edge-triggered, Latch is level"
+  },
+  {
+    "id": "ece_vlsi_37",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Setup time constraint?",
+    "options": [
+      "Delay of wire strictly",
+      "None",
+      "Time to build PC",
+      "Min time data must be stable before clock edge"
+    ],
+    "answer": "Min time data must be stable before clock edge"
+  },
+  {
+    "id": "ece_vlsi_38",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Hold time constraint?",
+    "options": [
+      "None",
+      "Holding the chip",
+      "Min time data must be stable after clock edge",
+      "Delay of clock"
+    ],
+    "answer": "Min time data must be stable after clock edge"
+  },
+  {
+    "id": "ece_vlsi_39",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Netlist'?",
+    "options": [
+      "List of components and their connections",
+      "None",
+      "A net strictly",
+      "Internet list"
+    ],
+    "answer": "List of components and their connections"
+  },
+  {
+    "id": "ece_vlsi_40",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Intermediate",
+    "question": "Purpose of Clock Tree?",
+    "options": [
+      "Distributing clock to all FFs with min skew",
+      "A tree of clocks strictly",
+      "None",
+      "Generating time"
+    ],
+    "answer": "Distributing clock to all FFs with min skew"
+  },
+  {
+    "id": "ece_vlsi_41",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Static Timing Analysis (STA)?",
+    "options": [
+      "None",
+      "Calculating power",
+      "Measuring speed strictly",
+      "Verification method for timing without simulation"
+    ],
+    "answer": "Verification method for timing without simulation"
+  },
+  {
+    "id": "ece_vlsi_42",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Wait, what is 'Metastability'?",
+    "options": [
+      "Unstable outcome when timing constraints are violated",
+      "Chemical state",
+      "None",
+      "Perfect stability"
+    ],
+    "answer": "Unstable outcome when timing constraints are violated"
+  },
+  {
+    "id": "ece_vlsi_43",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "BIST stands for?",
+    "options": [
+      "Built-In Self-Test",
+      "None",
+      "Basic info Site Tool",
+      "Big Internal Scan Tool"
+    ],
+    "answer": "Built-In Self-Test"
+  },
+  {
+    "id": "ece_vlsi_44",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Electromigration?",
+    "options": [
+      "People moving strictly",
+      "A UI effect",
+      "Movement of ions in wire due to high current density",
+      "None"
+    ],
+    "answer": "Movement of ions in wire due to high current density"
+  },
+  {
+    "id": "ece_vlsi_45",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Advanced",
+    "question": "Explain 'Antenna Effect' in VLSI?",
+    "options": [
+      "Sound noise",
+      "Antenna performance strictly",
+      "Charge accumulation on long wires during plasma etching",
+      "None"
+    ],
+    "answer": "Charge accumulation on long wires during plasma etching"
+  },
+  {
+    "id": "ece_vlsi_46",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Which is an EDA tool provider?",
+    "options": [
+      "Apple",
+      "Cadence/Synopsys",
+      "Microsoft strictly",
+      "None"
+    ],
+    "answer": "Cadence/Synopsys"
+  },
+  {
+    "id": "ece_vlsi_47",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Is VLSI expensive to fab?",
+    "options": [
+      "Free",
+      "Yes (Mask sets cost millions)",
+      "None",
+      "No"
+    ],
+    "answer": "Yes (Mask sets cost millions)"
+  },
+  {
+    "id": "ece_vlsi_48",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Tape-out means?",
+    "options": [
+      "Finalizing design for fabrication",
+      "Deleting design",
+      "None",
+      "Wrapping tape on IC"
+    ],
+    "answer": "Finalizing design for fabrication"
+  },
+  {
+    "id": "ece_vlsi_49",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Clean room purpose?",
+    "options": [
+      "Environment with extremely low dust for fab",
+      "A bedroom strictly",
+      "A standard office",
+      "None"
+    ],
+    "answer": "Environment with extremely low dust for fab"
+  },
+  {
+    "id": "ece_vlsi_50",
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "level": "Beginner",
+    "question": "Wait, is Moore's Law dead?",
+    "options": [
+      "Yes strictly",
+      "Subject of debate (Slowing down)",
+      "Coming soon",
+      "No strictly"
+    ],
+    "answer": "Subject of debate (Slowing down)"
+  }
+]

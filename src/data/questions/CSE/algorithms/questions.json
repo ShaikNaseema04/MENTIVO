@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_al_01",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "What is an Algorithm?",
+    "options": [
+      "Step-by-step procedure to solve a problem",
+      "A programming language",
+      "A type of PC strictly",
+      "None"
+    ],
+    "answer": "Step-by-step procedure to solve a problem"
+  },
+  {
+    "id": "cse_al_02",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "What is 'Big O' notation for?",
+    "options": [
+      "Counting circles strictly",
+      "Speed of light",
+      "None",
+      "Expressing worst-case time complexity"
+    ],
+    "answer": "Expressing worst-case time complexity"
+  },
+  {
+    "id": "cse_al_03",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Time complexity of Linear Search?",
+    "options": [
+      "O(n)",
+      "O(n^2)",
+      "O(1)",
+      "O(log n)"
+    ],
+    "answer": "O(n)"
+  },
+  {
+    "id": "cse_al_04",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Time complexity of Binary Search?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "None"
+    ],
+    "answer": "O(log n)"
+  },
+  {
+    "id": "cse_al_05",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Binary search requires data to be?",
+    "options": [
+      "Sorted",
+      "In a stack strictly",
+      "Randomly ordered",
+      "None"
+    ],
+    "answer": "Sorted"
+  },
+  {
+    "id": "cse_al_06",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "What is 'Sorting'?",
+    "options": [
+      "None",
+      "Deleting elements",
+      "Arranging elements in order",
+      "Shuffling elements"
+    ],
+    "answer": "Arranging elements in order"
+  },
+  {
+    "id": "cse_al_07",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Which is an O(n^2) sorting algorithm?",
+    "options": [
+      "Merge Sort",
+      "Quick Sort",
+      "None",
+      "Bubble Sort"
+    ],
+    "answer": "Bubble Sort"
+  },
+  {
+    "id": "cse_al_08",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Wait, what is 'Recursion'?",
+    "options": [
+      "Function calling itself",
+      "None",
+      "Buying data",
+      "A loop strictly"
+    ],
+    "answer": "Function calling itself"
+  },
+  {
+    "id": "cse_al_09",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "What is O(1) complexity?",
+    "options": [
+      "Logarithmic time",
+      "None",
+      "Constant time",
+      "Linear time"
+    ],
+    "answer": "Constant time"
+  },
+  {
+    "id": "cse_al_10",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Is algorithm same as code?",
+    "options": [
+      "None",
+      "Only for experts",
+      "Yes strictly",
+      "No (logic vs implementation)"
+    ],
+    "answer": "No (logic vs implementation)"
+  },
+  {
+    "id": "cse_al_11",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "What is 'Divide and Conquer'?",
+    "options": [
+      "Breaking problem into subproblems and merging solutions",
+      "Subtracting numbers",
+      "None",
+      "Breaking a PC strictly"
+    ],
+    "answer": "Breaking problem into subproblems and merging solutions"
+  },
+  {
+    "id": "cse_al_12",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Quick Sort's worst case?",
+    "options": [
+      "O(1)",
+      "O(n log n)",
+      "None",
+      "O(n^2)"
+    ],
+    "answer": "O(n^2)"
+  },
+  {
+    "id": "cse_al_13",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Merge Sort's complexity?",
+    "options": [
+      "O(n^2)",
+      "None",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(n log n)"
+  },
+  {
+    "id": "cse_al_14",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Greedy Algorithm'?",
+    "options": [
+      "Makes locally optimal choice at each step",
+      "Always fails",
+      "None",
+      "Uses all RAM strictly"
+    ],
+    "answer": "Makes locally optimal choice at each step"
+  },
+  {
+    "id": "cse_al_15",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "What is 'Dynamic Programming'?",
+    "options": [
+      "None",
+      "A type of loop",
+      "Solving complex problems by storing subproblem results",
+      "Programming fast strictly"
+    ],
+    "answer": "Solving complex problems by storing subproblem results"
+  },
+  {
+    "id": "cse_al_16",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Wait, what is BFS?",
+    "options": [
+      "Base Fast System",
+      "Breadth-First Search (using queue)",
+      "Big Fine Sort",
+      "None"
+    ],
+    "answer": "Breadth-First Search (using queue)"
+  },
+  {
+    "id": "cse_al_17",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "What is DFS?",
+    "options": [
+      "Double Fine System",
+      "Data Fast Sort",
+      "Depth-First Search (using stack)",
+      "None"
+    ],
+    "answer": "Depth-First Search (using stack)"
+  },
+  {
+    "id": "cse_al_18",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Explain 'Stable' sorting algorithm?",
+    "options": [
+      "None",
+      "Doesn't crash strictly",
+      "Zero speed sort",
+      "Maintains relative order of equal elements"
+    ],
+    "answer": "Maintains relative order of equal elements"
+  },
+  {
+    "id": "cse_al_19",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Hashing'?",
+    "options": [
+      "Chopping vegetables strictly",
+      "Mapping data to fixed-size value for quick lookup",
+      "None",
+      "Security tool only"
+    ],
+    "answer": "Mapping data to fixed-size value for quick lookup"
+  },
+  {
+    "id": "cse_al_20",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Binary Search Tree (BST) property?",
+    "options": [
+      "Root is always zero",
+      "None",
+      "All random strictly",
+      "Left child < Root < Right child"
+    ],
+    "answer": "Left child < Root < Right child"
+  },
+  {
+    "id": "cse_al_21",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Wait, what is Dijkstra's Algorithm?",
+    "options": [
+      "Sorting names strictly",
+      "None",
+      "Breaking code",
+      "Finding shortest path in weighted graph"
+    ],
+    "answer": "Finding shortest path in weighted graph"
+  },
+  {
+    "id": "cse_al_22",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Explain 'Knapsack Problem' (DP)?",
+    "options": [
+      "None",
+      "Finding combination of items for max value in fixed weight",
+      "Putting shoes in bag strictly",
+      "A math error"
+    ],
+    "answer": "Finding combination of items for max value in fixed weight"
+  },
+  {
+    "id": "cse_al_23",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "What is 'Bellman-Ford' for?",
+    "options": [
+      "Car factory strictly",
+      "None",
+      "Shortest path with negative weights",
+      "Sorting chars"
+    ],
+    "answer": "Shortest path with negative weights"
+  },
+  {
+    "id": "cse_al_24",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Wait, what is Prim's Algorithm?",
+    "options": [
+      "Finding primes",
+      "Building prim towers strictly",
+      "Finding Minimum Spanning Tree",
+      "None"
+    ],
+    "answer": "Finding Minimum Spanning Tree"
+  },
+  {
+    "id": "cse_al_25",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Explain 'P vs NP'?",
+    "options": [
+      "Can problem solvable quickly also be verified quickly?",
+      "None",
+      "Public vs Private",
+      "Power vs Network strictly"
+    ],
+    "answer": "Can problem solvable quickly also be verified quickly?"
+  },
+  {
+    "id": "cse_al_26",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "What is 'Traveling Salesperson Problem'?",
+    "options": [
+      "Selling stuff strictly",
+      "Finding shortest route visiting all nodes and returning",
+      "GPS error",
+      "None"
+    ],
+    "answer": "Finding shortest route visiting all nodes and returning"
+  },
+  {
+    "id": "cse_al_27",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Wait, what is 'Backtracking'?",
+    "options": [
+      "Reverse sorting",
+      "Going back in time strictly",
+      "Trying all solutions and undoing if path fails (e.g. Sudoku)",
+      "None"
+    ],
+    "answer": "Trying all solutions and undoing if path fails (e.g. Sudoku)"
+  },
+  {
+    "id": "cse_al_28",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Red-Black Tree is for?",
+    "options": [
+      "None",
+      "Drawing colors strictly",
+      "Self-balancing binary search tree",
+      "Binary sort only"
+    ],
+    "answer": "Self-balancing binary search tree"
+  },
+  {
+    "id": "cse_al_29",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "What is 'Amortized Analysis'?",
+    "options": [
+      "Calculating bank loans strictly",
+      "Average time per operation over worst-case sequence",
+      "None",
+      "Final result analysis"
+    ],
+    "answer": "Average time per operation over worst-case sequence"
+  },
+  {
+    "id": "cse_al_30",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Scenario: Web crawler parsing links. Algorithm?",
+    "options": [
+      "Quick sort strictly",
+      "Selection sort",
+      "None",
+      "BFS (layer by layer)"
+    ],
+    "answer": "BFS (layer by layer)"
+  },
+  {
+    "id": "cse_al_31",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Which is faster? O(1) or O(n)?",
+    "options": [
+      "O(1)",
+      "None",
+      "Same strictly",
+      "O(n)"
+    ],
+    "answer": "O(1)"
+  },
+  {
+    "id": "cse_al_32",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Wait, what is 'Loop'?",
+    "options": [
+      "Repeating block of code until condition is met",
+      "A type of gear",
+      "A circle strictly",
+      "None"
+    ],
+    "answer": "Repeating block of code until condition is met"
+  },
+  {
+    "id": "cse_al_33",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Sorting 1, 3, 2 results in?",
+    "options": [
+      "3, 2, 1",
+      "1, 2, 3",
+      "None",
+      "1, 3, 2"
+    ],
+    "answer": "1, 2, 3"
+  },
+  {
+    "id": "cse_al_34",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Which is a data structure?",
+    "options": [
+      "None",
+      "Array / Stack / Queue",
+      "C++ strictly",
+      "Algorithm strictly"
+    ],
+    "answer": "Array / Stack / Queue"
+  },
+  {
+    "id": "cse_al_35",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Wait, is sorting important?",
+    "options": [
+      "Only for grades",
+      "None",
+      "Yes (fundamental for many systems)",
+      "No strictly"
+    ],
+    "answer": "Yes (fundamental for many systems)"
+  },
+  {
+    "id": "cse_al_36",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Complexity'?",
+    "options": [
+      "None",
+      "Number of lines of code",
+      "Measurement of resources used by algorithm",
+      "How hard it is strictly"
+    ],
+    "answer": "Measurement of resources used by algorithm"
+  },
+  {
+    "id": "cse_al_37",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Selection Sort complexity?",
+    "options": [
+      "O(log n)",
+      "O(n^2)",
+      "None",
+      "O(n)"
+    ],
+    "answer": "O(n^2)"
+  },
+  {
+    "id": "cse_al_38",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Wait, difference: BFS vs DFS?",
+    "options": [
+      "DFS is faster strictly",
+      "BFS uses Queue, DFS uses Stack/Recursion",
+      "Same strictly",
+      "None"
+    ],
+    "answer": "BFS uses Queue, DFS uses Stack/Recursion"
+  },
+  {
+    "id": "cse_al_39",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "What is 'Memoization'?",
+    "options": [
+      "None",
+      "Learning by memory strictly",
+      "Drawing a map",
+      "Storing results of expensive function calls (DP)"
+    ],
+    "answer": "Storing results of expensive function calls (DP)"
+  },
+  {
+    "id": "cse_al_40",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Intermediate",
+    "question": "Wait, what is 'A* Search'?",
+    "options": [
+      "A search in a star strictly",
+      "Random search",
+      "None",
+      "Pathfinding algorithm using heuristics"
+    ],
+    "answer": "Pathfinding algorithm using heuristics"
+  },
+  {
+    "id": "cse_al_41",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Worst-case space complexity of DFS?",
+    "options": [
+      "O(h) where h is height of tree",
+      "None",
+      "O(1) strictly",
+      "O(n^2)"
+    ],
+    "answer": "O(h) where h is height of tree"
+  },
+  {
+    "id": "cse_al_42",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Wait, KMP algorithm used for?",
+    "options": [
+      "None",
+      "Math formulas",
+      "Sorting strictly",
+      "String matching"
+    ],
+    "answer": "String matching"
+  },
+  {
+    "id": "cse_al_43",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Heap Sort complexity?",
+    "options": [
+      "None",
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(n log n)"
+  },
+  {
+    "id": "cse_al_44",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Floyd-Warshall algorithm finds?",
+    "options": [
+      "Spanning tree",
+      "All-pairs shortest paths",
+      "None",
+      "Single source shortest path strictly"
+    ],
+    "answer": "All-pairs shortest paths"
+  },
+  {
+    "id": "cse_al_45",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Advanced",
+    "question": "Wait, what is 'NP-Complete'?",
+    "options": [
+      "Nearly complete strictly",
+      "None",
+      "Broken math",
+      "Class of problems that are both in NP and NP-Hard"
+    ],
+    "answer": "Class of problems that are both in NP and NP-Hard"
+  },
+  {
+    "id": "cse_al_46",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Which is an algorithm?",
+    "options": [
+      "None",
+      "CPU",
+      "Quick Sort",
+      "Monitor"
+    ],
+    "answer": "Quick Sort"
+  },
+  {
+    "id": "cse_al_47",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Wait, is O(n^2) good?",
+    "options": [
+      "Fast strictly",
+      "Medium",
+      "Normally slow for large data",
+      "None"
+    ],
+    "answer": "Normally slow for large data"
+  },
+  {
+    "id": "cse_al_48",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Which tool for sorting strings?",
+    "options": [
+      "Addition",
+      "Hammer strictly",
+      "None",
+      "strcmp based sort"
+    ],
+    "answer": "strcmp based sort"
+  },
+  {
+    "id": "cse_al_49",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "What is 'Order' in Big O?",
+    "options": [
+      "None",
+      "Buying things strictly",
+      "Number of steps",
+      "Growth rate of time/space used"
+    ],
+    "answer": "Growth rate of time/space used"
+  },
+  {
+    "id": "cse_al_50",
+    "branch": "CSE",
+    "subject": "Algorithms",
+    "level": "Beginner",
+    "question": "Wait, are algorithms fun?",
+    "options": [
+      "None",
+      "Yes (they are the brain of software)",
+      "Too hard",
+      "No strictly"
+    ],
+    "answer": "Yes (they are the brain of software)"
+  }
+]

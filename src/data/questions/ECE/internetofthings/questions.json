@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_iot_01",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "What is IoT?",
+    "options": [
+      "A type of router",
+      "Internet of Tools strictly",
+      "Network of physical objects with sensors/software",
+      "None"
+    ],
+    "answer": "Network of physical objects with sensors/software"
+  },
+  {
+    "id": "ece_iot_02",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Core components of IoT?",
+    "options": [
+      "Sensing, Connectivity, Data Processing, User Interface",
+      "None",
+      "Battery and Case strictly",
+      "Only wires strictly"
+    ],
+    "answer": "Sensing, Connectivity, Data Processing, User Interface"
+  },
+  {
+    "id": "ece_iot_03",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Wait, what is 'Smart' in IoT?",
+    "options": [
+      "Expensive strictly",
+      "None",
+      "Pretty looks strictly",
+      "Ability to collect data and make decisions"
+    ],
+    "answer": "Ability to collect data and make decisions"
+  },
+  {
+    "id": "ece_iot_04",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Which is an IoT device?",
+    "options": [
+      "Basic Toaster",
+      "None",
+      "Smart Thermostat",
+      "Non-smart watch"
+    ],
+    "answer": "Smart Thermostat"
+  },
+  {
+    "id": "ece_iot_05",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Connectivity for IoT?",
+    "options": [
+      "None",
+      "VGA strictly",
+      "WiFi, Bluetooth, LoRa, 5G",
+      "Only HDMI strictly"
+    ],
+    "answer": "WiFi, Bluetooth, LoRa, 5G"
+  },
+  {
+    "id": "ece_iot_06",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "What is a Cloud in IoT?",
+    "options": [
+      "None",
+      "Server storage/processing for device data",
+      "A type of wire",
+      "A weather cloud strictly"
+    ],
+    "answer": "Server storage/processing for device data"
+  },
+  {
+    "id": "ece_iot_07",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "What is an Actuator?",
+    "options": [
+      "Device that performs physical action based on data",
+      "None",
+      "Device that reads temp strictly",
+      "A case"
+    ],
+    "answer": "Device that performs physical action based on data"
+  },
+  {
+    "id": "ece_iot_08",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Wait, what is MQTT?",
+    "options": [
+      "Fast web browser",
+      "Lightweight messaging protocol for IoT",
+      "Mobile Quality Tool",
+      "None"
+    ],
+    "answer": "Lightweight messaging protocol for IoT"
+  },
+  {
+    "id": "ece_iot_09",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "What is an IP address?",
+    "options": [
+      "Power level",
+      "None",
+      "Unique identifier for device in network",
+      "User name strictly"
+    ],
+    "answer": "Unique identifier for device in network"
+  },
+  {
+    "id": "ece_iot_10",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "RFID stands for?",
+    "options": [
+      "Radio Frequency Identification",
+      "Radio File Info Design",
+      "Real Fast Info Data",
+      "None"
+    ],
+    "answer": "Radio Frequency Identification"
+  },
+  {
+    "id": "ece_iot_11",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "LoRaWAN is for?",
+    "options": [
+      "None",
+      "Long range, low power wide area networks",
+      "Short range strictly",
+      "High speed video"
+    ],
+    "answer": "Long range, low power wide area networks"
+  },
+  {
+    "id": "ece_iot_12",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "ZigBee is?",
+    "options": [
+      "None",
+      "High power cable",
+      "Low-power wireless mesh network standard",
+      "A flying robot strictly"
+    ],
+    "answer": "Low-power wireless mesh network standard"
+  },
+  {
+    "id": "ece_iot_13",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Wait, what is CoAP?",
+    "options": [
+      "None",
+      "Core App Protocol",
+      "Cool Active Process",
+      "Constrained Application Protocol (HTTP-like for IoT)"
+    ],
+    "answer": "Constrained Application Protocol (HTTP-like for IoT)"
+  },
+  {
+    "id": "ece_iot_14",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Explain 'Fog Computing'?",
+    "options": [
+      "Processing data closer to the edge/devices",
+      "Weather analysis strictly",
+      "Processing in clouds strictly",
+      "None"
+    ],
+    "answer": "Processing data closer to the edge/devices"
+  },
+  {
+    "id": "ece_iot_15",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Edge Computing benefit?",
+    "options": [
+      "Reduced latency and bandwidth usage",
+      "None",
+      "Prettier UI",
+      "More storage strictly"
+    ],
+    "answer": "Reduced latency and bandwidth usage"
+  },
+  {
+    "id": "ece_iot_16",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "What is a Gateway in IoT?",
+    "options": [
+      "Bridge between local device network and internet",
+      "A physical door strictly",
+      "None",
+      "A type of screen"
+    ],
+    "answer": "Bridge between local device network and internet"
+  },
+  {
+    "id": "ece_iot_17",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Wait, what is the 'Things' in IoT?",
+    "options": [
+      "Invisible files",
+      "None",
+      "Only electronic parts strictly",
+      "Any physical object with sensors/connectivity"
+    ],
+    "answer": "Any physical object with sensors/connectivity"
+  },
+  {
+    "id": "ece_iot_18",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Purpose of Data Analytics in IoT?",
+    "options": [
+      "None",
+      "To delete data strictly",
+      "To draw pictures only",
+      "To extract insights from sensor data"
+    ],
+    "answer": "To extract insights from sensor data"
+  },
+  {
+    "id": "ece_iot_19",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Wait, what is 6LoWPAN?",
+    "options": [
+      "IPv6 over Low-Power Wireless Personal Area Networks",
+      "6 Low Power Area Node",
+      "None",
+      "6 Local Web Access Network"
+    ],
+    "answer": "IPv6 over Low-Power Wireless Personal Area Networks"
+  },
+  {
+    "id": "ece_iot_20",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Security challenges in IoT?",
+    "options": [
+      "Battery life",
+      "Device hacking, Data privacy, Network attacks",
+      "Bad weather strictly",
+      "None"
+    ],
+    "answer": "Device hacking, Data privacy, Network attacks"
+  },
+  {
+    "id": "ece_iot_21",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Explain 'Digital Twin'?",
+    "options": [
+      "Virtual replica of a physical IoT object",
+      "Two screens",
+      "None",
+      "A copy of a file strictly"
+    ],
+    "answer": "Virtual replica of a physical IoT object"
+  },
+  {
+    "id": "ece_iot_22",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Industrial IoT (IIoT) focus?",
+    "options": [
+      "Gaming strictly",
+      "None",
+      "Home lighting strictly",
+      "Smart manufacturing, automation, supply chain"
+    ],
+    "answer": "Smart manufacturing, automation, supply chain"
+  },
+  {
+    "id": "ece_iot_23",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Wait, what is 'Interoperability'?",
+    "options": [
+      "Fast speed strictly",
+      "Internet access strictly",
+      "None",
+      "Ability of different IoT systems to work together"
+    ],
+    "answer": "Ability of different IoT systems to work together"
+  },
+  {
+    "id": "ece_iot_24",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Blockchain in IoT used for?",
+    "options": [
+      "Faster video",
+      "None",
+      "Decentralized security and trust",
+      "Mining coins strictly"
+    ],
+    "answer": "Decentralized security and trust"
+  },
+  {
+    "id": "ece_iot_25",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Explain 'Harvesting' in IoT?",
+    "options": [
+      "Growing trees strictly",
+      "Powering devices from ambient energy (solar, vibration)",
+      "None",
+      "Deleting data"
+    ],
+    "answer": "Powering devices from ambient energy (solar, vibration)"
+  },
+  {
+    "id": "ece_iot_26",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Narrowband IoT (NB-IoT)?",
+    "options": [
+      "Satellite only",
+      "Wideband strictly",
+      "None",
+      "LPWAN radio tech for indoor/mass connectivity"
+    ],
+    "answer": "LPWAN radio tech for indoor/mass connectivity"
+  },
+  {
+    "id": "ece_iot_27",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Wait, what is Z-Wave?",
+    "options": [
+      "None",
+      "A type of microwave",
+      "High speed radio",
+      "Wireless protocol for home automation (Low freq)"
+    ],
+    "answer": "Wireless protocol for home automation (Low freq)"
+  },
+  {
+    "id": "ece_iot_28",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "IoT Data Silos mean?",
+    "options": [
+      "Big storage units strictly",
+      "Cloud storage",
+      "None",
+      "Isolated data that cannot be shared easily"
+    ],
+    "answer": "Isolated data that cannot be shared easily"
+  },
+  {
+    "id": "ece_iot_29",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "AMQP is?",
+    "options": [
+      "All Mode Quality Process",
+      "Auto Main Queue Part",
+      "Advanced Message Queuing Protocol",
+      "None"
+    ],
+    "answer": "Advanced Message Queuing Protocol"
+  },
+  {
+    "id": "ece_iot_30",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Wait, what is 'OTA' update?",
+    "options": [
+      "Over-the-Air firmware update",
+      "One Time Access",
+      "Out of Area",
+      "None"
+    ],
+    "answer": "Over-the-Air firmware update"
+  },
+  {
+    "id": "ece_iot_31",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Is Raspberry Pi for IoT?",
+    "options": [
+      "No",
+      "Yes (Great for prototyping/gateways)",
+      "Only for gaming",
+      "None"
+    ],
+    "answer": "Yes (Great for prototyping/gateways)"
+  },
+  {
+    "id": "ece_iot_32",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Is NodeMCU for IoT?",
+    "options": [
+      "None",
+      "Only for Java",
+      "Yes (ESP8266 based)",
+      "No"
+    ],
+    "answer": "Yes (ESP8266 based)"
+  },
+  {
+    "id": "ece_iot_33",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "What is a Smart City?",
+    "options": [
+      "None",
+      "A movie set",
+      "City using IoT to manage services/resources",
+      "A city with smart people strictly"
+    ],
+    "answer": "City using IoT to manage services/resources"
+  },
+  {
+    "id": "ece_iot_34",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Wearable IoT example?",
+    "options": [
+      "Fitness tracker (Fitbit)",
+      "A hat strictly",
+      "Running shoes (non-smart)",
+      "None"
+    ],
+    "answer": "Fitness tracker (Fitbit)"
+  },
+  {
+    "id": "ece_iot_35",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Wait, what is a Dashboard?",
+    "options": [
+      "A wooden board",
+      "None",
+      "A car part strictly",
+      "Visual interface to monitor IoT data"
+    ],
+    "answer": "Visual interface to monitor IoT data"
+  },
+  {
+    "id": "ece_iot_36",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Bluetooth Low Energy (BLE) benefit?",
+    "options": [
+      "Significant power reduction for IoT",
+      "Faster speed strictly",
+      "None",
+      "Longer range than 5G"
+    ],
+    "answer": "Significant power reduction for IoT"
+  },
+  {
+    "id": "ece_iot_37",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Publish/Subscribe'?",
+    "options": [
+      "Sending emails strictly",
+      "Messaging pattern where clients sub to topics",
+      "None",
+      "Writing a book strictly"
+    ],
+    "answer": "Messaging pattern where clients sub to topics"
+  },
+  {
+    "id": "ece_iot_38",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Device Management in IoT?",
+    "options": [
+      "None",
+      "Provisioning, monitoring, updating devices remotely",
+      "Charging batteries",
+      "Moving devices by hand"
+    ],
+    "answer": "Provisioning, monitoring, updating devices remotely"
+  },
+  {
+    "id": "ece_iot_39",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "Wait, what is API in IoT?",
+    "options": [
+      "A type of cable",
+      "Interface for software apps to interact with IoT platforms",
+      "None",
+      "A sensor strictly"
+    ],
+    "answer": "Interface for software apps to interact with IoT platforms"
+  },
+  {
+    "id": "ece_iot_40",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Intermediate",
+    "question": "What is a Payload?",
+    "options": [
+      "None",
+      "A type of battery",
+      "The actual data sent in a packet",
+      "The weight of device"
+    ],
+    "answer": "The actual data sent in a packet"
+  },
+  {
+    "id": "ece_iot_41",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "IoT Reference Architecture (ISO)?",
+    "options": [
+      "A blueprint of a house",
+      "None",
+      "Single layer file strictly",
+      "Multi-layer model (Sensing, Network, App, etc.)"
+    ],
+    "answer": "Multi-layer model (Sensing, Network, App, etc.)"
+  },
+  {
+    "id": "ece_iot_42",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Thread protocol is based on?",
+    "options": [
+      "None",
+      "IPv6 and 6LoWPAN (mesh)",
+      "Bluetooth strictly",
+      "Cables strictly"
+    ],
+    "answer": "IPv6 and 6LoWPAN (mesh)"
+  },
+  {
+    "id": "ece_iot_43",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Wait, what is a 'Smart Contract'?",
+    "options": [
+      "Self-executing contract on blockchain (IoT automation)",
+      "None",
+      "A piece of paper strictly",
+      "A legal app"
+    ],
+    "answer": "Self-executing contract on blockchain (IoT automation)"
+  },
+  {
+    "id": "ece_iot_44",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Context-aware IoT?",
+    "options": [
+      "None",
+      "Systems that adapt based on environment info",
+      "Systems that always do same thing",
+      "Systems with no sensors"
+    ],
+    "answer": "Systems that adapt based on environment info"
+  },
+  {
+    "id": "ece_iot_45",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Advanced",
+    "question": "Wait, what is 'O-U' in IoT?",
+    "options": [
+      "Only Units",
+      "Observed Units strictly",
+      "None",
+      "Object to User strictly"
+    ],
+    "answer": "Object to User strictly"
+  },
+  {
+    "id": "ece_iot_46",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Does IoT need power?",
+    "options": [
+      "Only if connected to PC",
+      "Yes (Battery or Mains)",
+      "None",
+      "No (Magic)"
+    ],
+    "answer": "Yes (Battery or Mains)"
+  },
+  {
+    "id": "ece_iot_47",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Which is a cloud IoT platform?",
+    "options": [
+      "MS Word",
+      "Adobe Reader",
+      "None",
+      "AWS IoT / Azure IoT"
+    ],
+    "answer": "AWS IoT / Azure IoT"
+  },
+  {
+    "id": "ece_iot_48",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Wait, is IoT part of 4th Industrial Rev?",
+    "options": [
+      "Only in 20th century",
+      "None",
+      "No",
+      "Yes (Industry 4.0)"
+    ],
+    "answer": "Yes (Industry 4.0)"
+  },
+  {
+    "id": "ece_iot_49",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Smart bulb is IoT?",
+    "options": [
+      "Only if it flashes",
+      "No (Always dumb)",
+      "None",
+      "Yes (if controllable via app/remote)"
+    ],
+    "answer": "Yes (if controllable via app/remote)"
+  },
+  {
+    "id": "ece_iot_50",
+    "branch": "ECE",
+    "subject": "Internet of Things",
+    "level": "Beginner",
+    "question": "Future of IoT?",
+    "options": [
+      "Billions of connected devices everywhere",
+      "None",
+      "No future",
+      "Ending in 2026"
+    ],
+    "answer": "Billions of connected devices everywhere"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_mp_01",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "What is a Microprocessor?",
+    "options": [
+      "A type of screen",
+      "Integrated circuit containing CPU functions",
+      "None",
+      "A small fan strictly"
+    ],
+    "answer": "Integrated circuit containing CPU functions"
+  },
+  {
+    "id": "ece_mp_02",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "ALU stands for?",
+    "options": [
+      "All Logic Unit",
+      "None",
+      "Auto Level Unit",
+      "Arithmetic Logic Unit"
+    ],
+    "answer": "Arithmetic Logic Unit"
+  },
+  {
+    "id": "ece_mp_03",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "What is a 'Register'?",
+    "options": [
+      "A list of names strictly",
+      "Small, fast storage location inside CPU",
+      "None",
+      "A type of gear"
+    ],
+    "answer": "Small, fast storage location inside CPU"
+  },
+  {
+    "id": "ece_mp_04",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Accumulator purpose?",
+    "options": [
+      "Storage for intermediate logic/arithmetic results",
+      "Storing files",
+      "None",
+      "Storing power strictly"
+    ],
+    "answer": "Storage for intermediate logic/arithmetic results"
+  },
+  {
+    "id": "ece_mp_05",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "What is 8085?",
+    "options": [
+      "None",
+      "A phone model strictly",
+      "Popular 8-bit microprocessor",
+      "A car year strictly"
+    ],
+    "answer": "Popular 8-bit microprocessor"
+  },
+  {
+    "id": "ece_mp_06",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Bus types?",
+    "options": [
+      "Only red and bluestrictly",
+      "Local and Express strictly",
+      "Data, Address, Control",
+      "None"
+    ],
+    "answer": "Data, Address, Control"
+  },
+  {
+    "id": "ece_mp_07",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Data bus is?",
+    "options": [
+      "Static",
+      "Unidirectional strictly",
+      "Bidirectional",
+      "None"
+    ],
+    "answer": "Bidirectional"
+  },
+  {
+    "id": "ece_mp_08",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Address bus is?",
+    "options": [
+      "Unidirectional (from CPU)",
+      "Static",
+      "None",
+      "Bidirectional strictly"
+    ],
+    "answer": "Unidirectional (from CPU)"
+  },
+  {
+    "id": "ece_mp_09",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "What is 'Clock Speed'?",
+    "options": [
+      "Number of instructions executed per second-ish",
+      "Speed of light",
+      "None",
+      "Time in the room strictly"
+    ],
+    "answer": "Number of instructions executed per second-ish"
+  },
+  {
+    "id": "ece_mp_10",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Program Counter (PC) stores?",
+    "options": [
+      "Address of next instruction to be executed",
+      "Total score strictly",
+      "None",
+      "Colors strictly"
+    ],
+    "answer": "Address of next instruction to be executed"
+  },
+  {
+    "id": "ece_mp_11",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Opcode'?",
+    "options": [
+      "A type of music strictly",
+      "None",
+      "A computer brand",
+      "Part of instruction that tells CPU what to do"
+    ],
+    "answer": "Part of instruction that tells CPU what to do"
+  },
+  {
+    "id": "ece_mp_12",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Explain 'Addressing Modes'?",
+    "options": [
+      "Ways of specifying data/address in instruction",
+      "None",
+      "Changing colors strictly",
+      "Writing home address strictly"
+    ],
+    "answer": "Ways of specifying data/address in instruction"
+  },
+  {
+    "id": "ece_mp_13",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "What is 'Stack Pointer'?",
+    "options": [
+      "A file pointer",
+      "Register holding address of top of stack in memory",
+      "A pointer for dishes strictly",
+      "None"
+    ],
+    "answer": "Register holding address of top of stack in memory"
+  },
+  {
+    "id": "ece_mp_14",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Wait, what is an 'Interrupt'?",
+    "options": [
+      "Someone talking loudly strictly",
+      "Signal to CPU that an event needs immediate attention",
+      "None",
+      "System crash strictly"
+    ],
+    "answer": "Signal to CPU that an event needs immediate attention"
+  },
+  {
+    "id": "ece_mp_15",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Wait, Vectored vs Non-vectored interrupt?",
+    "options": [
+      "None",
+      "Non-vectored is faster",
+      "Same strictly",
+      "Vectored has fixed memory address for ISR"
+    ],
+    "answer": "Vectored has fixed memory address for ISR"
+  },
+  {
+    "id": "ece_mp_16",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Explain 'DMA' (Direct Memory Access)?",
+    "options": [
+      "None",
+      "Device transfers data directly to memory without CPU",
+      "A way to buy memory strictly",
+      "Fast CPU run"
+    ],
+    "answer": "Device transfers data directly to memory without CPU"
+  },
+  {
+    "id": "ece_mp_17",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Explain 'T-State'?",
+    "options": [
+      "One clock cycle duration",
+      "A type of gear strictly",
+      "None",
+      "Total states strictly"
+    ],
+    "answer": "One clock cycle duration"
+  },
+  {
+    "id": "ece_mp_18",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "What is 'Machine Cycle'?",
+    "options": [
+      "Time to complete one operation (fetch/read/write)",
+      "A bicycle for machines strictly",
+      "None",
+      "Total life of PC"
+    ],
+    "answer": "Time to complete one operation (fetch/read/write)"
+  },
+  {
+    "id": "ece_mp_19",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Instruction Cycle?",
+    "options": [
+      "Time to fetch, decode and execute an instruction",
+      "A year of coding",
+      "One rotation strictly",
+      "None"
+    ],
+    "answer": "Time to fetch, decode and execute an instruction"
+  },
+  {
+    "id": "ece_mp_20",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Wait, what is 8086?",
+    "options": [
+      "An old car strictly",
+      "None",
+      "A screen size",
+      "Power 16-bit microprocessor"
+    ],
+    "answer": "Power 16-bit microprocessor"
+  },
+  {
+    "id": "ece_mp_21",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Wait, what is 'Pipelining'?",
+    "options": [
+      "None",
+      "Running fast strictly",
+      "Executing multiple instructions in different stages at once",
+      "Pipes in factory strictly"
+    ],
+    "answer": "Executing multiple instructions in different stages at once"
+  },
+  {
+    "id": "ece_mp_22",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Explain 'Superscalar' architecture?",
+    "options": [
+      "A type of plane",
+      "CPU executing more than one instruction per clock cycle",
+      "Very large scale strictly",
+      "None"
+    ],
+    "answer": "CPU executing more than one instruction per clock cycle"
+  },
+  {
+    "id": "ece_mp_23",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "What is 'Branch Prediction'?",
+    "options": [
+      "Predicting tree growth strictly",
+      "Finding errors",
+      "None",
+      "Guessing which path a branch instruction will take"
+    ],
+    "answer": "Guessing which path a branch instruction will take"
+  },
+  {
+    "id": "ece_mp_24",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Wait, what is 'Cache Memory'?",
+    "options": [
+      "None",
+      "Hidden money strictly",
+      "A text file",
+      "Fast, small memory between CPU and Main RAM"
+    ],
+    "answer": "Fast, small memory between CPU and Main RAM"
+  },
+  {
+    "id": "ece_mp_25",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Difference: RISC vs CISC?",
+    "options": [
+      "None",
+      "RISC is for phones only",
+      "RISC has small, simple instruction set; CISC has complex",
+      "Same strictly"
+    ],
+    "answer": "RISC has small, simple instruction set; CISC has complex"
+  },
+  {
+    "id": "ece_mp_26",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Explain 'MMU' (Memory Management Unit)?",
+    "options": [
+      "Hardware managing virtual memory and protection",
+      "Fast memory tool",
+      "None",
+      "A list center strictly"
+    ],
+    "answer": "Hardware managing virtual memory and protection"
+  },
+  {
+    "id": "ece_mp_27",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Wait, what is 'SIMD'?",
+    "options": [
+      "Single Instruction Multiple Data",
+      "None",
+      "Small Internal Main Data",
+      "Simple Internal Main Data"
+    ],
+    "answer": "Single Instruction Multiple Data"
+  },
+  {
+    "id": "ece_mp_28",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Explain 'Multicore' processor?",
+    "options": [
+      "Many wires inside strictly",
+      "Single chip with two or more independent CPUs",
+      "None",
+      "A hard processor"
+    ],
+    "answer": "Single chip with two or more independent CPUs"
+  },
+  {
+    "id": "ece_mp_29",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Wait, what is 'Hyper-threading'?",
+    "options": [
+      "None",
+      "Single physical core acting as two logical cores",
+      "Fast internet strictly",
+      "Connecting PCs strictly"
+    ],
+    "answer": "Single physical core acting as two logical cores"
+  },
+  {
+    "id": "ece_mp_30",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Explain 'Instruction Fetch'?",
+    "options": [
+      "Retrieving instruction from memory at PC address",
+      "Drawing lines",
+      "Finding files strictly",
+      "None"
+    ],
+    "answer": "Retrieving instruction from memory at PC address"
+  },
+  {
+    "id": "ece_mp_31",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Which is an 8-bit bus?",
+    "options": [
+      "Address bus strictly",
+      "Data bus (in 8085)",
+      "Clock strictly",
+      "None"
+    ],
+    "answer": "Data bus (in 8085)"
+  },
+  {
+    "id": "ece_mp_32",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Address bus width of 8085?",
+    "options": [
+      "32 bits",
+      "16 bits",
+      "8 bits",
+      "None"
+    ],
+    "answer": "16 bits"
+  },
+  {
+    "id": "ece_mp_33",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Wait, what is 'Hexadecimal'?",
+    "options": [
+      "Base 6 system strictly",
+      "None",
+      "Base 16 numbering system",
+      "Base 10 system"
+    ],
+    "answer": "Base 16 numbering system"
+  },
+  {
+    "id": "ece_mp_34",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "What is 'Assembly Language'?",
+    "options": [
+      "None",
+      "A UI tool",
+      "A school assembly strictly",
+      "Low-level language using mnemonics"
+    ],
+    "answer": "Low-level language using mnemonics"
+  },
+  {
+    "id": "ece_mp_35",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Wait, what is 'Assembler'?",
+    "options": [
+      "None",
+      "Software that converts assembly to machine code",
+      "A type of gear",
+      "A person who builds strictly"
+    ],
+    "answer": "Software that converts assembly to machine code"
+  },
+  {
+    "id": "ece_mp_36",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Flags' register?",
+    "options": [
+      "Countries list strictly",
+      "None",
+      "Color codes strictly",
+      "Contains status info (Zero, Carry, Sign)"
+    ],
+    "answer": "Contains status info (Zero, Carry, Sign)"
+  },
+  {
+    "id": "ece_mp_37",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Carry Flag is set when?",
+    "options": [
+      "None",
+      "Arithmetic operation results in carry from MSB",
+      "Carrying a box strictly",
+      "Input is zero"
+    ],
+    "answer": "Arithmetic operation results in carry from MSB"
+  },
+  {
+    "id": "ece_mp_38",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Zero Flag is set when?",
+    "options": [
+      "None",
+      "System is off",
+      "Input is zero strictly",
+      "Result of operation is zero"
+    ],
+    "answer": "Result of operation is zero"
+  },
+  {
+    "id": "ece_mp_39",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Stack'?",
+    "options": [
+      "None",
+      "LIFO - Last In First Out data structure in memory",
+      "A type of motor",
+      "A pile of books strictly"
+    ],
+    "answer": "LIFO - Last In First Out data structure in memory"
+  },
+  {
+    "id": "ece_mp_40",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Intermediate",
+    "question": "'PUSH' operation?",
+    "options": [
+      "Deleting data strictly",
+      "Reading from stack",
+      "Writing data to stack",
+      "None"
+    ],
+    "answer": "Writing data to stack"
+  },
+  {
+    "id": "ece_mp_41",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Wait, 'POP' operation?",
+    "options": [
+      "Writing to stack",
+      "None",
+      "Reading (and removing) data from stack",
+      "Making a sound strictly"
+    ],
+    "answer": "Reading (and removing) data from stack"
+  },
+  {
+    "id": "ece_mp_42",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Explain 'Virtual Memory'?",
+    "options": [
+      "Fake memory strictly",
+      "Cloud memory",
+      "None",
+      "Using disk space as extension of RAM"
+    ],
+    "answer": "Using disk space as extension of RAM"
+  },
+  {
+    "id": "ece_mp_43",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "What is 'Segmentation' in 8086?",
+    "options": [
+      "Dividing memory into 64KB segments",
+      "None",
+      "Cutting wires strictly",
+      "Grouping data strictly"
+    ],
+    "answer": "Dividing memory into 64KB segments"
+  },
+  {
+    "id": "ece_mp_44",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Wait, 'Physical Address' in 8086?",
+    "options": [
+      "A static number",
+      "The shop address strictly",
+      "None",
+      "Segment address * 16 + Offset"
+    ],
+    "answer": "Segment address * 16 + Offset"
+  },
+  {
+    "id": "ece_mp_45",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Advanced",
+    "question": "Explain 'Instruction Queue' in 8086?",
+    "options": [
+      "Sorting files strictly",
+      "Prefetching instructions while CPU is busy",
+      "Waiting in line strictly",
+      "None"
+    ],
+    "answer": "Prefetching instructions while CPU is busy"
+  },
+  {
+    "id": "ece_mp_46",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Is microprocessor the 'brain' of computer?",
+    "options": [
+      "Only for calculator",
+      "Yes",
+      "No",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "ece_mp_47",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Which is an Intel processor?",
+    "options": [
+      "Core i7",
+      "MacBook strictly",
+      "Ryzen strictly",
+      "None"
+    ],
+    "answer": "Core i7"
+  },
+  {
+    "id": "ece_mp_48",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Which is an AMD processor?",
+    "options": [
+      "None",
+      "Pentium strictly",
+      "i3 strictly",
+      "Ryzen"
+    ],
+    "answer": "Ryzen"
+  },
+  {
+    "id": "ece_mp_49",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Wait, what is 'Silicon'?",
+    "options": [
+      "A type of gear",
+      "A type of gas strictly",
+      "Material used for making ICs",
+      "None"
+    ],
+    "answer": "Material used for making ICs"
+  },
+  {
+    "id": "ece_mp_50",
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "level": "Beginner",
+    "question": "Wait, are processors getting smaller?",
+    "options": [
+      "They are huge now",
+      "Yes (Moores Law trend)",
+      "No strictly",
+      "None"
+    ],
+    "answer": "Yes (Moores Law trend)"
+  }
+]

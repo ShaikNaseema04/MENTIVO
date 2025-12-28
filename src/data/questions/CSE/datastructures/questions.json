@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_ds_01",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "What is an array?",
+    "options": [
+      "Non-linear data structure",
+      "None of these",
+      "Both",
+      "Linear data structure"
+    ],
+    "answer": "Linear data structure"
+  },
+  {
+    "id": "cse_ds_02",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Which of these is a non-linear data structure?",
+    "options": [
+      "Tree",
+      "Stack",
+      "Array",
+      "Linked List"
+    ],
+    "answer": "Tree"
+  },
+  {
+    "id": "cse_ds_03",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Stack follows which principle?",
+    "options": [
+      "FIFO",
+      "LIFO",
+      "LILO",
+      "FILO"
+    ],
+    "answer": "LIFO"
+  },
+  {
+    "id": "cse_ds_04",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Queue follows which principle?",
+    "options": [
+      "LIFO",
+      "FIFO",
+      "FILO",
+      "LILO"
+    ],
+    "answer": "FIFO"
+  },
+  {
+    "id": "cse_ds_05",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "What is a linked list?",
+    "options": [
+      "None of these",
+      "A static array",
+      "Contiguous memory block",
+      "Collection of nodes pointing to next"
+    ],
+    "answer": "Collection of nodes pointing to next"
+  },
+  {
+    "id": "cse_ds_06",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "How to access element in array?",
+    "options": [
+      "Using pointer only",
+      "Sequential scan only",
+      "Using index",
+      "Using key"
+    ],
+    "answer": "Using index"
+  },
+  {
+    "id": "cse_ds_07",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Which is used for undo operations?",
+    "options": [
+      "Queue",
+      "Tree",
+      "Stack",
+      "Graph"
+    ],
+    "answer": "Stack"
+  },
+  {
+    "id": "cse_ds_08",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Which is used for call logs?",
+    "options": [
+      "Tree",
+      "Stack",
+      "Linked List",
+      "Queue"
+    ],
+    "answer": "Queue"
+  },
+  {
+    "id": "cse_ds_09",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Root node is in?",
+    "options": [
+      "Array",
+      "Stack",
+      "Tree",
+      "Queue"
+    ],
+    "answer": "Tree"
+  },
+  {
+    "id": "cse_ds_10",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Is Array fixed size in C?",
+    "options": [
+      "Yes",
+      "No",
+      "Depends",
+      "Sometimes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_ds_11",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Complexity to search in sorted array (binary)?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "answer": "O(log n)"
+  },
+  {
+    "id": "cse_ds_12",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Time complexity of pushing to stack?",
+    "options": [
+      "O(log n)",
+      "O(n^2)",
+      "O(n)",
+      "O(1)"
+    ],
+    "answer": "O(1)"
+  },
+  {
+    "id": "cse_ds_13",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "What is circular queue?",
+    "options": [
+      "Infinite queue",
+      "None",
+      "End connects back to start",
+      "Queue in a circle strictly"
+    ],
+    "answer": "End connects back to start"
+  },
+  {
+    "id": "cse_ds_14",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Advantage of linked list over array?",
+    "options": [
+      "Dynamic size",
+      "None",
+      "Memory efficiency strictly",
+      "Fast random access"
+    ],
+    "answer": "Dynamic size"
+  },
+  {
+    "id": "cse_ds_15",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "What is a binary search tree?",
+    "options": [
+      "Left > Node > Right",
+      "Node is sum of children",
+      "None",
+      "Left < Node < Right"
+    ],
+    "answer": "Left < Node < Right"
+  },
+  {
+    "id": "cse_ds_16",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "What is a hash table?",
+    "options": [
+      "Uses hash function to map keys to values",
+      "A sequential list",
+      "None",
+      "A balanced tree"
+    ],
+    "answer": "Uses hash function to map keys to values"
+  },
+  {
+    "id": "cse_ds_17",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Height of balanced BT?",
+    "options": [
+      "O(log n)",
+      "None",
+      "O(1)",
+      "O(n)"
+    ],
+    "answer": "O(log n)"
+  },
+  {
+    "id": "cse_ds_18",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "What is a graph?",
+    "options": [
+      "A type of array",
+      "None",
+      "Collection of vertices and edges",
+      "A line"
+    ],
+    "answer": "Collection of vertices and edges"
+  },
+  {
+    "id": "cse_ds_19",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Wait, what is DFS?",
+    "options": [
+      "Depth First Search",
+      "None",
+      "Data First Search",
+      "Depth Fast Search"
+    ],
+    "answer": "Depth First Search"
+  },
+  {
+    "id": "cse_ds_20",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Complexity of inserting in middle of LL?",
+    "options": [
+      "None",
+      "O(log n)",
+      "O(n) to find, O(1) to insert",
+      "O(1) total"
+    ],
+    "answer": "O(n) to find, O(1) to insert"
+  },
+  {
+    "id": "cse_ds_21",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "What is an AVL tree?",
+    "options": [
+      "A binary tree with 3 children",
+      "None",
+      "A static tree",
+      "Self-balancing BST"
+    ],
+    "answer": "Self-balancing BST"
+  },
+  {
+    "id": "cse_ds_22",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "What is a Red-Black tree?",
+    "options": [
+      "A B-Tree",
+      "Self-balancing BST with color properties",
+      "A tree for graphics",
+      "None"
+    ],
+    "answer": "Self-balancing BST with color properties"
+  },
+  {
+    "id": "cse_ds_23",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "What is a Trie?",
+    "options": [
+      "A digital tree",
+      "A heap",
+      "None",
+      "Prefix tree for strings"
+    ],
+    "answer": "Prefix tree for strings"
+  },
+  {
+    "id": "cse_ds_24",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Complexity to delete from Min-Heap?",
+    "options": [
+      "O(n^2)",
+      "O(1)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "answer": "O(log n)"
+  },
+  {
+    "id": "cse_ds_25",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "What is a B-Tree?",
+    "options": [
+      "Self-balancing tree for large storage",
+      "None",
+      "Binary tree",
+      "A graph"
+    ],
+    "answer": "Self-balancing tree for large storage"
+  },
+  {
+    "id": "cse_ds_26",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Explain 'Collision' in Hashing?",
+    "options": [
+      "Two keys mapping to same index",
+      "None",
+      "Data loss",
+      "Network error"
+    ],
+    "answer": "Two keys mapping to same index"
+  },
+  {
+    "id": "cse_ds_27",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "What is a Priority Queue?",
+    "options": [
+      "A stack",
+      "None",
+      "Elements have priority for removal",
+      "Queue with infinite size"
+    ],
+    "answer": "Elements have priority for removal"
+  },
+  {
+    "id": "cse_ds_28",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Wait, what is Fenwick Tree?",
+    "options": [
+      "None",
+      "Binary Indexed Tree for prefix sums",
+      "A heap",
+      "A graphical tree"
+    ],
+    "answer": "Binary Indexed Tree for prefix sums"
+  },
+  {
+    "id": "cse_ds_29",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Used for Dijkstra?",
+    "options": [
+      "Stack",
+      "Circular Queue",
+      "Priority Queue/Min-Heap",
+      "None"
+    ],
+    "answer": "Priority Queue/Min-Heap"
+  },
+  {
+    "id": "cse_ds_30",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "What is Segment Tree?",
+    "options": [
+      "A linked list",
+      "A part of a tree",
+      "None",
+      "Tree for range queries"
+    ],
+    "answer": "Tree for range queries"
+  },
+  {
+    "id": "cse_ds_31",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Can stack have duplicates?",
+    "options": [
+      "Yes",
+      "Only if sorted",
+      "No",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_ds_32",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Null pointer in LL means?",
+    "options": [
+      "Empty list",
+      "None",
+      "Error",
+      "End of list"
+    ],
+    "answer": "End of list"
+  },
+  {
+    "id": "cse_ds_33",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Index of 3rd element in array?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "2"
+  },
+  {
+    "id": "cse_ds_34",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Stack top index on empty?",
+    "options": [
+      "0",
+      "-1",
+      "1",
+      "Null"
+    ],
+    "answer": "-1"
+  },
+  {
+    "id": "cse_ds_35",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Leaf node has?",
+    "options": [
+      "One child",
+      "Zero children",
+      "Two children",
+      "None"
+    ],
+    "answer": "Zero children"
+  },
+  {
+    "id": "cse_ds_36",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "In-order of BST is?",
+    "options": [
+      "Reversed",
+      "Sorted",
+      "None",
+      "Random"
+    ],
+    "answer": "Sorted"
+  },
+  {
+    "id": "cse_ds_37",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Adjacency matrix size for V vertices?",
+    "options": [
+      "V + E",
+      "None",
+      "V x V",
+      "E x E"
+    ],
+    "answer": "V x V"
+  },
+  {
+    "id": "cse_ds_38",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "BFS uses?",
+    "options": [
+      "None",
+      "Heap",
+      "Queue",
+      "Stack"
+    ],
+    "answer": "Queue"
+  },
+  {
+    "id": "cse_ds_39",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "DFS uses?",
+    "options": [
+      "Linked List",
+      "Queue",
+      "Stack",
+      "None"
+    ],
+    "answer": "Stack"
+  },
+  {
+    "id": "cse_ds_40",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Intermediate",
+    "question": "Height of leaf?",
+    "options": [
+      "0",
+      "-1",
+      "1",
+      "None"
+    ],
+    "answer": "0"
+  },
+  {
+    "id": "cse_ds_41",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Best complexity to build Heap?",
+    "options": [
+      "O(n log n)",
+      "O(log n)",
+      "O(n)",
+      "None"
+    ],
+    "answer": "O(n)"
+  },
+  {
+    "id": "cse_ds_42",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Stable sorting?",
+    "options": [
+      "None",
+      "Uses less memory",
+      "Preserves relative order of equal keys",
+      "A fast sort"
+    ],
+    "answer": "Preserves relative order of equal keys"
+  },
+  {
+    "id": "cse_ds_43",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Used for expression evaluation?",
+    "options": [
+      "Tree",
+      "Stack",
+      "Graph",
+      "Queue"
+    ],
+    "answer": "Stack"
+  },
+  {
+    "id": "cse_ds_44",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "B+ Tree vs B Tree?",
+    "options": [
+      "B+ stores data only in leaves",
+      "Both same",
+      "B Tree stores data only in leaves",
+      "None"
+    ],
+    "answer": "B+ stores data only in leaves"
+  },
+  {
+    "id": "cse_ds_45",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Advanced",
+    "question": "Worst case of quicksort?",
+    "options": [
+      "O(n^2)",
+      "O(n)",
+      "None",
+      "O(n log n)"
+    ],
+    "answer": "O(n^2)"
+  },
+  {
+    "id": "cse_ds_46",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Is binary search faster than linear?",
+    "options": [
+      "None",
+      "Only for small data",
+      "No",
+      "Yes (for sorted)"
+    ],
+    "answer": "Yes (for sorted)"
+  },
+  {
+    "id": "cse_ds_47",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Can linked list grow dynamically?",
+    "options": [
+      "No",
+      "None",
+      "Yes",
+      "Only in Java"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_ds_48",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "What is dequeue?",
+    "options": [
+      "Removing from queue",
+      "None",
+      "Both",
+      "Adding to queue"
+    ],
+    "answer": "Removing from queue"
+  },
+  {
+    "id": "cse_ds_49",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "What is push?",
+    "options": [
+      "None",
+      "Adding to stack",
+      "Updating",
+      "Removing from stack"
+    ],
+    "answer": "Adding to stack"
+  },
+  {
+    "id": "cse_ds_50",
+    "branch": "CSE",
+    "subject": "Data Structures",
+    "level": "Beginner",
+    "question": "Min nodes in tree with depth d?",
+    "options": [
+      "None",
+      "d + 1",
+      "log d",
+      "2^d"
+    ],
+    "answer": "d + 1"
+  }
+]

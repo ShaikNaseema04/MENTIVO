@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_es_01",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "What is an Embedded System?",
+    "options": [
+      "A general purpose PC",
+      "Combination of hardware and software for a specific function",
+      "None",
+      "A type of wire"
+    ],
+    "answer": "Combination of hardware and software for a specific function"
+  },
+  {
+    "id": "ece_es_02",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Core of an embedded system is?",
+    "options": [
+      "Microcontroller or Microprocessor",
+      "Battery strictly",
+      "None",
+      "Keyboard"
+    ],
+    "answer": "Microcontroller or Microprocessor"
+  },
+  {
+    "id": "ece_es_03",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Wait, what is Real-Time?",
+    "options": [
+      "System must respond within fixed time constraints",
+      "System shows current time",
+      "None",
+      "System works fast strictly"
+    ],
+    "answer": "System must respond within fixed time constraints"
+  },
+  {
+    "id": "ece_es_04",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Which is an embedded application?",
+    "options": [
+      "Washing Machine",
+      "Microsoft Word",
+      "None",
+      "Google Chrome"
+    ],
+    "answer": "Washing Machine"
+  },
+  {
+    "id": "ece_es_05",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "What is Firmware?",
+    "options": [
+      "A type of virus",
+      "Hard metal strictly",
+      "Software embedded in hardware",
+      "None"
+    ],
+    "answer": "Software embedded in hardware"
+  },
+  {
+    "id": "ece_es_06",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "What is RTOS?",
+    "options": [
+      "Rapid Tech Order System",
+      "None",
+      "Run Time Open Source",
+      "Real-Time Operating System"
+    ],
+    "answer": "Real-Time Operating System"
+  },
+  {
+    "id": "ece_es_07",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Is Linux used in embedded?",
+    "options": [
+      "Only for web",
+      "Yes (Embedded Linux)",
+      "No (Only Windows)",
+      "None"
+    ],
+    "answer": "Yes (Embedded Linux)"
+  },
+  {
+    "id": "ece_es_08",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Purpose of a sensor?",
+    "options": [
+      "None",
+      "To cool the system",
+      "To provide power strictly",
+      "To detect changes in environment and send info"
+    ],
+    "answer": "To detect changes in environment and send info"
+  },
+  {
+    "id": "ece_es_09",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Purpose of an actuator?",
+    "options": [
+      "To store files",
+      "To read data strictly",
+      "To move or control a mechanism",
+      "None"
+    ],
+    "answer": "To move or control a mechanism"
+  },
+  {
+    "id": "ece_es_10",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "What is an ADC?",
+    "options": [
+      "Auto Design Code",
+      "Active Data Center",
+      "None",
+      "Analog to Digital Converter"
+    ],
+    "answer": "Analog to Digital Converter"
+  },
+  {
+    "id": "ece_es_11",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Explain 'Latency' in ES?",
+    "options": [
+      "Memory size",
+      "None",
+      "Speed of light strictly",
+      "Time delay between input and response"
+    ],
+    "answer": "Time delay between input and response"
+  },
+  {
+    "id": "ece_es_12",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Interrupt vs Polling?",
+    "options": [
+      "None",
+      "Interrupt is event-driven, polling is periodic checking",
+      "Polling is faster strictly",
+      "Same"
+    ],
+    "answer": "Interrupt is event-driven, polling is periodic checking"
+  },
+  {
+    "id": "ece_es_13",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is JTAG?",
+    "options": [
+      "A file format",
+      "A type of cable",
+      "None",
+      "Standard for debugging/testing ICs"
+    ],
+    "answer": "Standard for debugging/testing ICs"
+  },
+  {
+    "id": "ece_es_14",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Explain 'Watchdog Timer'?",
+    "options": [
+      "Resets system if it hangs",
+      "A screen saver",
+      "None",
+      "Timer for pets"
+    ],
+    "answer": "Resets system if it hangs"
+  },
+  {
+    "id": "ece_es_15",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "I2C uses how many wires?",
+    "options": [
+      "None",
+      "8",
+      "4",
+      "2 (SDA, SCL)"
+    ],
+    "answer": "2 (SDA, SCL)"
+  },
+  {
+    "id": "ece_es_16",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "SPI uses how many wires?",
+    "options": [
+      "None",
+      "1",
+      "2",
+      "4 (MOSI, MISO, SCK, SS)"
+    ],
+    "answer": "4 (MOSI, MISO, SCK, SS)"
+  },
+  {
+    "id": "ece_es_17",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is PWM?",
+    "options": [
+      "None",
+      "Pulse Width Modulation",
+      "Phase Wide Main",
+      "Power Wave Mode"
+    ],
+    "answer": "Pulse Width Modulation"
+  },
+  {
+    "id": "ece_es_18",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Used for wireless ES?",
+    "options": [
+      "HDMI only",
+      "BlueTooth/ZigBee",
+      "VGA",
+      "None"
+    ],
+    "answer": "BlueTooth/ZigBee"
+  },
+  {
+    "id": "ece_es_19",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is a GPIO?",
+    "options": [
+      "Global Port Info Object",
+      "General Purpose Input Output",
+      "Grid Power Input Only",
+      "None"
+    ],
+    "answer": "General Purpose Input Output"
+  },
+  {
+    "id": "ece_es_20",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "What is an In-Circuit Emulator (ICE)?",
+    "options": [
+      "None",
+      "Tool to debug embedded systems hardware/software",
+      "A screen recorder",
+      "A type of ice"
+    ],
+    "answer": "Tool to debug embedded systems hardware/software"
+  },
+  {
+    "id": "ece_es_21",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'Priority Inversion' in RTOS?",
+    "options": [
+      "High priority task blocked by low priority task",
+      "Reverse priority strictly",
+      "None",
+      "Memory error"
+    ],
+    "answer": "High priority task blocked by low priority task"
+  },
+  {
+    "id": "ece_es_22",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "How to fix Priority Inversion?",
+    "options": [
+      "Priority Inheritance/Ceiling protocol",
+      "Reboot strictly",
+      "Deleting tasks",
+      "None"
+    ],
+    "answer": "Priority Inheritance/Ceiling protocol"
+  },
+  {
+    "id": "ece_es_23",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Wait, what is Kernel (RTOS)?",
+    "options": [
+      "A shell strictly",
+      "UI layer",
+      "Core part managing tasks and resources",
+      "None"
+    ],
+    "answer": "Core part managing tasks and resources"
+  },
+  {
+    "id": "ece_es_24",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'Context Switching'?",
+    "options": [
+      "Storing/Restoring state of CPU to switch tasks",
+      "Deleting memory",
+      "None",
+      "Changing UI colors"
+    ],
+    "answer": "Storing/Restoring state of CPU to switch tasks"
+  },
+  {
+    "id": "ece_es_25",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "What is Bare-Metal programming?",
+    "options": [
+      "None",
+      "Coding directly for hardware without OS",
+      "Using Python strictly",
+      "Coding on metal pipes"
+    ],
+    "answer": "Coding directly for hardware without OS"
+  },
+  {
+    "id": "ece_es_26",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'Throughput' in ES?",
+    "options": [
+      "Size of wire",
+      "Amount of work done in given time",
+      "None",
+      "Latency strictly"
+    ],
+    "answer": "Amount of work done in given time"
+  },
+  {
+    "id": "ece_es_27",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Wait, what is Cross-Compiler?",
+    "options": [
+      "None",
+      "Compiler that runs on platform A but makes code for platform B",
+      "A fast compiler strictly",
+      "A compiler for crosswords"
+    ],
+    "answer": "Compiler that runs on platform A but makes code for platform B"
+  },
+  {
+    "id": "ece_es_28",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'Deterministic' behavior?",
+    "options": [
+      "Predictable timing for same input/state",
+      "Random changes",
+      "None",
+      "Fast speed strictly"
+    ],
+    "answer": "Predictable timing for same input/state"
+  },
+  {
+    "id": "ece_es_29",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "What is a Semaphore?",
+    "options": [
+      "A flag on beach",
+      "None",
+      "Synchronization primitive for resource access",
+      "A digital screen"
+    ],
+    "answer": "Synchronization primitive for resource access"
+  },
+  {
+    "id": "ece_es_30",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'DMA' (Direct Memory Access)?",
+    "options": [
+      "Cloud storage",
+      "None",
+      "Slower memory",
+      "Allows peripherals to access RAM without CPU"
+    ],
+    "answer": "Allows peripherals to access RAM without CPU"
+  },
+  {
+    "id": "ece_es_31",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Which is an RTOS?",
+    "options": [
+      "FreeRTOS/VxWorks",
+      "Android strictly",
+      "Windows 95",
+      "None"
+    ],
+    "answer": "FreeRTOS/VxWorks"
+  },
+  {
+    "id": "ece_es_32",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "CAN bus used in?",
+    "options": [
+      "Web browsers strictly",
+      "Automotive/Cars",
+      "None",
+      "Printers strictly"
+    ],
+    "answer": "Automotive/Cars"
+  },
+  {
+    "id": "ece_es_33",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "What is an LCD?",
+    "options": [
+      "None",
+      "Liquid Crystal Display",
+      "Long Circuit Design",
+      "Light Code Data"
+    ],
+    "answer": "Liquid Crystal Display"
+  },
+  {
+    "id": "ece_es_34",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Is energy efficiency important?",
+    "options": [
+      "None",
+      "Only for PCs",
+      "No",
+      "Yes (especially for battery devices)"
+    ],
+    "answer": "Yes (especially for battery devices)"
+  },
+  {
+    "id": "ece_es_35",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Wait, what is a MCU?",
+    "options": [
+      "None",
+      "Main Code Unit",
+      "Multi Case Union",
+      "Microcontroller Unit"
+    ],
+    "answer": "Microcontroller Unit"
+  },
+  {
+    "id": "ece_es_36",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Difference between RAM and ROM?",
+    "options": [
+      "RAM is volatile, ROM is non-volatile",
+      "ROM is faster strictly",
+      "None",
+      "Same"
+    ],
+    "answer": "RAM is volatile, ROM is non-volatile"
+  },
+  {
+    "id": "ece_es_37",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Explain 'Debouncing' in switches?",
+    "options": [
+      "Removing noise from mechanical switch contacts",
+      "Adding bounce effect",
+      "Deleting code",
+      "None"
+    ],
+    "answer": "Removing noise from mechanical switch contacts"
+  },
+  {
+    "id": "ece_es_38",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is a DAC?",
+    "options": [
+      "None",
+      "Digital Active Center",
+      "Digital to Analog Converter",
+      "Data Access Code"
+    ],
+    "answer": "Digital to Analog Converter"
+  },
+  {
+    "id": "ece_es_39",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "Used for serial comms?",
+    "options": [
+      "HDMI",
+      "None",
+      "VGA",
+      "RS-232/UART"
+    ],
+    "answer": "RS-232/UART"
+  },
+  {
+    "id": "ece_es_40",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Intermediate",
+    "question": "What is an ISR?",
+    "options": [
+      "Interrupt Service Routine",
+      "Internal Signal Run",
+      "Internet Speed Rate",
+      "None"
+    ],
+    "answer": "Interrupt Service Routine"
+  },
+  {
+    "id": "ece_es_41",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'Mismatched' priority?",
+    "options": [
+      "None",
+      "Memory leak",
+      "When tasks clash without proper scheduling",
+      "Using wrong color for device"
+    ],
+    "answer": "When tasks clash without proper scheduling"
+  },
+  {
+    "id": "ece_es_42",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Wait, what is a Mutex?",
+    "options": [
+      "None",
+      "Mutual Exclusion object for thread safety",
+      "A type of gate",
+      "A loud sound strictly"
+    ],
+    "answer": "Mutual Exclusion object for thread safety"
+  },
+  {
+    "id": "ece_es_43",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'Fragmentation' in memory?",
+    "options": [
+      "None",
+      "Breaking hardware",
+      "UI glitches",
+      "Memory holes that block large allocations"
+    ],
+    "answer": "Memory holes that block large allocations"
+  },
+  {
+    "id": "ece_es_44",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Explain 'Memory Leak'?",
+    "options": [
+      "Slow speed strictly",
+      "None",
+      "Failing to free allocated memory",
+      "Water on PC"
+    ],
+    "answer": "Failing to free allocated memory"
+  },
+  {
+    "id": "ece_es_45",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Advanced",
+    "question": "Embedded Security focuses on?",
+    "options": [
+      "None",
+      "Secure boot, Encryption, Authentication",
+      "Installing antivirus",
+      "Only software strictly"
+    ],
+    "answer": "Secure boot, Encryption, Authentication"
+  },
+  {
+    "id": "ece_es_46",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Is phone an embedded system?",
+    "options": [
+      "Yes (Highly sophisticated)",
+      "No",
+      "Only the battery part",
+      "None"
+    ],
+    "answer": "Yes (Highly sophisticated)"
+  },
+  {
+    "id": "ece_es_47",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Wait, is coding in C common?",
+    "options": [
+      "Only in HTML",
+      "None",
+      "No (Only Java)",
+      "Yes (Standard for embedded)"
+    ],
+    "answer": "Yes (Standard for embedded)"
+  },
+  {
+    "id": "ece_es_48",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "What is a Pull-up resistor?",
+    "options": [
+      "Ensures default high state on input",
+      "Cools PC",
+      "Speeds up CPU",
+      "None"
+    ],
+    "answer": "Ensures default high state on input"
+  },
+  {
+    "id": "ece_es_49",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Purpose of a capacitor in ES?",
+    "options": [
+      "Logical operations",
+      "Filtering noise/decapping",
+      "None",
+      "Storing files"
+    ],
+    "answer": "Filtering noise/decapping"
+  },
+  {
+    "id": "ece_es_50",
+    "branch": "ECE",
+    "subject": "Embedded Systems",
+    "level": "Beginner",
+    "question": "Wait, is AI coming to embedded?",
+    "options": [
+      "None",
+      "No (Impossible)",
+      "Yes (Edge AI)",
+      "Already since 1950"
+    ],
+    "answer": "Yes (Edge AI)"
+  }
+]

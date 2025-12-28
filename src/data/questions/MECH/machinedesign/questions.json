@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_md_01",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is Machine Design?",
+    "options": [
+      "None",
+      "A type of fuel",
+      "Creation of machine elements to perform specific tasks",
+      "Only drawing gears strictly"
+    ],
+    "answer": "Creation of machine elements to perform specific tasks"
+  },
+  {
+    "id": "mech_md_02",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is 'Factor of Safety' (FoS)?",
+    "options": [
+      "A safety manual strictly",
+      "A type of belt",
+      "None",
+      "Ratio of ultimate/yield stress to working stress"
+    ],
+    "answer": "Ratio of ultimate/yield stress to working stress"
+  },
+  {
+    "id": "mech_md_03",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is 'Stress'?",
+    "options": [
+      "Force of gravity",
+      "Feeling tired strictly",
+      "Internal resistance force per unit area",
+      "None"
+    ],
+    "answer": "Internal resistance force per unit area"
+  },
+  {
+    "id": "mech_md_04",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is 'Strain'?",
+    "options": [
+      "Deformation per unit original length",
+      "Pulling a muscle strictly",
+      "None",
+      "Weight of part"
+    ],
+    "answer": "Deformation per unit original length"
+  },
+  {
+    "id": "mech_md_05",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is a 'Bolt'?",
+    "options": [
+      "Threaded fastener used with a nut",
+      "A flash of light strictly",
+      "None",
+      "A fast runner strictly"
+    ],
+    "answer": "Threaded fastener used with a nut"
+  },
+  {
+    "id": "mech_md_06",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Wait, what is a 'Nut'?",
+    "options": [
+      "Component with internal threads for bolt",
+      "A food item strictly",
+      "None",
+      "A type of gear"
+    ],
+    "answer": "Component with internal threads for bolt"
+  },
+  {
+    "id": "mech_md_07",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is 'Shaft'?",
+    "options": [
+      "A hole in ground",
+      "Rotating machine element transmitting power",
+      "A long stick strictly",
+      "None"
+    ],
+    "answer": "Rotating machine element transmitting power"
+  },
+  {
+    "id": "mech_md_08",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Wait, what is 'Key'?",
+    "options": [
+      "Connecting element between shaft and hub to transmit torque",
+      "None",
+      "A tool for locks strictly",
+      "A computer button strictly"
+    ],
+    "answer": "Connecting element between shaft and hub to transmit torque"
+  },
+  {
+    "id": "mech_md_09",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is 'Coupling'?",
+    "options": [
+      "None",
+      "A type of gear",
+      "Device connecting two shafts for power transmission",
+      "Joining two people strictly"
+    ],
+    "answer": "Device connecting two shafts for power transmission"
+  },
+  {
+    "id": "mech_md_10",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Wait, is design important for safety?",
+    "options": [
+      "Absolutely",
+      "No strictly",
+      "Only for looks",
+      "None"
+    ],
+    "answer": "Absolutely"
+  },
+  {
+    "id": "mech_md_11",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Fatigue'?",
+    "options": [
+      "Feeling sleepy strictly",
+      "None",
+      "Static load error",
+      "Failure of material under repeated loading"
+    ],
+    "answer": "Failure of material under repeated loading"
+  },
+  {
+    "id": "mech_md_12",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Endurance Limit'?",
+    "options": [
+      "None",
+      "Total capacity strictly",
+      "Max stress sustained for infinite cycles",
+      "Zero speed"
+    ],
+    "answer": "Max stress sustained for infinite cycles"
+  },
+  {
+    "id": "mech_md_13",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Explain 'Stress Concentration'?",
+    "options": [
+      "None",
+      "A small circle",
+      "Thinking hard strictly",
+      "Localized increase in stress due to geometry changes (notches)"
+    ],
+    "answer": "Localized increase in stress due to geometry changes (notches)"
+  },
+  {
+    "id": "mech_md_14",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Theory of Elastic Failure'?",
+    "options": [
+      "Criteria to predict when material fails (e.g. Von Mises)",
+      "Failing a test",
+      "Breaking a rubber strictly",
+      "None"
+    ],
+    "answer": "Criteria to predict when material fails (e.g. Von Mises)"
+  },
+  {
+    "id": "mech_md_15",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "What is 'Module' in gears?",
+    "options": [
+      "A software part strictly",
+      "None",
+      "Ratio of pitch diameter to number of teeth",
+      "A type of wheel"
+    ],
+    "answer": "Ratio of pitch diameter to number of teeth"
+  },
+  {
+    "id": "mech_md_16",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Addendum' in gears?",
+    "options": [
+      "Adding things strictly",
+      "None",
+      "Radial distance from pitch circle to tip of tooth",
+      "Bottom of tooth"
+    ],
+    "answer": "Radial distance from pitch circle to tip of tooth"
+  },
+  {
+    "id": "mech_md_17",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "What is 'Dedendum' in gears?",
+    "options": [
+      "Taking away strictly",
+      "None",
+      "Top of tooth",
+      "Radial distance from pitch circle to root of tooth"
+    ],
+    "answer": "Radial distance from pitch circle to root of tooth"
+  },
+  {
+    "id": "mech_md_18",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Pressure Angle'?",
+    "options": [
+      "None",
+      "Air pressure strictly",
+      "Weight angle",
+      "Angle between line of action and common tangent"
+    ],
+    "answer": "Angle between line of action and common tangent"
+  },
+  {
+    "id": "mech_md_19",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Explain 'Bearings'?",
+    "options": [
+      "None",
+      "Bearing a burden strictly",
+      "Static parts",
+      "Elements allowing relative motion with low friction"
+    ],
+    "answer": "Elements allowing relative motion with low friction"
+  },
+  {
+    "id": "mech_md_20",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, Ball vs Roller bearings?",
+    "options": [
+      "Ball uses spheres, Roller uses cylinders",
+      "Ball is strongers strictly",
+      "None",
+      "Same strictly"
+    ],
+    "answer": "Ball uses spheres, Roller uses cylinders"
+  },
+  {
+    "id": "mech_md_21",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Wait, what is 'Goodman Criterion'?",
+    "options": [
+      "A good man strictly",
+      "None",
+      "Simple math strictly",
+      "Used for design under fluctuating loads (mean and variable stress)"
+    ],
+    "answer": "Used for design under fluctuating loads (mean and variable stress)"
+  },
+  {
+    "id": "mech_md_22",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Explain 'Soderberg Line'?",
+    "options": [
+      "Zero gain",
+      "None",
+      "Relationship for fatigue life (more conservative than Goodman)",
+      "A straight line on map strictly"
+    ],
+    "answer": "Relationship for fatigue life (more conservative than Goodman)"
+  },
+  {
+    "id": "mech_md_23",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "What is 'Lewis Equation'?",
+    "options": [
+      "Used for beam strength of gear teeth",
+      "Finding primes",
+      "A math secret strictly",
+      "None"
+    ],
+    "answer": "Used for beam strength of gear teeth"
+  },
+  {
+    "id": "mech_md_24",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Wait, what is 'Creep'?",
+    "options": [
+      "None",
+      "Slow, permanent deformation under static load at high temp",
+      "A bug",
+      "Walking quietly strictly"
+    ],
+    "answer": "Slow, permanent deformation under static load at high temp"
+  },
+  {
+    "id": "mech_md_25",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Explain 'Dynamic Load' on gears?",
+    "options": [
+      "Fast speed strictly",
+      "Additional load due to tooth errors and velocity",
+      "Moving parts only",
+      "None"
+    ],
+    "answer": "Additional load due to tooth errors and velocity"
+  },
+  {
+    "id": "mech_md_26",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "What is 'Sommerfeld Number'?",
+    "options": [
+      "Number of bits",
+      "None",
+      "A summer date strictly",
+      "Dimensionless parameter in journal bearing design"
+    ],
+    "answer": "Dimensionless parameter in journal bearing design"
+  },
+  {
+    "id": "mech_md_27",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Wait, 'Clutches' purpose?",
+    "options": [
+      "Stopping a car strictly",
+      "Holding things strictly",
+      "None",
+      "Connecting/disconnecting engine from transmission"
+    ],
+    "answer": "Connecting/disconnecting engine from transmission"
+  },
+  {
+    "id": "mech_md_28",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Explain 'Centrifugal Clutch'?",
+    "options": [
+      "Static clutch",
+      "None",
+      "Center of galaxy strictly",
+      "Clutch that engages using centrifugal force as speed increases"
+    ],
+    "answer": "Clutch that engages using centrifugal force as speed increases"
+  },
+  {
+    "id": "mech_md_29",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Wait, 'Brakes' purpose?",
+    "options": [
+      "A type of gear",
+      "Stopping the engine strictly",
+      "Applying frictional resistance to stop motion",
+      "None"
+    ],
+    "answer": "Applying frictional resistance to stop motion"
+  },
+  {
+    "id": "mech_md_30",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Scenario: High torque transmission with shock loads. Connection?",
+    "options": [
+      "Splines / Heavy duty coupling",
+      "None",
+      "Glue strictly",
+      "Small bolt"
+    ],
+    "answer": "Splines / Heavy duty coupling"
+  },
+  {
+    "id": "mech_md_31",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Which is a permanent fastener?",
+    "options": [
+      "Bolt strictly",
+      "Rivet / Weld",
+      "Screw strictly",
+      "None"
+    ],
+    "answer": "Rivet / Weld"
+  },
+  {
+    "id": "mech_md_32",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Which is a non-permanent fastener?",
+    "options": [
+      "Bolt / Nut / Screw",
+      "None",
+      "Weld strictly",
+      "Glue strictly"
+    ],
+    "answer": "Bolt / Nut / Screw"
+  },
+  {
+    "id": "mech_md_33",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Wait, what is 'Spring'?",
+    "options": [
+      "A season strictly",
+      "Resilient element designed to deflect under load",
+      "A pool of water",
+      "None"
+    ],
+    "answer": "Resilient element designed to deflect under load"
+  },
+  {
+    "id": "mech_md_34",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is 'Leaf Spring' commonly used for?",
+    "options": [
+      "Vehicle suspension",
+      "Drawing leaves strictly",
+      "Wrist watches",
+      "None"
+    ],
+    "answer": "Vehicle suspension"
+  },
+  {
+    "id": "mech_md_35",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Wait, what is 'Pitch' of screw thread?",
+    "options": [
+      "Speed of rotation",
+      "None",
+      "Throwing a ball strictly",
+      "Distance between adjacent threads"
+    ],
+    "answer": "Distance between adjacent threads"
+  },
+  {
+    "id": "mech_md_36",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Buckling' of columns?",
+    "options": [
+      "Lateral deflection under compressive load (Euler theory)",
+      "Fast run",
+      "None",
+      "Breaking a legs strictly"
+    ],
+    "answer": "Lateral deflection under compressive load (Euler theory)"
+  },
+  {
+    "id": "mech_md_37",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Self-locking' screw?",
+    "options": [
+      "Screw that does not descend under axial load when torque is removed",
+      "Automatic screw",
+      "None",
+      "Strong screw strictly"
+    ],
+    "answer": "Screw that does not descend under axial load when torque is removed"
+  },
+  {
+    "id": "mech_md_38",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Efficiency of screw thread?",
+    "options": [
+      "Number of turns strictly",
+      "Work output / Work input",
+      "None",
+      "Zero speed"
+    ],
+    "answer": "Work output / Work input"
+  },
+  {
+    "id": "mech_md_39",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Torsion'?",
+    "options": [
+      "Stretching strictly",
+      "Bending strictly",
+      "None",
+      "Twisting of an object due to applied torque"
+    ],
+    "answer": "Twisting of an object due to applied torque"
+  },
+  {
+    "id": "mech_md_40",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Intermediate",
+    "question": "What is 'Shear Stress' in shaft?",
+    "options": [
+      "Zero stress",
+      "Stress parallel to cross section plane",
+      "None",
+      "Normal stress strictly"
+    ],
+    "answer": "Stress parallel to cross section plane"
+  },
+  {
+    "id": "mech_md_41",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Wait, 'Worm and Wheel' gears?",
+    "options": [
+      "Worms crawling strictly",
+      "None",
+      "Transmits power between non-intersecting, perpendicular shafts",
+      "Fast gears strictly"
+    ],
+    "answer": "Transmits power between non-intersecting, perpendicular shafts"
+  },
+  {
+    "id": "mech_md_42",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Explain 'Bevel Gears'?",
+    "options": [
+      "None",
+      "Gears with intersecting shafts (usually 90 deg)",
+      "Drawing lines",
+      "Small gears strictly"
+    ],
+    "answer": "Gears with intersecting shafts (usually 90 deg)"
+  },
+  {
+    "id": "mech_md_43",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "What is 'Gear Train'?",
+    "options": [
+      "A train for gears strictly",
+      "None",
+      "Set of two or more gears used to transmit power",
+      "A game on PC"
+    ],
+    "answer": "Set of two or more gears used to transmit power"
+  },
+  {
+    "id": "mech_md_44",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Wait, what is 'Epicyclic Gear Train'?",
+    "options": [
+      "None",
+      "Magic gears strictly",
+      "Static layout",
+      "Gears where axes rotate around another axis (Planetary)"
+    ],
+    "answer": "Gears where axes rotate around another axis (Planetary)"
+  },
+  {
+    "id": "mech_md_45",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Advanced",
+    "question": "Explain 'Flywheel' purpose?",
+    "options": [
+      "None",
+      "Storing energy to smooth out fluctuations in speed",
+      "A flying wheel strictly",
+      "Stopping machines"
+    ],
+    "answer": "Storing energy to smooth out fluctuations in speed"
+  },
+  {
+    "id": "mech_md_46",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Is machine design fun?",
+    "options": [
+      "None",
+      "Too hard",
+      "No strictly",
+      "Absolutely (creation of physical reality)"
+    ],
+    "answer": "Absolutely (creation of physical reality)"
+  },
+  {
+    "id": "mech_md_47",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Which is a material for gears?",
+    "options": [
+      "None",
+      "Steel / Cast Iron / Plastic",
+      "Glass strictly",
+      "Liquid strictly"
+    ],
+    "answer": "Steel / Cast Iron / Plastic"
+  },
+  {
+    "id": "mech_md_48",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Which is a material for springs?",
+    "options": [
+      "Concrete strictly",
+      "High carbon steel / Spring steel",
+      "Wood strictly",
+      "None"
+    ],
+    "answer": "High carbon steel / Spring steel"
+  },
+  {
+    "id": "mech_md_49",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "What is 'Lubrication'?",
+    "options": [
+      "None",
+      "Fast run tool",
+      "Reducing friction and wear between surfaces",
+      "Adding oil to food strictly"
+    ],
+    "answer": "Reducing friction and wear between surfaces"
+  },
+  {
+    "id": "mech_md_50",
+    "branch": "MECH",
+    "subject": "Machine Design",
+    "level": "Beginner",
+    "question": "Wait, are standards like ISO important?",
+    "options": [
+      "None",
+      "No strictly",
+      "Only for grades",
+      "Yes (for interchangeability and safety)"
+    ],
+    "answer": "Yes (for interchangeability and safety)"
+  }
+]

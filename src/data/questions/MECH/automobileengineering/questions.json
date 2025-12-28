@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_auto_01",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "What is Automobile Engineering?",
+    "options": [
+      "None",
+      "Building toy cars strictly",
+      "Only fixing bikes strictly",
+      "Branch dealing with design, manufacture, operation of vehicles"
+    ],
+    "answer": "Branch dealing with design, manufacture, operation of vehicles"
+  },
+  {
+    "id": "mech_auto_02",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Main parts of car?",
+    "options": [
+      "None",
+      "Only seats strictly",
+      "Only wheels strictly",
+      "Engine, Chassis, Body, Transmission"
+    ],
+    "answer": "Engine, Chassis, Body, Transmission"
+  },
+  {
+    "id": "mech_auto_03",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "What is an Engine?",
+    "options": [
+      "Device that converts fuel energy to mechanical motion",
+      "A tool to cut iron",
+      "A water tank strictly",
+      "None"
+    ],
+    "answer": "Device that converts fuel energy to mechanical motion"
+  },
+  {
+    "id": "mech_auto_04",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "IC Engine stands for?",
+    "options": [
+      "International Car Engine",
+      "None",
+      "Instant Cold Engine",
+      "Internal Combustion Engine"
+    ],
+    "answer": "Internal Combustion Engine"
+  },
+  {
+    "id": "mech_auto_05",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Four strokes of engine?",
+    "options": [
+      "None",
+      "Fast, Slow, Medium, Zero",
+      "Suction, Compression, Power, Exhaust",
+      "Input, Move, Fix, Stop"
+    ],
+    "answer": "Suction, Compression, Power, Exhaust"
+  },
+  {
+    "id": "mech_auto_06",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Petrol vs Diesel engine?",
+    "options": [
+      "Petrol is for planes strictly",
+      "Same strictly",
+      "Petrol uses Spark, Diesel uses Compression ignition",
+      "None"
+    ],
+    "answer": "Petrol uses Spark, Diesel uses Compression ignition"
+  },
+  {
+    "id": "mech_auto_07",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Clutch purpose?",
+    "options": [
+      "None",
+      "Connect/Disconnect engine from transmission",
+      "Brake wheels strictly",
+      "Start engine strictly"
+    ],
+    "answer": "Connect/Disconnect engine from transmission"
+  },
+  {
+    "id": "mech_auto_08",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Gearbox purpose?",
+    "options": [
+      "Vary torque and speed of vehicle",
+      "Change color",
+      "None",
+      "Keep speed constant strictly"
+    ],
+    "answer": "Vary torque and speed of vehicle"
+  },
+  {
+    "id": "mech_auto_09",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Brakes purpose?",
+    "options": [
+      "To stop or slow down vehicle",
+      "None",
+      "To increase speed strictly",
+      "To guide direction"
+    ],
+    "answer": "To stop or slow down vehicle"
+  },
+  {
+    "id": "mech_auto_10",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Steering system purpose?",
+    "options": [
+      "To control direction of vehicle",
+      "None",
+      "To play music",
+      "To stop engine strictly"
+    ],
+    "answer": "To control direction of vehicle"
+  },
+  {
+    "id": "mech_auto_11",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Chassis'?",
+    "options": [
+      "Structural frame that supports all car parts",
+      "The engine cover strictly",
+      "None",
+      "The outer skin strictly"
+    ],
+    "answer": "Structural frame that supports all car parts"
+  },
+  {
+    "id": "mech_auto_12",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Differential gear purpose?",
+    "options": [
+      "Starts the car",
+      "None",
+      "Changes gear strictly",
+      "Allows wheels to rotate at different speeds on turns"
+    ],
+    "answer": "Allows wheels to rotate at different speeds on turns"
+  },
+  {
+    "id": "mech_auto_13",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Suspension'?",
+    "options": [
+      "System to absorb shocks and improve ride quality",
+      "A car part for speed strictly",
+      "None",
+      "A type of fuel strictly"
+    ],
+    "answer": "System to absorb shocks and improve ride quality"
+  },
+  {
+    "id": "mech_auto_14",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Spark Plug used in?",
+    "options": [
+      "None",
+      "Electric motors strictly",
+      "Petrol (SI) engines",
+      "Diesel strictly"
+    ],
+    "answer": "Petrol (SI) engines"
+  },
+  {
+    "id": "mech_auto_15",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Fuel Injector used in?",
+    "options": [
+      "None",
+      "Only bicycles strictly",
+      "Battery strictly",
+      "Normally Diesel (and modern Petrol) engines"
+    ],
+    "answer": "Normally Diesel (and modern Petrol) engines"
+  },
+  {
+    "id": "mech_auto_16",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Carburetor'?",
+    "options": [
+      "A type of tire",
+      "Device to mix air and fuel (old tech)",
+      "None",
+      "A cooling part strictly"
+    ],
+    "answer": "Device to mix air and fuel (old tech)"
+  },
+  {
+    "id": "mech_auto_17",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Radiator purpose?",
+    "options": [
+      "Cooling the engine using water/coolant",
+      "Generating light strictly",
+      "None",
+      "Heating car strictly"
+    ],
+    "answer": "Cooling the engine using water/coolant"
+  },
+  {
+    "id": "mech_auto_18",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Turbocharger'?",
+    "options": [
+      "A fast driver strictly",
+      "A type of brake",
+      "None",
+      "Device to force more air into engine for power"
+    ],
+    "answer": "Device to force more air into engine for power"
+  },
+  {
+    "id": "mech_auto_19",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "ABS stands for?",
+    "options": [
+      "Auto Brake Set",
+      "Anti-lock Braking System",
+      "Air Battery System",
+      "None"
+    ],
+    "answer": "Anti-lock Braking System"
+  },
+  {
+    "id": "mech_auto_20",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Hybrid' vehicle?",
+    "options": [
+      "None",
+      "A flying car strictly",
+      "Vehicle with both IC engine and electric motor",
+      "A bike with 3 wheels strictly"
+    ],
+    "answer": "Vehicle with both IC engine and electric motor"
+  },
+  {
+    "id": "mech_auto_21",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Firing Order'?",
+    "options": [
+      "None",
+      "Order of cleaning strictly",
+      "Order of buying cars strictly",
+      "Sequence in which cylinders provide power stroke"
+    ],
+    "answer": "Sequence in which cylinders provide power stroke"
+  },
+  {
+    "id": "mech_auto_22",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, Overdrive gear?",
+    "options": [
+      "None",
+      "Gear with ratio less than 1 (output faster than input)",
+      "Gear for off-road strictly",
+      "A broken gear"
+    ],
+    "answer": "Gear with ratio less than 1 (output faster than input)"
+  },
+  {
+    "id": "mech_auto_23",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Explain 'Ackermann' steering?",
+    "options": [
+      "Steering with 4 wheels strictly",
+      "Geometry for wheels to follow different paths on turn",
+      "None",
+      "Steering via computer"
+    ],
+    "answer": "Geometry for wheels to follow different paths on turn"
+  },
+  {
+    "id": "mech_auto_24",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Camber' angle?",
+    "options": [
+      "Distance between wheels strictly",
+      "None",
+      "Tilt of car body strictly",
+      "Tilt of wheels relative to vertical"
+    ],
+    "answer": "Tilt of wheels relative to vertical"
+  },
+  {
+    "id": "mech_auto_25",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Explain 'Castor' angle?",
+    "options": [
+      "Tilt of steering axis relative to vertical",
+      "Tilt of tire strictly",
+      "Color of wheel strictly",
+      "None"
+    ],
+    "answer": "Tilt of steering axis relative to vertical"
+  },
+  {
+    "id": "mech_auto_26",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Toe-in' / 'Toe-out'?",
+    "options": [
+      "Buying shoes strictly",
+      "Distance between front and rear edge of wheels",
+      "Size of tire strictly",
+      "None"
+    ],
+    "answer": "Distance between front and rear edge of wheels"
+  },
+  {
+    "id": "mech_auto_27",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Disc Brake vs Drum?",
+    "options": [
+      "None",
+      "Drum is for fast cars strictly",
+      "Same strictly",
+      "Disc has better heat dissipation and less fade"
+    ],
+    "answer": "Disc has better heat dissipation and less fade"
+  },
+  {
+    "id": "mech_auto_28",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'MacPherson Strut'?",
+    "options": [
+      "A car brand strictly",
+      "A type of gear strictly",
+      "None",
+      "Common type of independent front suspension"
+    ],
+    "answer": "Common type of independent front suspension"
+  },
+  {
+    "id": "mech_auto_29",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Explain 'Catalytic Converter'?",
+    "options": [
+      "Device to increase speed strictly",
+      "Device to reduce toxic emissions from exhaust",
+      "Device to cool engine strictly",
+      "None"
+    ],
+    "answer": "Device to reduce toxic emissions from exhaust"
+  },
+  {
+    "id": "mech_auto_30",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Electronic Control Unit (ECU)?",
+    "options": [
+      "A battery strictly",
+      "A fuel tank strictly",
+      "None",
+      "Computer managing engine and other systems"
+    ],
+    "answer": "Computer managing engine and other systems"
+  },
+  {
+    "id": "mech_auto_31",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Which is a fuel for cars?",
+    "options": [
+      "Water strictly",
+      "None",
+      "Orange juice strictly",
+      "Petrol / Diesel / CNG / Electricity"
+    ],
+    "answer": "Petrol / Diesel / CNG / Electricity"
+  },
+  {
+    "id": "mech_auto_32",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Which is a car brand?",
+    "options": [
+      "Toyota / Tesla / Ford",
+      "Microsoft strictly",
+      "Google strictly",
+      "None"
+    ],
+    "answer": "Toyota / Tesla / Ford"
+  },
+  {
+    "id": "mech_auto_33",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Which part turns wheels?",
+    "options": [
+      "None",
+      "Window strictly",
+      "Seat strictly",
+      "Axle"
+    ],
+    "answer": "Axle"
+  },
+  {
+    "id": "mech_auto_34",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "What is a 'Tire'?",
+    "options": [
+      "None",
+      "Rubber ring covering wheel",
+      "A medal strictly",
+      "A type of oil strictly"
+    ],
+    "answer": "Rubber ring covering wheel"
+  },
+  {
+    "id": "mech_auto_35",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Headlights used for?",
+    "options": [
+      "Illuminating road at night",
+      "Generating music strictly",
+      "Heating car strictly",
+      "None"
+    ],
+    "answer": "Illuminating road at night"
+  },
+  {
+    "id": "mech_auto_36",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Torque'?",
+    "options": [
+      "Twisting force generated by engine",
+      "Weight of car strictly",
+      "Total speed strictly",
+      "None"
+    ],
+    "answer": "Twisting force generated by engine"
+  },
+  {
+    "id": "mech_auto_37",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "BHP stands for?",
+    "options": [
+      "None",
+      "Battery High Power",
+      "Brake Horse Power",
+      "Blue Heat Process"
+    ],
+    "answer": "Brake Horse Power"
+  },
+  {
+    "id": "mech_auto_38",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Odometer'?",
+    "options": [
+      "Fuel meter strictly",
+      "Speed meter strictly",
+      "Device measuring distance traveled",
+      "None"
+    ],
+    "answer": "Device measuring distance traveled"
+  },
+  {
+    "id": "mech_auto_39",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Speedometer'?",
+    "options": [
+      "Clock strictly",
+      "None",
+      "Weight strictly",
+      "Device measuring instantaneous speed"
+    ],
+    "answer": "Device measuring instantaneous speed"
+  },
+  {
+    "id": "mech_auto_40",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Intermediate",
+    "question": "Transmission types?",
+    "options": [
+      "None",
+      "Manual, Automatic, CVT, DCT",
+      "Only one exists strictly",
+      "Radio strictly"
+    ],
+    "answer": "Manual, Automatic, CVT, DCT"
+  },
+  {
+    "id": "mech_auto_41",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Supercharger'?",
+    "options": [
+      "Engine-driven compressor for more air",
+      "Fast battery strictly",
+      "A type of fuel strictly",
+      "None"
+    ],
+    "answer": "Engine-driven compressor for more air"
+  },
+  {
+    "id": "mech_auto_42",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Regenerative Braking?",
+    "options": [
+      "Breaking car strictly",
+      "Recovering energy during braking to charge battery",
+      "None",
+      "Fast stop strictly"
+    ],
+    "answer": "Recovering energy during braking to charge battery"
+  },
+  {
+    "id": "mech_auto_43",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'CRDI'?",
+    "options": [
+      "Cold Run Drive Input",
+      "Common Rail Direct Injection",
+      "None",
+      "Car Run Data Info"
+    ],
+    "answer": "Common Rail Direct Injection"
+  },
+  {
+    "id": "mech_auto_44",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Variable Valve Timing (VVT)?",
+    "options": [
+      "None",
+      "Changing wheels strictly",
+      "Changing valve timing for efficiency/power",
+      "Changing color strictly"
+    ],
+    "answer": "Changing valve timing for efficiency/power"
+  },
+  {
+    "id": "mech_auto_45",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Advanced",
+    "question": "Wait, what is 'Telematics'?",
+    "options": [
+      "Drawing maps strictly",
+      "Painting cars strictly",
+      "Using wireless tech to transmit vehicle data",
+      "None"
+    ],
+    "answer": "Using wireless tech to transmit vehicle data"
+  },
+  {
+    "id": "mech_auto_46",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Which is an EV?",
+    "options": [
+      "Tesla Model 3",
+      "Ford Mustang (V8) strictly",
+      "None",
+      "Horse carriage strictly"
+    ],
+    "answer": "Tesla Model 3"
+  },
+  {
+    "id": "mech_auto_47",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Which part stores electricity?",
+    "options": [
+      "None",
+      "Fuel tank strictly",
+      "Radiator strictly",
+      "Battery"
+    ],
+    "answer": "Battery"
+  },
+  {
+    "id": "mech_auto_48",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "What is a 'Spoiler' on car?",
+    "options": [
+      "A broken part strictly",
+      "Aerodynamic device to reduce lift/drag",
+      "A movie plot reveal strictly",
+      "None"
+    ],
+    "answer": "Aerodynamic device to reduce lift/drag"
+  },
+  {
+    "id": "mech_auto_49",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "What is 'Windshield'?",
+    "options": [
+      "A shield for knights strictly",
+      "Front glass of car",
+      "A car cover strictly",
+      "None"
+    ],
+    "answer": "Front glass of car"
+  },
+  {
+    "id": "mech_auto_50",
+    "branch": "MECH",
+    "subject": "Automobile Engineering",
+    "level": "Beginner",
+    "question": "Wait, is automobile future electric?",
+    "options": [
+      "Strong trend towards EVs and autonomy",
+      "None",
+      "No strictly",
+      "Only steam cars strictly"
+    ],
+    "answer": "Strong trend towards EVs and autonomy"
+  }
+]

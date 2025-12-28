@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_dbms_01",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "What is DBMS?",
+    "options": [
+      "None",
+      "Data Brief Management System",
+      "Data Base Multi System",
+      "Database Management System"
+    ],
+    "answer": "Database Management System"
+  },
+  {
+    "id": "cse_dbms_02",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "What is Primary Key?",
+    "options": [
+      "Unique identifier for row",
+      "A duplicate key",
+      "Null key",
+      "None"
+    ],
+    "answer": "Unique identifier for row"
+  },
+  {
+    "id": "cse_dbms_03",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "What is SQL?",
+    "options": [
+      "Structured Query Language",
+      "Shared SQL",
+      "Simple Query Language",
+      "None"
+    ],
+    "answer": "Structured Query Language"
+  },
+  {
+    "id": "cse_dbms_04",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Is Oracle a DBMS?",
+    "options": [
+      "Depends",
+      "No",
+      "None",
+      "Yes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_dbms_05",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "What is a row?",
+    "options": [
+      "A column",
+      "A record",
+      "None",
+      "A table"
+    ],
+    "answer": "A record"
+  },
+  {
+    "id": "cse_dbms_06",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "What is a column?",
+    "options": [
+      "A record",
+      "A field",
+      "None",
+      "A row"
+    ],
+    "answer": "A field"
+  },
+  {
+    "id": "cse_dbms_07",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Command to delete table?",
+    "options": [
+      "DROP TABLE",
+      "None",
+      "DELETE TABLE",
+      "REMOVE TABLE"
+    ],
+    "answer": "DROP TABLE"
+  },
+  {
+    "id": "cse_dbms_08",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Keyword for different values?",
+    "options": [
+      "DISTINCT",
+      "DIFFERENT",
+      "None",
+      "UNIQUE"
+    ],
+    "answer": "DISTINCT"
+  },
+  {
+    "id": "cse_dbms_09",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Command to add data?",
+    "options": [
+      "INSERT",
+      "ADD",
+      "None",
+      "UPDATE"
+    ],
+    "answer": "INSERT"
+  },
+  {
+    "id": "cse_dbms_10",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Is Python a DBMS?",
+    "options": [
+      "Sometimes",
+      "None",
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_dbms_11",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is Normalization?",
+    "options": [
+      "Adding data",
+      "None",
+      "Deleting redundancy strictly",
+      "Reducing redundancy"
+    ],
+    "answer": "Reducing redundancy"
+  },
+  {
+    "id": "cse_dbms_12",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is Foreign Key?",
+    "options": [
+      "None",
+      "A unique key",
+      "Null key",
+      "Field referring to primary key in other table"
+    ],
+    "answer": "Field referring to primary key in other table"
+  },
+  {
+    "id": "cse_dbms_13",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is ACID?",
+    "options": [
+      "None",
+      "A type of key",
+      "Always Consistent In Data",
+      "Atomicity, Consistency, Isolation, Durability"
+    ],
+    "answer": "Atomicity, Consistency, Isolation, Durability"
+  },
+  {
+    "id": "cse_dbms_14",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is a Join?",
+    "options": [
+      "Splitting tables",
+      "None",
+      "Combining records from multiple tables",
+      "A key"
+    ],
+    "answer": "Combining records from multiple tables"
+  },
+  {
+    "id": "cse_dbms_15",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is a View?",
+    "options": [
+      "A real table",
+      "A storage object",
+      "None",
+      "Virtual table based on query result"
+    ],
+    "answer": "Virtual table based on query result"
+  },
+  {
+    "id": "cse_dbms_16",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is Indexing?",
+    "options": [
+      "Adding keys",
+      "None",
+      "Sorting data",
+      "Speeding up retrieval"
+    ],
+    "answer": "Speeding up retrieval"
+  },
+  {
+    "id": "cse_dbms_17",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "Clause to filter groups?",
+    "options": [
+      "None",
+      "WHERE",
+      "ORDER BY",
+      "HAVING"
+    ],
+    "answer": "HAVING"
+  },
+  {
+    "id": "cse_dbms_18",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "Data redundancy means?",
+    "options": [
+      "Data security",
+      "Unnecessary duplication",
+      "Data loss",
+      "None"
+    ],
+    "answer": "Unnecessary duplication"
+  },
+  {
+    "id": "cse_dbms_19",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is 2NF?",
+    "options": [
+      "No partial dependency",
+      "None",
+      "No transitive dependency",
+      "Atomic values"
+    ],
+    "answer": "No partial dependency"
+  },
+  {
+    "id": "cse_dbms_20",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is 3NF?",
+    "options": [
+      "No redundancy",
+      "None",
+      "Atomic values",
+      "No transitive dependency"
+    ],
+    "answer": "No transitive dependency"
+  },
+  {
+    "id": "cse_dbms_21",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "B-Tree vs B+ Tree?",
+    "options": [
+      "B+ stores all data in leaf nodes",
+      "None",
+      "B Tree stores all data in leaf nodes",
+      "Both same"
+    ],
+    "answer": "B+ stores all data in leaf nodes"
+  },
+  {
+    "id": "cse_dbms_22",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "What is Deadlock?",
+    "options": [
+      "Transactions waiting for each other",
+      "Lost connection",
+      "None",
+      "Crashed DB"
+    ],
+    "answer": "Transactions waiting for each other"
+  },
+  {
+    "id": "cse_dbms_23",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "Concurrency control tool?",
+    "options": [
+      "Hashing",
+      "None",
+      "2-Phase Locking",
+      "Sorting"
+    ],
+    "answer": "2-Phase Locking"
+  },
+  {
+    "id": "cse_dbms_24",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "What is Denormalization?",
+    "options": [
+      "Reducing redundancy",
+      "Adding redundancy for performance",
+      "None",
+      "Deleting data"
+    ],
+    "answer": "Adding redundancy for performance"
+  },
+  {
+    "id": "cse_dbms_25",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "Stored Procedure?",
+    "options": [
+      "SQL code stored in DB for reuse",
+      "A data type",
+      "A backup",
+      "None"
+    ],
+    "answer": "SQL code stored in DB for reuse"
+  },
+  {
+    "id": "cse_dbms_26",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "Trigger purpose?",
+    "options": [
+      "Stop DB",
+      "None",
+      "Auto-run on events",
+      "Start DB"
+    ],
+    "answer": "Auto-run on events"
+  },
+  {
+    "id": "cse_dbms_27",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "What is Sharding?",
+    "options": [
+      "Partitioning horizontally across servers",
+      "Copying to disk",
+      "Encryption",
+      "None"
+    ],
+    "answer": "Partitioning horizontally across servers"
+  },
+  {
+    "id": "cse_dbms_28",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "What is NoSQL?",
+    "options": [
+      "None",
+      "Non-relational database",
+      "Only SQL",
+      "No SQL used ever"
+    ],
+    "answer": "Non-relational database"
+  },
+  {
+    "id": "cse_dbms_29",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "Wait, CAP theorem?",
+    "options": [
+      "Computer Access Point",
+      "None",
+      "Consistency Availability Partition-tolerance",
+      "Control Auto Power"
+    ],
+    "answer": "Consistency Availability Partition-tolerance"
+  },
+  {
+    "id": "cse_dbms_30",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "Distributed Database?",
+    "options": [
+      "None",
+      "Spread over locations",
+      "A list",
+      "Single server"
+    ],
+    "answer": "Spread over locations"
+  },
+  {
+    "id": "cse_dbms_31",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Select all columns?",
+    "options": [
+      "ALL",
+      "*",
+      "#",
+      "%"
+    ],
+    "answer": "*"
+  },
+  {
+    "id": "cse_dbms_32",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Search for pattern?",
+    "options": [
+      "GET",
+      "None",
+      "IN",
+      "LIKE"
+    ],
+    "answer": "LIKE"
+  },
+  {
+    "id": "cse_dbms_33",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Modify existing data?",
+    "options": [
+      "UPDATE",
+      "None",
+      "SAVE",
+      "CHANGE"
+    ],
+    "answer": "UPDATE"
+  },
+  {
+    "id": "cse_dbms_34",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Sort results?",
+    "options": [
+      "ORDER BY",
+      "None",
+      "ARRANGE",
+      "SORT BY"
+    ],
+    "answer": "ORDER BY"
+  },
+  {
+    "id": "cse_dbms_35",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Is unique key same as primary?",
+    "options": [
+      "Yes",
+      "None",
+      "No (unique can be null)",
+      "Depends"
+    ],
+    "answer": "No (unique can be null)"
+  },
+  {
+    "id": "cse_dbms_36",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "Composite key?",
+    "options": [
+      "None",
+      "Key with multiple columns",
+      "Key with multiple tables",
+      "A fake key"
+    ],
+    "answer": "Key with multiple columns"
+  },
+  {
+    "id": "cse_dbms_37",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "Cross join?",
+    "options": [
+      "Union",
+      "Cartesian product",
+      "Intersection",
+      "None"
+    ],
+    "answer": "Cartesian product"
+  },
+  {
+    "id": "cse_dbms_38",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "What is referential integrity?",
+    "options": [
+      "Data speed",
+      "Consistency across related tables",
+      "None",
+      "Security"
+    ],
+    "answer": "Consistency across related tables"
+  },
+  {
+    "id": "cse_dbms_39",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "DML means?",
+    "options": [
+      "Data Main Logic",
+      "Data Manipulation Language",
+      "None",
+      "Data Model List"
+    ],
+    "answer": "Data Manipulation Language"
+  },
+  {
+    "id": "cse_dbms_40",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Intermediate",
+    "question": "DDL means?",
+    "options": [
+      "Data Detail List",
+      "None",
+      "Data Design Logic",
+      "Data Definition Language"
+    ],
+    "answer": "Data Definition Language"
+  },
+  {
+    "id": "cse_dbms_41",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "Materialized view?",
+    "options": [
+      "None",
+      "Regular view",
+      "Physically stored result",
+      "Hidden table"
+    ],
+    "answer": "Physically stored result"
+  },
+  {
+    "id": "cse_dbms_42",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "MVCC purpose?",
+    "options": [
+      "Memory control",
+      "Concurrency control",
+      "None",
+      "UI control"
+    ],
+    "answer": "Concurrency control"
+  },
+  {
+    "id": "cse_dbms_43",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "Replication purpose?",
+    "options": [
+      "Deletion",
+      "None",
+      "Saving space",
+      "Availability and scaling"
+    ],
+    "answer": "Availability and scaling"
+  },
+  {
+    "id": "cse_dbms_44",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "OLAP purpose?",
+    "options": [
+      "Analytics",
+      "Transactions",
+      "None",
+      "Design"
+    ],
+    "answer": "Analytics"
+  },
+  {
+    "id": "cse_dbms_45",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Advanced",
+    "question": "OLTP purpose?",
+    "options": [
+      "None",
+      "Storage",
+      "Analytics",
+      "Transactions"
+    ],
+    "answer": "Transactions"
+  },
+  {
+    "id": "cse_dbms_46",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Not a command?",
+    "options": [
+      "FOR",
+      "None",
+      "FROM",
+      "SELECT"
+    ],
+    "answer": "FOR"
+  },
+  {
+    "id": "cse_dbms_47",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Give permission?",
+    "options": [
+      "None",
+      "GRANT",
+      "REVOKE",
+      "ALLOW"
+    ],
+    "answer": "GRANT"
+  },
+  {
+    "id": "cse_dbms_48",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "Take permission?",
+    "options": [
+      "DENY",
+      "None",
+      "GRANT",
+      "REVOKE"
+    ],
+    "answer": "REVOKE"
+  },
+  {
+    "id": "cse_dbms_49",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "What is metadata?",
+    "options": [
+      "Small data",
+      "Data about data",
+      "Music data",
+      "None"
+    ],
+    "answer": "Data about data"
+  },
+  {
+    "id": "cse_dbms_50",
+    "branch": "CSE",
+    "subject": "DBMS",
+    "level": "Beginner",
+    "question": "What is a schema?",
+    "options": [
+      "A query",
+      "Logical structure",
+      "None",
+      "Physical storage"
+    ],
+    "answer": "Logical structure"
+  }
+]

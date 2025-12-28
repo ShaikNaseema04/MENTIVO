@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_py_01",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "What character is used for single line comments in Python?",
+    "options": [
+      "--",
+      "//",
+      "/*",
+      "#"
+    ],
+    "answer": "#"
+  },
+  {
+    "id": "cse_py_02",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Which function is used to take user input?",
+    "options": [
+      "get()",
+      "read()",
+      "input()",
+      "scanf()"
+    ],
+    "answer": "input()"
+  },
+  {
+    "id": "cse_py_03",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "What is result of print(3 * 'A')?",
+    "options": [
+      "Error",
+      "AAA",
+      "A3",
+      "3A"
+    ],
+    "answer": "AAA"
+  },
+  {
+    "id": "cse_py_04",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Which of these is a Python tuple?",
+    "options": [
+      "(1, 2)",
+      "[1, 2]",
+      "{1, 2}",
+      "<1, 2>"
+    ],
+    "answer": "(1, 2)"
+  },
+  {
+    "id": "cse_py_05",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "How do you define a function in Python?",
+    "options": [
+      "def name():",
+      "define name():",
+      "function name():",
+      "func name():"
+    ],
+    "answer": "def name():"
+  },
+  {
+    "id": "cse_py_06",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "What is print( type(5) )?",
+    "options": [
+      "int",
+      "<type 'int'>",
+      "integer",
+      "<class 'int'>"
+    ],
+    "answer": "<class 'int'>"
+  },
+  {
+    "id": "cse_py_07",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Which is an immutable object?",
+    "options": [
+      "Set",
+      "Dictionary",
+      "List",
+      "Tuple"
+    ],
+    "answer": "Tuple"
+  },
+  {
+    "id": "cse_py_08",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Wait, what is 'len()' for?",
+    "options": [
+      "None",
+      "Finding frequency",
+      "Finding length of object",
+      "Deleting object"
+    ],
+    "answer": "Finding length of object"
+  },
+  {
+    "id": "cse_py_09",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Which is a logical operator?",
+    "options": [
+      "||",
+      "&&",
+      "&",
+      "and"
+    ],
+    "answer": "and"
+  },
+  {
+    "id": "cse_py_10",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "How to start a loop for range 0 to 4?",
+    "options": [
+      "for i in range(4):",
+      "while i < 4:",
+      "for i in range(5):",
+      "for i = 0 to 4:"
+    ],
+    "answer": "for i in range(4):"
+  },
+  {
+    "id": "cse_py_11",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What is the output of [x*2 for x in [1, 2, 3]]?",
+    "options": [
+      "Error",
+      "[1, 2, 3, 1, 2, 3]",
+      "[1, 4, 9]",
+      "[2, 4, 6]"
+    ],
+    "answer": "[2, 4, 6]"
+  },
+  {
+    "id": "cse_py_12",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "Wait, what is a decorator?",
+    "options": [
+      "Function that modifies behavior of another function",
+      "None",
+      "A class member",
+      "A designer tool"
+    ],
+    "answer": "Function that modifies behavior of another function"
+  },
+  {
+    "id": "cse_py_13",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What is purpose of '__init__'?",
+    "options": [
+      "None",
+      "Start the script",
+      "Delete object",
+      "Initialize object attributes"
+    ],
+    "answer": "Initialize object attributes"
+  },
+  {
+    "id": "cse_py_14",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "Difference between 'is' and '=='?",
+    "options": [
+      "'is' is for strings only",
+      "Same strictly",
+      "'is' checks identity, '==' checks value",
+      "'==' is for numbers only"
+    ],
+    "answer": "'is' checks identity, '==' checks value"
+  },
+  {
+    "id": "cse_py_15",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What is a generator?",
+    "options": [
+      "Function that returns an iterator using 'yield'",
+      "None",
+      "A class factory",
+      "A power backup"
+    ],
+    "answer": "Function that returns an iterator using 'yield'"
+  },
+  {
+    "id": "cse_py_16",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "Explain 'self' in class?",
+    "options": [
+      "Refers to the class itself",
+      "Refers to instance of the class",
+      "Refers to parent",
+      "None"
+    ],
+    "answer": "Refers to instance of the class"
+  },
+  {
+    "id": "cse_py_17",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "Wait, what is 'lambda' function?",
+    "options": [
+      "A greek letter strictly",
+      "A complex class",
+      "An anonymous, one-line function",
+      "None"
+    ],
+    "answer": "An anonymous, one-line function"
+  },
+  {
+    "id": "cse_py_18",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What is PEP 8?",
+    "options": [
+      "A tool strictly",
+      "A version of Python",
+      "None",
+      "Python style guide"
+    ],
+    "answer": "Python style guide"
+  },
+  {
+    "id": "cse_py_19",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What is *args for?",
+    "options": [
+      "None",
+      "Math multiplication",
+      "Arguments for math only",
+      "Passing variable number of non-keyword arguments"
+    ],
+    "answer": "Passing variable number of non-keyword arguments"
+  },
+  {
+    "id": "cse_py_20",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What is **kwargs for?",
+    "options": [
+      "Passing variable number of keyword arguments",
+      "None",
+      "Square of args",
+      "Fixed arguments"
+    ],
+    "answer": "Passing variable number of keyword arguments"
+  },
+  {
+    "id": "cse_py_21",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "Wait, what is Method Resolution Order (MRO)?",
+    "options": [
+      "Fast run tool",
+      "Order in which Python looks for methods in hierarchy",
+      "None",
+      "Order of writing code"
+    ],
+    "answer": "Order in which Python looks for methods in hierarchy"
+  },
+  {
+    "id": "cse_py_22",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What is a metaclass?",
+    "options": [
+      "A base class",
+      "None",
+      "Class of a class",
+      "A nested class"
+    ],
+    "answer": "Class of a class"
+  },
+  {
+    "id": "cse_py_23",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "Explain 'Gil' (Global Interpreter Lock)?",
+    "options": [
+      "Mechanism that prevents multiple threads from executing Python bytecodes at once",
+      "A lock on the engine",
+      "A database tool",
+      "None"
+    ],
+    "answer": "Mechanism that prevents multiple threads from executing Python bytecodes at once"
+  },
+  {
+    "id": "cse_py_24",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What are 'dunder' methods?",
+    "options": [
+      "Methods for errors",
+      "None",
+      "Magic methods with double underscores (e.g. __add__)",
+      "Methods for music strictly"
+    ],
+    "answer": "Magic methods with double underscores (e.g. __add__)"
+  },
+  {
+    "id": "cse_py_25",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "Wait, what is 'Monkey Patching'?",
+    "options": [
+      "Dynamic replacement of attributes at runtime",
+      "Writing bad code",
+      "None",
+      "Fixing hardware"
+    ],
+    "answer": "Dynamic replacement of attributes at runtime"
+  },
+  {
+    "id": "cse_py_26",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "Explain 'asyncio' module?",
+    "options": [
+      "UI tool",
+      "Library for sync code",
+      "None",
+      "Library to write concurrent code using async/await"
+    ],
+    "answer": "Library to write concurrent code using async/await"
+  },
+  {
+    "id": "cse_py_27",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What is a 'Context Manager'?",
+    "options": [
+      "A memory unit",
+      "A business manager",
+      "None",
+      "Uses 'with' statement to manage resources"
+    ],
+    "answer": "Uses 'with' statement to manage resources"
+  },
+  {
+    "id": "cse_py_28",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "Scenario: High memory usage in list. What to use?",
+    "options": [
+      "Delete the list",
+      "Generators (lazy evaluation)",
+      "More RAM",
+      "None"
+    ],
+    "answer": "Generators (lazy evaluation)"
+  },
+  {
+    "id": "cse_py_29",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What is 'pickle' module for?",
+    "options": [
+      "None",
+      "Making food strictly",
+      "Cleaning code",
+      "Serializing and de-serializing Python objects"
+    ],
+    "answer": "Serializing and de-serializing Python objects"
+  },
+  {
+    "id": "cse_py_30",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What is 'nonlocal' keyword for?",
+    "options": [
+      "Working with variables in nearest enclosing scope (not global)",
+      "None",
+      "Static access",
+      "Global access"
+    ],
+    "answer": "Working with variables in nearest enclosing scope (not global)"
+  },
+  {
+    "id": "cse_py_31",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Which data type is 'True'?",
+    "options": [
+      "str",
+      "bool",
+      "int",
+      "float"
+    ],
+    "answer": "bool"
+  },
+  {
+    "id": "cse_py_32",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Wait, 5 / 2 in Python 3 is?",
+    "options": [
+      "2.0",
+      "3",
+      "2.5",
+      "2"
+    ],
+    "answer": "2.5"
+  },
+  {
+    "id": "cse_py_33",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Which is NOT a keyword?",
+    "options": [
+      "with",
+      "eval",
+      "finally",
+      "assert"
+    ],
+    "answer": "eval"
+  },
+  {
+    "id": "cse_py_34",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "How do you start a block of code?",
+    "options": [
+      "Indentation",
+      "Brackets",
+      "Quotes",
+      "Parentheses"
+    ],
+    "answer": "Indentation"
+  },
+  {
+    "id": "cse_py_35",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Extension of python file?",
+    "options": [
+      ".python",
+      ".pt",
+      ".pyt",
+      ".py"
+    ],
+    "answer": ".py"
+  },
+  {
+    "id": "cse_py_36",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What happens if 'list1 = [1, 2]' and 'list2 = list1'?",
+    "options": [
+      "Separate clones",
+      "Error",
+      "None",
+      "Both point to same list"
+    ],
+    "answer": "Both point to same list"
+  },
+  {
+    "id": "cse_py_37",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "How to clone a list 'L'?",
+    "options": [
+      "clone(L)",
+      "L[:]",
+      "copy(L) strictly",
+      "L"
+    ],
+    "answer": "L[:]"
+  },
+  {
+    "id": "cse_py_38",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "Result of 'hello'.find('e')?",
+    "options": [
+      "0",
+      "1",
+      "Error",
+      "2"
+    ],
+    "answer": "1"
+  },
+  {
+    "id": "cse_py_39",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Map' function?",
+    "options": [
+      "Finds location",
+      "Draws a map",
+      "Applies function to all items in input list",
+      "None"
+    ],
+    "answer": "Applies function to all items in input list"
+  },
+  {
+    "id": "cse_py_40",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Intermediate",
+    "question": "What is 'Filter' function?",
+    "options": [
+      "None",
+      "Cleans screen",
+      "Deletes data",
+      "Constructs iterator from elements where function is true"
+    ],
+    "answer": "Constructs iterator from elements where function is true"
+  },
+  {
+    "id": "cse_py_41",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What is __slots__ for?",
+    "options": [
+      "Restricting attribute creation to save memory",
+      "None",
+      "Fast runtime",
+      "Adding more data"
+    ],
+    "answer": "Restricting attribute creation to save memory"
+  },
+  {
+    "id": "cse_py_42",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "Problem: Circular dependency. How to fix?",
+    "options": [
+      "Use global",
+      "None",
+      "Delete files",
+      "Import inside function or refactor"
+    ],
+    "answer": "Import inside function or refactor"
+  },
+  {
+    "id": "cse_py_43",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What is 'weakref'?",
+    "options": [
+      "Static ref",
+      "A broken pointer",
+      "None",
+      "Reference that doesn't prevent garbage collection"
+    ],
+    "answer": "Reference that doesn't prevent garbage collection"
+  },
+  {
+    "id": "cse_py_44",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "Difference: multiprocessing vs threading?",
+    "options": [
+      "Process is for UI",
+      "Thread is faster strictly",
+      "Same strictly",
+      "Process has separate memory, thread shares memory"
+    ],
+    "answer": "Process has separate memory, thread shares memory"
+  },
+  {
+    "id": "cse_py_45",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Advanced",
+    "question": "What is a descriptor?",
+    "options": [
+      "Object that manages attribute access (__get__, __set__)",
+      "A text tool",
+      "None",
+      "Drawing tool"
+    ],
+    "answer": "Object that manages attribute access (__get__, __set__)"
+  },
+  {
+    "id": "cse_py_46",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Valid variable name?",
+    "options": [
+      "2myvar",
+      "_my_var",
+      "my var",
+      "my-var"
+    ],
+    "answer": "_my_var"
+  },
+  {
+    "id": "cse_py_47",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Wait, what is 'break' for?",
+    "options": [
+      "Exit the current loop",
+      "None",
+      "Stop the whole program",
+      "Pause for 1 sec"
+    ],
+    "answer": "Exit the current loop"
+  },
+  {
+    "id": "cse_py_48",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "What is 'continue' for?",
+    "options": [
+      "Skip the current iteration",
+      "Restart PC",
+      "Exit loop",
+      "None"
+    ],
+    "answer": "Skip the current iteration"
+  },
+  {
+    "id": "cse_py_49",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Does Python use semi-colons?",
+    "options": [
+      "Yes strictly",
+      "None",
+      "Optional (No by convention)",
+      "Never"
+    ],
+    "answer": "Optional (No by convention)"
+  },
+  {
+    "id": "cse_py_50",
+    "branch": "CSE",
+    "subject": "Python",
+    "level": "Beginner",
+    "question": "Is Python compiled or interpreted?",
+    "options": [
+      "Neither",
+      "Normally interpreted",
+      "None",
+      "Normally compiled"
+    ],
+    "answer": "Normally interpreted"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_cp_01",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Who developed C++?",
+    "options": [
+      "Bjarne Stroustrup",
+      "James Gosling",
+      "Dennis Ritchie",
+      "Bill Gates"
+    ],
+    "answer": "Bjarne Stroustrup"
+  },
+  {
+    "id": "cse_cp_02",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Which header for I/O?",
+    "options": [
+      "<stdio.h>",
+      "<output>",
+      "<input>",
+      "<iostream>"
+    ],
+    "answer": "<iostream>"
+  },
+  {
+    "id": "cse_cp_03",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Operator for input?",
+    "options": [
+      ">>",
+      "<<",
+      "||",
+      "&&"
+    ],
+    "answer": ">>"
+  },
+  {
+    "id": "cse_cp_04",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Operator for output?",
+    "options": [
+      "*",
+      ">>",
+      "::",
+      "<<"
+    ],
+    "answer": "<<"
+  },
+  {
+    "id": "cse_cp_05",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "How to end a line in C++?",
+    "options": [
+      "none",
+      "kill",
+      "endl or \\n",
+      "stop"
+    ],
+    "answer": "endl or \\n"
+  },
+  {
+    "id": "cse_cp_06",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Valid variable name?",
+    "options": [
+      "_myVar",
+      "2myvar",
+      "my var",
+      "my-var"
+    ],
+    "answer": "_myVar"
+  },
+  {
+    "id": "cse_cp_07",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Is C++ case sensitive?",
+    "options": [
+      "Yes",
+      "No",
+      "Partially",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_cp_08",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Wait, what is 'cin'?",
+    "options": [
+      "Standard integer",
+      "A type of loop",
+      "None",
+      "Standard input stream"
+    ],
+    "answer": "Standard input stream"
+  },
+  {
+    "id": "cse_cp_09",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "What is 'cout'?",
+    "options": [
+      "None",
+      "Standard out strictly",
+      "A console tool",
+      "Standard output stream"
+    ],
+    "answer": "Standard output stream"
+  },
+  {
+    "id": "cse_cp_10",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Extension for C++ file?",
+    "options": [
+      "None",
+      ".cpp",
+      ".cx",
+      ".c"
+    ],
+    "answer": ".cpp"
+  },
+  {
+    "id": "cse_cp_11",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Class'?",
+    "options": [
+      "A school room strictly",
+      "A type of function",
+      "None",
+      "User defined data type containing members"
+    ],
+    "answer": "User defined data type containing members"
+  },
+  {
+    "id": "cse_cp_12",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Access specifier: 'private' means?",
+    "options": [
+      "Only accessible within same class",
+      "None",
+      "Public access strictly",
+      "Accessible everywhere"
+    ],
+    "answer": "Only accessible within same class"
+  },
+  {
+    "id": "cse_cp_13",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "What is a 'Pointer'?",
+    "options": [
+      "None",
+      "A mouse cursor strictly",
+      "Variable storing memory address of another",
+      "A finger tool"
+    ],
+    "answer": "Variable storing memory address of another"
+  },
+  {
+    "id": "cse_cp_14",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Difference: Class vs Struct (C++)?",
+    "options": [
+      "Default access (Private in Class, Public in Struct)",
+      "None",
+      "Same strictly",
+      "Struct has no methods"
+    ],
+    "answer": "Default access (Private in Class, Public in Struct)"
+  },
+  {
+    "id": "cse_cp_15",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "What is 'Constructor'?",
+    "options": [
+      "A builder strictly",
+      "None",
+      "A destroyer strictly",
+      "Special method to initialize objects"
+    ],
+    "answer": "Special method to initialize objects"
+  },
+  {
+    "id": "cse_cp_16",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "What is 'Inheritance'?",
+    "options": [
+      "Drawing lines",
+      "Class deriving properties from another",
+      "Wealth collection strictly",
+      "None"
+    ],
+    "answer": "Class deriving properties from another"
+  },
+  {
+    "id": "cse_cp_17",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Virtual' function?",
+    "options": [
+      "None",
+      "A fake function strictly",
+      "A fast function",
+      "Function that can be overridden in derived class"
+    ],
+    "answer": "Function that can be overridden in derived class"
+  },
+  {
+    "id": "cse_cp_18",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Operator ': :' for?",
+    "options": [
+      "Math division strictly",
+      "None",
+      "Double dot",
+      "Scope Resolution"
+    ],
+    "answer": "Scope Resolution"
+  },
+  {
+    "id": "cse_cp_19",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "What is 'Recursion'?",
+    "options": [
+      "None",
+      "Function calling itself",
+      "Function calling parent",
+      "Loop strictly"
+    ],
+    "answer": "Function calling itself"
+  },
+  {
+    "id": "cse_cp_20",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Friend function purpose?",
+    "options": [
+      "Public function strictly",
+      "Function that can access private/protected members",
+      "None",
+      "Function with good vibes strictly"
+    ],
+    "answer": "Function that can access private/protected members"
+  },
+  {
+    "id": "cse_cp_21",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Wait, what is STL?",
+    "options": [
+      "None",
+      "Standard Template Library",
+      "Simple Tech Link",
+      "Static Tool List"
+    ],
+    "answer": "Standard Template Library"
+  },
+  {
+    "id": "cse_cp_22",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Explain 'Template' in C++?",
+    "options": [
+      "Feature for generic programming (classes/functions)",
+      "A copy of code",
+      "None",
+      "A UI layout strictly"
+    ],
+    "answer": "Feature for generic programming (classes/functions)"
+  },
+  {
+    "id": "cse_cp_23",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Scenario: Smart pointers needed. Why?",
+    "options": [
+      "Using AI pointers",
+      "None",
+      "Fast pointers strictly",
+      "Automatic memory management (no leaks)"
+    ],
+    "answer": "Automatic memory management (no leaks)"
+  },
+  {
+    "id": "cse_cp_24",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Wait, what is 'RAII'?",
+    "options": [
+      "None",
+      "Resource Acquisition Is Initialization",
+      "Run All Internal Inputs",
+      "Random Access Internal Info"
+    ],
+    "answer": "Resource Acquisition Is Initialization"
+  },
+  {
+    "id": "cse_cp_25",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Explain 'Move Semantics' (C++11)?",
+    "options": [
+      "None",
+      "Moving the cursor strictly",
+      "Moving files",
+      "Transferring resources instead of copying (std::move)"
+    ],
+    "answer": "Transferring resources instead of copying (std::move)"
+  },
+  {
+    "id": "cse_cp_26",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Result of 'sizeof' on empty class?",
+    "options": [
+      "1 (usually)",
+      "Error",
+      "0",
+      "None"
+    ],
+    "answer": "1 (usually)"
+  },
+  {
+    "id": "cse_cp_27",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Wait, what is 'Lambda' in C++11?",
+    "options": [
+      "Anonymous function object [capture](params){body}",
+      "A UI layout",
+      "None",
+      "A math tool strictly"
+    ],
+    "answer": "Anonymous function object [capture](params){body}"
+  },
+  {
+    "id": "cse_cp_28",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Wait, what is lvalue vs rvalue?",
+    "options": [
+      "Same strictly",
+      "None",
+      "lvalue has persistent memory, rvalue is temporary",
+      "rvalue has memory strictly"
+    ],
+    "answer": "lvalue has persistent memory, rvalue is temporary"
+  },
+  {
+    "id": "cse_cp_29",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "What is 'const_cast' used for?",
+    "options": [
+      "To make variable static",
+      "None",
+      "To convert to int strictly",
+      "To remove const-ness from variable"
+    ],
+    "answer": "To remove const-ness from variable"
+  },
+  {
+    "id": "cse_cp_30",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Scenario: Memory leak suspected. Tool?",
+    "options": [
+      "Valgrind / AddressSanitizer",
+      "None",
+      "Excel",
+      "Paint strictly"
+    ],
+    "answer": "Valgrind / AddressSanitizer"
+  },
+  {
+    "id": "cse_cp_31",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Which loop runs at least once?",
+    "options": [
+      "for",
+      "do-while",
+      "none",
+      "while"
+    ],
+    "answer": "do-while"
+  },
+  {
+    "id": "cse_cp_32",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Wait, 10 / 3 in C++ is?",
+    "options": [
+      "Error",
+      "2",
+      "3",
+      "3.33"
+    ],
+    "answer": "3"
+  },
+  {
+    "id": "cse_cp_33",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "What is 'bool' default size?",
+    "options": [
+      "None",
+      "8 bits strictly",
+      "4 bytes",
+      "1 byte (usually)"
+    ],
+    "answer": "1 byte (usually)"
+  },
+  {
+    "id": "cse_cp_34",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Which is a comment style?",
+    "options": [
+      "--",
+      "None",
+      "##",
+      "// and /* */"
+    ],
+    "answer": "// and /* */"
+  },
+  {
+    "id": "cse_cp_35",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Wait, what is 'main()'?",
+    "options": [
+      "Entrance point of program",
+      "A math function strictly",
+      "A data type",
+      "None"
+    ],
+    "answer": "Entrance point of program"
+  },
+  {
+    "id": "cse_cp_36",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "What is 'this' pointer?",
+    "options": [
+      "Points to parent",
+      "Points to current object of the class",
+      "Points to zero strictly",
+      "None"
+    ],
+    "answer": "Points to current object of the class"
+  },
+  {
+    "id": "cse_cp_37",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Overloading'?",
+    "options": [
+      "Error in memory",
+      "Multiple functions with same name but different params",
+      "None",
+      "A fast run strictly"
+    ],
+    "answer": "Multiple functions with same name but different params"
+  },
+  {
+    "id": "cse_cp_38",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "What is 'Encapsulation'?",
+    "options": [
+      "Deleting code",
+      "None",
+      "Hiding files strictly",
+      "Binding data and methods into single unit"
+    ],
+    "answer": "Binding data and methods into single unit"
+  },
+  {
+    "id": "cse_cp_39",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "Explain 'Abstraction'?",
+    "options": [
+      "Removing code",
+      "Detailed drawing strictly",
+      "None",
+      "Hiding internal details and showing only functionality"
+    ],
+    "answer": "Hiding internal details and showing only functionality"
+  },
+  {
+    "id": "cse_cp_40",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Intermediate",
+    "question": "What is 'Static' member?",
+    "options": [
+      "Fast member",
+      "None",
+      "Shared by all objects of the class",
+      "Cannot be changed strictly"
+    ],
+    "answer": "Shared by all objects of the class"
+  },
+  {
+    "id": "cse_cp_41",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "What is 'Virtual Destructor'?",
+    "options": [
+      "A fake destructor strictly",
+      "Ensures correct derived class destructor is called via base pointer",
+      "None",
+      "Static destructor"
+    ],
+    "answer": "Ensures correct derived class destructor is called via base pointer"
+  },
+  {
+    "id": "cse_cp_42",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Wait, 'Diamond Problem' solution?",
+    "options": [
+      "Deleting class",
+      "None",
+      "Virtual Inheritance",
+      "More code strictly"
+    ],
+    "answer": "Virtual Inheritance"
+  },
+  {
+    "id": "cse_cp_43",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "What is 'SFINAE'?",
+    "options": [
+      "Substitution Failure Is Not An Error",
+      "Simple Fast Info Nearly Any Edition",
+      "None",
+      "Software For Internal Analog Electronics"
+    ],
+    "answer": "Substitution Failure Is Not An Error"
+  },
+  {
+    "id": "cse_cp_44",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "What is 'std::unique_ptr'?",
+    "options": [
+      "None",
+      "Shared pointer",
+      "Smart pointer with exclusive ownership",
+      "A pointer to one list"
+    ],
+    "answer": "Smart pointer with exclusive ownership"
+  },
+  {
+    "id": "cse_cp_45",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Advanced",
+    "question": "Wait, what is 'std::shared_ptr'?",
+    "options": [
+      "Pointer for public files",
+      "Smart pointer with reference counting",
+      "None",
+      "A weak ref"
+    ],
+    "answer": "Smart pointer with reference counting"
+  },
+  {
+    "id": "cse_cp_46",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "What is a 'Var'?",
+    "options": [
+      "None",
+      "A car strictly",
+      "Placeholder for data",
+      "A string strictly"
+    ],
+    "answer": "Placeholder for data"
+  },
+  {
+    "id": "cse_cp_47",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Wait, is C++ OOP?",
+    "options": [
+      "Only for UI",
+      "Yes (mostly)",
+      "None",
+      "No strictly"
+    ],
+    "answer": "Yes (mostly)"
+  },
+  {
+    "id": "cse_cp_48",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Keyword to return value?",
+    "options": [
+      "exit",
+      "send",
+      "return",
+      "stop"
+    ],
+    "answer": "return"
+  },
+  {
+    "id": "cse_cp_49",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "What is 'void'?",
+    "options": [
+      "No return value",
+      "Fast tool",
+      "None",
+      "Empty memory strictly"
+    ],
+    "answer": "No return value"
+  },
+  {
+    "id": "cse_cp_50",
+    "branch": "CSE",
+    "subject": "C++",
+    "level": "Beginner",
+    "question": "Wait, is C++ fast?",
+    "options": [
+      "No strictly",
+      "None",
+      "Only for mobile",
+      "Yes (close to hardware)"
+    ],
+    "answer": "Yes (close to hardware)"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_ja_01",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Who developed Java?",
+    "options": [
+      "Microsoft",
+      "IBM",
+      "Sun Microsystems",
+      "Google"
+    ],
+    "answer": "Sun Microsystems"
+  },
+  {
+    "id": "cse_ja_02",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Which keyword is used to create a class?",
+    "options": [
+      "Class",
+      "new",
+      "class",
+      "define"
+    ],
+    "answer": "class"
+  },
+  {
+    "id": "cse_ja_03",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Main method signature?",
+    "options": [
+      "void main()",
+      "public static void main(String[] args)",
+      "static void main()",
+      "None"
+    ],
+    "answer": "public static void main(String[] args)"
+  },
+  {
+    "id": "cse_ja_04",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "What is 'byte' range?",
+    "options": [
+      "0 to 255",
+      "-128 to 127",
+      "None",
+      "-32768 to 32767"
+    ],
+    "answer": "-128 to 127"
+  },
+  {
+    "id": "cse_ja_05",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "How to print in Java?",
+    "options": [
+      "print()",
+      "printf()",
+      "Console.Write()",
+      "System.out.println()"
+    ],
+    "answer": "System.out.println()"
+  },
+  {
+    "id": "cse_ja_06",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Is Java platform independent?",
+    "options": [
+      "Yes (due to JVM)",
+      "None",
+      "No",
+      "Only on Windows"
+    ],
+    "answer": "Yes (due to JVM)"
+  },
+  {
+    "id": "cse_ja_07",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Keyword for inheritance?",
+    "options": [
+      "inherits",
+      "implements",
+      "extends",
+      "using"
+    ],
+    "answer": "extends"
+  },
+  {
+    "id": "cse_ja_08",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Wait, what is 'this' keyword?",
+    "options": [
+      "None",
+      "Refers to parent",
+      "Refers to current object",
+      "Refers to class"
+    ],
+    "answer": "Refers to current object"
+  },
+  {
+    "id": "cse_ja_09",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Which is NOT a primitive type?",
+    "options": [
+      "char",
+      "String",
+      "boolean",
+      "int"
+    ],
+    "answer": "String"
+  },
+  {
+    "id": "cse_ja_10",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Constructor name must?",
+    "options": [
+      "Be 'init'",
+      "Be 'start'",
+      "None",
+      "Match the class name"
+    ],
+    "answer": "Match the class name"
+  },
+  {
+    "id": "cse_ja_11",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Interface'?",
+    "options": [
+      "None",
+      "Fully abstract class (blueprint)",
+      "A GUI strictly",
+      "A member variable"
+    ],
+    "answer": "Fully abstract class (blueprint)"
+  },
+  {
+    "id": "cse_ja_12",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Polymorphism types?",
+    "options": [
+      "Compile-time and Runtime",
+      "None",
+      "Fast and Slow",
+      "Input and Output"
+    ],
+    "answer": "Compile-time and Runtime"
+  },
+  {
+    "id": "cse_ja_13",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "What is 'abstract' class?",
+    "options": [
+      "Class that cannot be instantiated",
+      "A simple class",
+      "A static class",
+      "None"
+    ],
+    "answer": "Class that cannot be instantiated"
+  },
+  {
+    "id": "cse_ja_14",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Difference: Array vs ArrayList?",
+    "options": [
+      "None",
+      "Array is for objects only",
+      "ArrayList is dynamic, Array is fixed",
+      "Same strictly"
+    ],
+    "answer": "ArrayList is dynamic, Array is fixed"
+  },
+  {
+    "id": "cse_ja_15",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Exception Handling'?",
+    "options": [
+      "Ignoring bugs",
+      "None",
+      "Deleting errors strictly",
+      "Using try-catch blocks"
+    ],
+    "answer": "Using try-catch blocks"
+  },
+  {
+    "id": "cse_ja_16",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "What is 'super' for?",
+    "options": [
+      "Refers to parent class objects",
+      "None",
+      "Refers to main",
+      "A powerful class"
+    ],
+    "answer": "Refers to parent class objects"
+  },
+  {
+    "id": "cse_ja_17",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Final keyword on class means?",
+    "options": [
+      "Class cannot be instantiated",
+      "None",
+      "Method is final",
+      "Class cannot be inherited"
+    ],
+    "answer": "Class cannot be inherited"
+  },
+  {
+    "id": "cse_ja_18",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Wait, Static method can't use?",
+    "options": [
+      "'this' or 'super'",
+      "None",
+      "Integer args",
+      "Static variables"
+    ],
+    "answer": "'this' or 'super'"
+  },
+  {
+    "id": "cse_ja_19",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Garbage Collection (GC)?",
+    "options": [
+      "Manual delete",
+      "Automatic memory management",
+      "None",
+      "Cleaning the office strictly"
+    ],
+    "answer": "Automatic memory management"
+  },
+  {
+    "id": "cse_ja_20",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Wrapper classes?",
+    "options": [
+      "A type of loop",
+      "Classes for primitive types (e.g. Integer)",
+      "None",
+      "Outer classes strictly"
+    ],
+    "answer": "Classes for primitive types (e.g. Integer)"
+  },
+  {
+    "id": "cse_ja_21",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Wait, what is JVM, JRE, JDK?",
+    "options": [
+      "JDK > JRE > JVM",
+      "JRE > JDK > JVM",
+      "None",
+      "Same things"
+    ],
+    "answer": "JDK > JRE > JVM"
+  },
+  {
+    "id": "cse_ja_22",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Explain 'Reflection' in Java?",
+    "options": [
+      "A bug in memory",
+      "Ability of program to examine/modify itself at runtime",
+      "None",
+      "Mirroring code strictly"
+    ],
+    "answer": "Ability of program to examine/modify itself at runtime"
+  },
+  {
+    "id": "cse_ja_23",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Scenario: Thread synchronization needed. Use?",
+    "options": [
+      "'synchronized' keyword or Locks",
+      "None",
+      "Volatile only",
+      "Static variables"
+    ],
+    "answer": "'synchronized' keyword or Locks"
+  },
+  {
+    "id": "cse_ja_24",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "What is 'volatile' keyword?",
+    "options": [
+      "Fast changing volume",
+      "A static final variable",
+      "Variable is read from main memory, not cache",
+      "None"
+    ],
+    "answer": "Variable is read from main memory, not cache"
+  },
+  {
+    "id": "cse_ja_25",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Java 8: What is 'Stream API'?",
+    "options": [
+      "Music streaming strictly",
+      "None",
+      "Process collections of objects in functional way",
+      "Reading files only"
+    ],
+    "answer": "Process collections of objects in functional way"
+  },
+  {
+    "id": "cse_ja_26",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Explain 'Lambda Expressions' (Java 8)?",
+    "options": [
+      "Concise way to represent functional interface",
+      "Greek text",
+      "None",
+      "Math formulas strictly"
+    ],
+    "answer": "Concise way to represent functional interface"
+  },
+  {
+    "id": "cse_ja_27",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "What is 'Diamond Problem'?",
+    "options": [
+      "Multiple inheritance ambiguity (solved by interfaces)",
+      "A bug in jewelry app strictly",
+      "None",
+      "Hard problem in math"
+    ],
+    "answer": "Multiple inheritance ambiguity (solved by interfaces)"
+  },
+  {
+    "id": "cse_ja_28",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Memory leaks in Java?",
+    "options": [
+      "Objects still referenced but no longer needed",
+      "Slow PC strictly",
+      "RAM falling out strictly",
+      "None"
+    ],
+    "answer": "Objects still referenced but no longer needed"
+  },
+  {
+    "id": "cse_ja_29",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Wait, 'equals()' vs '==' for Strings?",
+    "options": [
+      "'==' is better strictly",
+      "Same strictly",
+      "'equals()' checks content, '==' checks reference",
+      "None"
+    ],
+    "answer": "'equals()' checks content, '==' checks reference"
+  },
+  {
+    "id": "cse_ja_30",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Java Generics purpose?",
+    "options": [
+      "Writing general code strictly",
+      "None",
+      "Stronger type checks at compile time",
+      "Making code slow"
+    ],
+    "answer": "Stronger type checks at compile time"
+  },
+  {
+    "id": "cse_ja_31",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Default value of 'boolean'?",
+    "options": [
+      "true",
+      "0",
+      "null",
+      "false"
+    ],
+    "answer": "false"
+  },
+  {
+    "id": "cse_ja_32",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Wait, 10 + 20 + 'Java' is?",
+    "options": [
+      "Error",
+      "Java30",
+      "1020Java",
+      "30Java"
+    ],
+    "answer": "30Java"
+  },
+  {
+    "id": "cse_ja_33",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "How to find array length?",
+    "options": [
+      "None",
+      "array.size()",
+      "len(array)",
+      "array.length"
+    ],
+    "answer": "array.length"
+  },
+  {
+    "id": "cse_ja_34",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Which is an access modifier?",
+    "options": [
+      "final",
+      "void",
+      "static",
+      "private"
+    ],
+    "answer": "private"
+  },
+  {
+    "id": "cse_ja_35",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Can main be overloaded?",
+    "options": [
+      "Only for strings",
+      "None",
+      "No",
+      "Yes (but JVM only runs standard one)"
+    ],
+    "answer": "Yes (but JVM only runs standard one)"
+  },
+  {
+    "id": "cse_ja_36",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Can we override static methods?",
+    "options": [
+      "Yes",
+      "No (Method Hiding instead)",
+      "None",
+      "Depends"
+    ],
+    "answer": "No (Method Hiding instead)"
+  },
+  {
+    "id": "cse_ja_37",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Inner Class'?",
+    "options": [
+      "Hidden class strictly",
+      "Class defined inside another class",
+      "Private class strictly",
+      "None"
+    ],
+    "answer": "Class defined inside another class"
+  },
+  {
+    "id": "cse_ja_38",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "'finally' block runs?",
+    "options": [
+      "None",
+      "Only on error",
+      "Always (after try-catch)",
+      "Only on success"
+    ],
+    "answer": "Always (after try-catch)"
+  },
+  {
+    "id": "cse_ja_39",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "What is 'Enum'?",
+    "options": [
+      "An engine strictly",
+      "None",
+      "Special data type for group of constants",
+      "A list of numbers"
+    ],
+    "answer": "Special data type for group of constants"
+  },
+  {
+    "id": "cse_ja_40",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Intermediate",
+    "question": "'public' access means?",
+    "options": [
+      "Visible everywhere",
+      "None",
+      "Only in same file",
+      "Only in same package"
+    ],
+    "answer": "Visible everywhere"
+  },
+  {
+    "id": "cse_ja_41",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Scenario: Large text processing. Use?",
+    "options": [
+      "None",
+      "StringBuilder / StringBuffer",
+      "String only strictly",
+      "char[] strictly"
+    ],
+    "answer": "StringBuilder / StringBuffer"
+  },
+  {
+    "id": "cse_ja_42",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Wait, difference: throw vs throws?",
+    "options": [
+      "Same strictly",
+      "'throws' is for errors strictly",
+      "'throw' is to trigger, 'throws' is in signature",
+      "None"
+    ],
+    "answer": "'throw' is to trigger, 'throws' is in signature"
+  },
+  {
+    "id": "cse_ja_43",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "Wait, what is 'Marker Interface'?",
+    "options": [
+      "A drawing tool",
+      "A static interface",
+      "None",
+      "Interface with no methods (e.g. Serializable)"
+    ],
+    "answer": "Interface with no methods (e.g. Serializable)"
+  },
+  {
+    "id": "cse_ja_44",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "What is 'ClassLoader'?",
+    "options": [
+      "None",
+      "Fast run tool",
+      "A file reader strictly",
+      "System to load classes into JVM"
+    ],
+    "answer": "System to load classes into JVM"
+  },
+  {
+    "id": "cse_ja_45",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Advanced",
+    "question": "JIT compiler purpose?",
+    "options": [
+      "Compiles bytecode to machine code at runtime for speed",
+      "Coding tool",
+      "Just In Time delivery strictly",
+      "None"
+    ],
+    "answer": "Compiles bytecode to machine code at runtime for speed"
+  },
+  {
+    "id": "cse_ja_46",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Java is case sensitive?",
+    "options": [
+      "None",
+      "No",
+      "Partially",
+      "Yes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_ja_47",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Keyword to import package?",
+    "options": [
+      "import",
+      "package",
+      "include",
+      "using"
+    ],
+    "answer": "import"
+  },
+  {
+    "id": "cse_ja_48",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "What is a variable?",
+    "options": [
+      "None",
+      "A type of gear",
+      "Memory location for data storage",
+      "A math symbol strictly"
+    ],
+    "answer": "Memory location for data storage"
+  },
+  {
+    "id": "cse_ja_49",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Wait, syntax to inherit interface?",
+    "options": [
+      "implements",
+      "uses",
+      "extends",
+      "none"
+    ],
+    "answer": "implements"
+  },
+  {
+    "id": "cse_ja_50",
+    "branch": "CSE",
+    "subject": "Java",
+    "level": "Beginner",
+    "question": "Is Java 8 old?",
+    "options": [
+      "Still widely used in industry",
+      "Yes (museum tech)",
+      "No strictly",
+      "Coming soon"
+    ],
+    "answer": "Still widely used in industry"
+  }
+]

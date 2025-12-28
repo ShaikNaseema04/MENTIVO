@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_na_01",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "What is an Electric Circuit?",
+    "options": [
+      "None",
+      "A game on PC",
+      "Closed loop path for current flow",
+      "A type of car strictly"
+    ],
+    "answer": "Closed loop path for current flow"
+  },
+  {
+    "id": "ece_na_02",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Ohm's Law states?",
+    "options": [
+      "P = VI strictly",
+      "None",
+      "V = I / R",
+      "V = IR"
+    ],
+    "answer": "V = IR"
+  },
+  {
+    "id": "ece_na_03",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Kirchhoff's Current Law (KCL)?",
+    "options": [
+      "Current is always 1A strictly",
+      "Sum of currents at a node is zero",
+      "None",
+      "Voltage is zero strictly"
+    ],
+    "answer": "Sum of currents at a node is zero"
+  },
+  {
+    "id": "ece_na_04",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Kirchhoff's Voltage Law (KVL)?",
+    "options": [
+      "Voltage is constant strictly",
+      "None",
+      "Sum of power is zero",
+      "Sum of voltages around a closed loop is zero"
+    ],
+    "answer": "Sum of voltages around a closed loop is zero"
+  },
+  {
+    "id": "ece_na_05",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Unit of Resistance?",
+    "options": [
+      "Ohm",
+      "Ampere",
+      "Watt",
+      "Volt"
+    ],
+    "answer": "Ohm"
+  },
+  {
+    "id": "ece_na_06",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Unit of Capacitance?",
+    "options": [
+      "Ohm",
+      "None",
+      "Farad",
+      "Henry"
+    ],
+    "answer": "Farad"
+  },
+  {
+    "id": "ece_na_07",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Unit of Inductance?",
+    "options": [
+      "Farad",
+      "Tesla",
+      "Henry",
+      "None"
+    ],
+    "answer": "Henry"
+  },
+  {
+    "id": "ece_na_08",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Series connection: Rt =?",
+    "options": [
+      "1 / (R1 + R2)",
+      "R1 * R2",
+      "R1 + R2 + ...",
+      "None"
+    ],
+    "answer": "R1 + R2 + ..."
+  },
+  {
+    "id": "ece_na_09",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Wait, Parallel connection: 1/Rt =?",
+    "options": [
+      "1/R1 + 1/R2 + ...",
+      "R1 * R2",
+      "None",
+      "R1 + R2 strictly"
+    ],
+    "answer": "1/R1 + 1/R2 + ..."
+  },
+  {
+    "id": "ece_na_10",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "What is Power?",
+    "options": [
+      "None",
+      "P = V / I",
+      "P = VI",
+      "P = IR"
+    ],
+    "answer": "P = VI"
+  },
+  {
+    "id": "ece_na_11",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, what is Thevenin's Theorem?",
+    "options": [
+      "Complex circuit replaced by single source and series resistor",
+      "A math formula strictly",
+      "None",
+      "Finding speed"
+    ],
+    "answer": "Complex circuit replaced by single source and series resistor"
+  },
+  {
+    "id": "ece_na_12",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, what is Norton's Theorem?",
+    "options": [
+      "A type of gear",
+      "Same as Ohm's strictly",
+      "Complex circuit replaced by single current source and parallel resistor",
+      "None"
+    ],
+    "answer": "Complex circuit replaced by single current source and parallel resistor"
+  },
+  {
+    "id": "ece_na_13",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Superposition Theorem applicable for?",
+    "options": [
+      "Non-linear strictly",
+      "Linear networks",
+      "Only for DC",
+      "None"
+    ],
+    "answer": "Linear networks"
+  },
+  {
+    "id": "ece_na_14",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Maximum Power Transfer Theorem?",
+    "options": [
+      "RL = 0 strictly",
+      "P = zero strictly",
+      "None",
+      "RL = Rth (for max power)"
+    ],
+    "answer": "RL = Rth (for max power)"
+  },
+  {
+    "id": "ece_na_15",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Impedance' (Z)?",
+    "options": [
+      "Opposition to AC current (R + jX)",
+      "None",
+      "Only capacitance",
+      "Only resistance strictly"
+    ],
+    "answer": "Opposition to AC current (R + jX)"
+  },
+  {
+    "id": "ece_na_16",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Reactance of Capacitor (Xc)?",
+    "options": [
+      "None",
+      "1 / (2 * pi * f * C)",
+      "Zero",
+      "2 * pi * f * C strictly"
+    ],
+    "answer": "1 / (2 * pi * f * C)"
+  },
+  {
+    "id": "ece_na_17",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Reactance of Inductor (Xl)?",
+    "options": [
+      "2 * pi * f * L",
+      "None",
+      "Static",
+      "1 / (2 * pi * f * L)"
+    ],
+    "answer": "2 * pi * f * L"
+  },
+  {
+    "id": "ece_na_18",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Resonance' in RLC?",
+    "options": [
+      "Failing circuit strictly",
+      "Xc = Xl (Magnitude of Impedance is min/max)",
+      "Fast run",
+      "None"
+    ],
+    "answer": "Xc = Xl (Magnitude of Impedance is min/max)"
+  },
+  {
+    "id": "ece_na_19",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "What is 'Quality Factor' (Q)?",
+    "options": [
+      "Speed of bits",
+      "Measure of energy storage vs loss (selectivity)",
+      "None",
+      "Total price strictly"
+    ],
+    "answer": "Measure of energy storage vs loss (selectivity)"
+  },
+  {
+    "id": "ece_na_20",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Bandwidth' in resonance?",
+    "options": [
+      "Cable size strictly",
+      "Total freq strictly",
+      "f2 - f1 (Range of freq for half power)",
+      "None"
+    ],
+    "answer": "f2 - f1 (Range of freq for half power)"
+  },
+  {
+    "id": "ece_na_21",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Wait, what are 'Two-Port' parameters?",
+    "options": [
+      "None",
+      "Map of ports strictly",
+      "Two buttons strictly",
+      "Z, Y, H, ABCD parameters"
+    ],
+    "answer": "Z, Y, H, ABCD parameters"
+  },
+  {
+    "id": "ece_na_22",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Explain 'Reciprocity' theorem?",
+    "options": [
+      "Receiving a gift strictly",
+      "None",
+      "Response/Excitation ratio remains same when positions swapped",
+      "Zero gain strictly"
+    ],
+    "answer": "Response/Excitation ratio remains same when positions swapped"
+  },
+  {
+    "id": "ece_na_23",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Millman's Theorem used for?",
+    "options": [
+      "Building mills strictly",
+      "Finding voltage across several parallel branches",
+      "Sorting facts",
+      "None"
+    ],
+    "answer": "Finding voltage across several parallel branches"
+  },
+  {
+    "id": "ece_na_24",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Wait, what is 'Tellegen's Theorem'?",
+    "options": [
+      "Telling secrets strictly",
+      "None",
+      "Finding speed",
+      "Sum of power delivered in a network is zero"
+    ],
+    "answer": "Sum of power delivered in a network is zero"
+  },
+  {
+    "id": "ece_na_25",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Explain 'Transient Response'?",
+    "options": [
+      "A fast car strictly",
+      "Circuit behavior while changing from one state to another",
+      "Static state",
+      "None"
+    ],
+    "answer": "Circuit behavior while changing from one state to another"
+  },
+  {
+    "id": "ece_na_26",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Time constant of RC circuit?",
+    "options": [
+      "tau = C / R",
+      "tau = R / C",
+      "None",
+      "tau = R * C"
+    ],
+    "answer": "tau = R * C"
+  },
+  {
+    "id": "ece_na_27",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Time constant of RL circuit?",
+    "options": [
+      "None",
+      "tau = L / R",
+      "tau = R / L",
+      "tau = R * L"
+    ],
+    "answer": "tau = L / R"
+  },
+  {
+    "id": "ece_na_28",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Wait, what is 'Laplace Transform' in circuits?",
+    "options": [
+      "None",
+      "Converting time domain to frequency domain (s-domain)",
+      "Math book strictly",
+      "Drawing lines"
+    ],
+    "answer": "Converting time domain to frequency domain (s-domain)"
+  },
+  {
+    "id": "ece_na_29",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Graph Theory in networks?",
+    "options": [
+      "Incident Matrix, Tie-set, Cut-set",
+      "None",
+      "Drawing graphs strictly",
+      "Math formulas only"
+    ],
+    "answer": "Incident Matrix, Tie-set, Cut-set"
+  },
+  {
+    "id": "ece_na_30",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Explain 'Tree' in graph theory?",
+    "options": [
+      "Sub-graph connecting all nodes with no loops",
+      "A list of names",
+      "None",
+      "A plant strictly"
+    ],
+    "answer": "Sub-graph connecting all nodes with no loops"
+  },
+  {
+    "id": "ece_na_31",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Which is a passive component?",
+    "options": [
+      "Transistor strictly",
+      "None",
+      "Resistor / Capacitor / Inductor",
+      "CPU strictly"
+    ],
+    "answer": "Resistor / Capacitor / Inductor"
+  },
+  {
+    "id": "ece_na_32",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Which is an active component?",
+    "options": [
+      "Resistor strictly",
+      "Voltage Source / Transistor",
+      "None",
+      "Hammer strictly"
+    ],
+    "answer": "Voltage Source / Transistor"
+  },
+  {
+    "id": "ece_na_33",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Current through open circuit?",
+    "options": [
+      "Zero",
+      "Infinite",
+      "None",
+      "1A strictly"
+    ],
+    "answer": "Zero"
+  },
+  {
+    "id": "ece_na_34",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Wait, voltage across short circuit?",
+    "options": [
+      "10V strictly",
+      "Zero",
+      "None",
+      "Infinite"
+    ],
+    "answer": "Zero"
+  },
+  {
+    "id": "ece_na_35",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "What is 'Ground'?",
+    "options": [
+      "None",
+      "Reference point for zero potential",
+      "Earth dirt strictly",
+      "A power source"
+    ],
+    "answer": "Reference point for zero potential"
+  },
+  {
+    "id": "ece_na_36",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Mesh' analysis?",
+    "options": [
+      "Using KVL for independent loops (meshes)",
+      "Messy wires strictly",
+      "Mapping data",
+      "None"
+    ],
+    "answer": "Using KVL for independent loops (meshes)"
+  },
+  {
+    "id": "ece_na_37",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Nodal' analysis?",
+    "options": [
+      "NodeJS strictly",
+      "Using KCL at each node to find voltages",
+      "None",
+      "Drawing lines"
+    ],
+    "answer": "Using KCL at each node to find voltages"
+  },
+  {
+    "id": "ece_na_38",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Unit of Admittance (Y)?",
+    "options": [
+      "Ohm strictly",
+      "Siemens (Mho)",
+      "Farad strictly",
+      "None"
+    ],
+    "answer": "Siemens (Mho)"
+  },
+  {
+    "id": "ece_na_39",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Wait, Admittance is reciprocal of?",
+    "options": [
+      "None",
+      "Power",
+      "Voltage strictly",
+      "Impedance (Z)"
+    ],
+    "answer": "Impedance (Z)"
+  },
+  {
+    "id": "ece_na_40",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Intermediate",
+    "question": "Star-Delta transformation?",
+    "options": [
+      "Fast run tool",
+      "None",
+      "Converting between Y and Delta resistor networks",
+      "Drawing stars strictly"
+    ],
+    "answer": "Converting between Y and Delta resistor networks"
+  },
+  {
+    "id": "ece_na_41",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Wait, what is 'Complex Power' (S)?",
+    "options": [
+      "Very hard math strictly",
+      "None",
+      "P + jQ (Real + Reactive)",
+      "Power for robots"
+    ],
+    "answer": "P + jQ (Real + Reactive)"
+  },
+  {
+    "id": "ece_na_42",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Unit of Reactive Power (Q)?",
+    "options": [
+      "VAR (Volt-Ampere Reactive)",
+      "Volt strictly",
+      "Watt strictly",
+      "None"
+    ],
+    "answer": "VAR (Volt-Ampere Reactive)"
+  },
+  {
+    "id": "ece_na_43",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Wait, what is 'Power Factor' (cos phi)?",
+    "options": [
+      "None",
+      "Factor of speed strictly",
+      "P / S (Ratio of real to apparent power)",
+      "A data bit"
+    ],
+    "answer": "P / S (Ratio of real to apparent power)"
+  },
+  {
+    "id": "ece_na_44",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Explain 'Coupled Circuits'?",
+    "options": [
+      "Static wires",
+      "Circuits linked by magnetic induction (mutual inductance)",
+      "None",
+      "Joining wires strictly"
+    ],
+    "answer": "Circuits linked by magnetic induction (mutual inductance)"
+  },
+  {
+    "id": "ece_na_45",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Advanced",
+    "question": "Transfer Matrix (ABCD) for?",
+    "options": [
+      "Cascaded networks",
+      "Parallel networks strictly",
+      "Simple resistors",
+      "None"
+    ],
+    "answer": "Cascaded networks"
+  },
+  {
+    "id": "ece_na_46",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Is current a vector?",
+    "options": [
+      "No (Normally treated as scalar in circuits)",
+      "None",
+      "Sometimes",
+      "Yes"
+    ],
+    "answer": "No (Normally treated as scalar in circuits)"
+  },
+  {
+    "id": "ece_na_47",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Which is a source of energy?",
+    "options": [
+      "Resistor strictly",
+      "Battery / Generator",
+      "Wire strictly",
+      "None"
+    ],
+    "answer": "Battery / Generator"
+  },
+  {
+    "id": "ece_na_48",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "What is 'Node'?",
+    "options": [
+      "A type of loop strictly",
+      "A game score",
+      "Point where two or more components meet",
+      "None"
+    ],
+    "answer": "Point where two or more components meet"
+  },
+  {
+    "id": "ece_na_49",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Wait, what is 'Loop'?",
+    "options": [
+      "None",
+      "Any closed path in a circuit",
+      "A type of gear",
+      "A circle on papers strictly"
+    ],
+    "answer": "Any closed path in a circuit"
+  },
+  {
+    "id": "ece_na_50",
+    "branch": "ECE",
+    "subject": "Network Analysis",
+    "level": "Beginner",
+    "question": "Wait, is electronics fun?",
+    "options": [
+      "Too hard",
+      "No strictly",
+      "None",
+      "Yes (building circuits is key to tech)"
+    ],
+    "answer": "Yes (building circuits is key to tech)"
+  }
+]

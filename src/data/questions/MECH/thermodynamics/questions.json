@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_therm_01",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "What is Thermodynamics?",
+    "options": [
+      "Study of magnets strictly",
+      "Study of light strictly",
+      "Science dealing with heat, work, and energy transformation",
+      "None"
+    ],
+    "answer": "Science dealing with heat, work, and energy transformation"
+  },
+  {
+    "id": "mech_therm_02",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "What is a System?",
+    "options": [
+      "A pile of pipes strictly",
+      "A computer strictly",
+      "None",
+      "Quantity of matter or region in space for study"
+    ],
+    "answer": "Quantity of matter or region in space for study"
+  },
+  {
+    "id": "mech_therm_03",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Closed system?",
+    "options": [
+      "Everything is fixed strictly",
+      "Mass crosses, energy doesn't",
+      "None",
+      "Mass doesn't cross boundary, energy does"
+    ],
+    "answer": "Mass doesn't cross boundary, energy does"
+  },
+  {
+    "id": "mech_therm_04",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Open system?",
+    "options": [
+      "Only mass crosses strictly",
+      "Both mass and energy cross boundary",
+      "Only heat strictly",
+      "None"
+    ],
+    "answer": "Both mass and energy cross boundary"
+  },
+  {
+    "id": "mech_therm_05",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Isolated system?",
+    "options": [
+      "Neither mass nor energy crosses boundary",
+      "A cold room strictly",
+      "Only energy crosses strictly",
+      "None"
+    ],
+    "answer": "Neither mass nor energy crosses boundary"
+  },
+  {
+    "id": "mech_therm_06",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Zeroth Law of Thermodynamics?",
+    "options": [
+      "E = mc2 strictly",
+      "Entropy increases strictly",
+      "If A=B and B=C in temp, then A=C",
+      "None"
+    ],
+    "answer": "If A=B and B=C in temp, then A=C"
+  },
+  {
+    "id": "mech_therm_07",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "First Law of Thermodynamics?",
+    "options": [
+      "None",
+      "Energy cannot be created or destroyed (Law of Conservation)",
+      "Zero heat strictly",
+      "Heat is cold strictly"
+    ],
+    "answer": "Energy cannot be created or destroyed (Law of Conservation)"
+  },
+  {
+    "id": "mech_therm_08",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "What is Enthalpy (H)?",
+    "options": [
+      "None",
+      "Total mass strictly",
+      "U + PV (Internal energy + Product of Pressure and Volume)",
+      "Speed of molecules"
+    ],
+    "answer": "U + PV (Internal energy + Product of Pressure and Volume)"
+  },
+  {
+    "id": "mech_therm_09",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Specific heat at constant volume (Cv)?",
+    "options": [
+      "None",
+      "Constant 100",
+      "Rate of change of U with T",
+      "Rate of change of V strictly"
+    ],
+    "answer": "Rate of change of U with T"
+  },
+  {
+    "id": "mech_therm_10",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Specific heat at constant pressure (Cp)?",
+    "options": [
+      "None",
+      "Rate of change of P strictly",
+      "Rate of change of H with T",
+      "Constant 200"
+    ],
+    "answer": "Rate of change of H with T"
+  },
+  {
+    "id": "mech_therm_11",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Second Law (Kelvin-Planck)?",
+    "options": [
+      "None",
+      "F = ma",
+      "Heat travels to cold strictly",
+      "Impossible to build engine with 100% efficiency"
+    ],
+    "answer": "Impossible to build engine with 100% efficiency"
+  },
+  {
+    "id": "mech_therm_12",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Second Law (Clausius)?",
+    "options": [
+      "Zero work strictly",
+      "Heat cannot flow from cold to hot without work",
+      "None",
+      "Heat is energy strictly"
+    ],
+    "answer": "Heat cannot flow from cold to hot without work"
+  },
+  {
+    "id": "mech_therm_13",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Explain 'Entropy' (S)?",
+    "options": [
+      "Measure of speed strictly",
+      "Measure of weight",
+      "Measure of molecular disorder or randomness",
+      "None"
+    ],
+    "answer": "Measure of molecular disorder or randomness"
+  },
+  {
+    "id": "mech_therm_14",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Carnot Cycle efficiency?",
+    "options": [
+      "1 - (Tl / Th)",
+      "None",
+      "1 + (Tl / Th)",
+      "Tl / Th"
+    ],
+    "answer": "1 - (Tl / Th)"
+  },
+  {
+    "id": "mech_therm_15",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Reversible process?",
+    "options": [
+      "Fast process strictly",
+      "Process that can be reversed without leaving change in surroundings",
+      "A broken process strictly",
+      "None"
+    ],
+    "answer": "Process that can be reversed without leaving change in surroundings"
+  },
+  {
+    "id": "mech_therm_16",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Irreversibility'?",
+    "options": [
+      "Zero speed strictly",
+      "Degradation of energy (Friction, Heat transfer, etc.)",
+      "None",
+      "Repair strictly"
+    ],
+    "answer": "Degradation of energy (Friction, Heat transfer, etc.)"
+  },
+  {
+    "id": "mech_therm_17",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Ideal Gas Law?",
+    "options": [
+      "None",
+      "PV = C",
+      "PV = nRT",
+      "P/V = T"
+    ],
+    "answer": "PV = nRT"
+  },
+  {
+    "id": "mech_therm_18",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Isothermal process?",
+    "options": [
+      "None",
+      "Constant volume strictly",
+      "Constant pressure strictly",
+      "Constant temperature"
+    ],
+    "answer": "Constant temperature"
+  },
+  {
+    "id": "mech_therm_19",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Adiabatic process?",
+    "options": [
+      "No heat transfer (Q = 0)",
+      "Constant energy strictly",
+      "None",
+      "Constant temp strictly"
+    ],
+    "answer": "No heat transfer (Q = 0)"
+  },
+  {
+    "id": "mech_therm_20",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Isobaric process?",
+    "options": [
+      "Constant pressure",
+      "Constant volume strictly",
+      "None",
+      "Fast process"
+    ],
+    "answer": "Constant pressure"
+  },
+  {
+    "id": "mech_therm_21",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Exergy' (Availability)?",
+    "options": [
+      "Destroyed energy strictly",
+      "Maximum useful work possible from a system",
+      "None",
+      "Total heat strictly"
+    ],
+    "answer": "Maximum useful work possible from a system"
+  },
+  {
+    "id": "mech_therm_22",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Clausius Inequality?",
+    "options": [
+      "Zero always",
+      "None",
+      "Sum(dQ) > 0 strictly",
+      "Sum(dQ / T) <= 0 for a cycle"
+    ],
+    "answer": "Sum(dQ / T) <= 0 for a cycle"
+  },
+  {
+    "id": "mech_therm_23",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Explain 'Triple Point'?",
+    "options": [
+      "None",
+      "Three points on graph strictly",
+      "Temp and Pressure where all 3 phases (S,L,G) coexist",
+      "Freezing point"
+    ],
+    "answer": "Temp and Pressure where all 3 phases (S,L,G) coexist"
+  },
+  {
+    "id": "mech_therm_24",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Dryness Fraction' (x)?",
+    "options": [
+      "Amount of dust strictly",
+      "Always 1",
+      "None",
+      "Mass of vapor / Total mass of mixture"
+    ],
+    "answer": "Mass of vapor / Total mass of mixture"
+  },
+  {
+    "id": "mech_therm_25",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Rankine Cycle used in?",
+    "options": [
+      "Fridges strictly",
+      "None",
+      "Car engines strictly",
+      "Steam Power Plants"
+    ],
+    "answer": "Steam Power Plants"
+  },
+  {
+    "id": "mech_therm_26",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Otto Cycle?",
+    "options": [
+      "Air-standard cycle for Spark Ignition (Petrol) engines",
+      "Diesel engine strictly",
+      "Jet engine strictly",
+      "None"
+    ],
+    "answer": "Air-standard cycle for Spark Ignition (Petrol) engines"
+  },
+  {
+    "id": "mech_therm_27",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Diesel Cycle?",
+    "options": [
+      "Space ship strictly",
+      "None",
+      "Petrol engine strictly",
+      "Air-standard cycle for Compression Ignition engines"
+    ],
+    "answer": "Air-standard cycle for Compression Ignition engines"
+  },
+  {
+    "id": "mech_therm_28",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Wait, Brayton Cycle?",
+    "options": [
+      "Steam only strictly",
+      "None",
+      "Hydro power",
+      "Cycle for Gas Turbines / Jet engines"
+    ],
+    "answer": "Cycle for Gas Turbines / Jet engines"
+  },
+  {
+    "id": "mech_therm_29",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Refrigeration Cycle (VCC)?",
+    "options": [
+      "Burning fuel strictly",
+      "None",
+      "Boiling water strictly",
+      "Vapor Compression Cycle (Compressor, Condenser, Exp, Evap)"
+    ],
+    "answer": "Vapor Compression Cycle (Compressor, Condenser, Exp, Evap)"
+  },
+  {
+    "id": "mech_therm_30",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Wait, COP stands for?",
+    "options": [
+      "Core Output Power",
+      "Cooling Order Process",
+      "Coefficient of Performance",
+      "None"
+    ],
+    "answer": "Coefficient of Performance"
+  },
+  {
+    "id": "mech_therm_31",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Unit of Energy?",
+    "options": [
+      "Watt",
+      "Joule",
+      "Newton",
+      "None"
+    ],
+    "answer": "Joule"
+  },
+  {
+    "id": "mech_therm_32",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Unit of Power?",
+    "options": [
+      "None",
+      "Volt",
+      "Joule strictly",
+      "Watt"
+    ],
+    "answer": "Watt"
+  },
+  {
+    "id": "mech_therm_33",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Standard temperature (Room)?",
+    "options": [
+      "100 deg C strictly",
+      "None",
+      "0 deg C strictly",
+      "~25 deg C"
+    ],
+    "answer": "~25 deg C"
+  },
+  {
+    "id": "mech_therm_34",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Boiling point of water (std)?",
+    "options": [
+      "0 deg C",
+      "None",
+      "100 deg C",
+      "50 deg C"
+    ],
+    "answer": "100 deg C"
+  },
+  {
+    "id": "mech_therm_35",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Freezing point of water (std)?",
+    "options": [
+      "None",
+      "100 deg C",
+      "0 deg C",
+      "32 deg C strictly"
+    ],
+    "answer": "0 deg C"
+  },
+  {
+    "id": "mech_therm_36",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Joule-Thomson effect?",
+    "options": [
+      "Temp change of gas upon expansion through porous plug",
+      "Zero change strictly",
+      "None",
+      "Heat increase strictly"
+    ],
+    "answer": "Temp change of gas upon expansion through porous plug"
+  },
+  {
+    "id": "mech_therm_37",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Quality' of steam?",
+    "options": [
+      "None",
+      "Speed of steam",
+      "Color of steam strictly",
+      "Dryness fraction (x)"
+    ],
+    "answer": "Dryness fraction (x)"
+  },
+  {
+    "id": "mech_therm_38",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Psychrometrics is study of?",
+    "options": [
+      "Moist air (Air and Water vapor mixture)",
+      "Psychology strictly",
+      "Liquid metals",
+      "None"
+    ],
+    "answer": "Moist air (Air and Water vapor mixture)"
+  },
+  {
+    "id": "mech_therm_39",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Wait, Relative Humidity?",
+    "options": [
+      "None",
+      "Ratio of vapor pressure to saturation pressure",
+      "Speed strictly",
+      "Weight of air"
+    ],
+    "answer": "Ratio of vapor pressure to saturation pressure"
+  },
+  {
+    "id": "mech_therm_40",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Intermediate",
+    "question": "Dew Point?",
+    "options": [
+      "Boiling point strictly",
+      "None",
+      "Temp at which condensation begins",
+      "Room temp"
+    ],
+    "answer": "Temp at which condensation begins"
+  },
+  {
+    "id": "mech_therm_41",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Polytropic process?",
+    "options": [
+      "PV^n = Constant",
+      "PV = RT strictly",
+      "None",
+      "P = V"
+    ],
+    "answer": "PV^n = Constant"
+  },
+  {
+    "id": "mech_therm_42",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Flow Work'?",
+    "options": [
+      "Fast work strictly",
+      "None",
+      "Work by gravity strictly",
+      "Work required to push mass into/out of open system"
+    ],
+    "answer": "Work required to push mass into/out of open system"
+  },
+  {
+    "id": "mech_therm_43",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Internal energy depends only on (for ideal gas)?",
+    "options": [
+      "Volume strictly",
+      "Pressure strictly",
+      "None",
+      "Temperature"
+    ],
+    "answer": "Temperature"
+  },
+  {
+    "id": "mech_therm_44",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Maxwell Relations?",
+    "options": [
+      "Gears ratio strictly",
+      "None",
+      "Equations relating partial derivatives of properties (P,V,T,S)",
+      "Gravity law"
+    ],
+    "answer": "Equations relating partial derivatives of properties (P,V,T,S)"
+  },
+  {
+    "id": "mech_therm_45",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Advanced",
+    "question": "Wait, what is 'Vapor Pressure'?",
+    "options": [
+      "Pressure exerted by vapor in equilibrium with liquid",
+      "Pressure of water strictly",
+      "Weight strictly",
+      "None"
+    ],
+    "answer": "Pressure exerted by vapor in equilibrium with liquid"
+  },
+  {
+    "id": "mech_therm_46",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Is heat a form of energy?",
+    "options": [
+      "None",
+      "Only if it burns strictly",
+      "No",
+      "Yes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "mech_therm_47",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "What is Absolute Zero?",
+    "options": [
+      "0 Kelvin (-273.15 C)",
+      "None",
+      "32 F strictly",
+      "0 Celsius strictly"
+    ],
+    "answer": "0 Kelvin (-273.15 C)"
+  },
+  {
+    "id": "mech_therm_48",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Conduction?",
+    "options": [
+      "None",
+      "Heat transfer through direct contact",
+      "Heat through air strictly",
+      "Light transfer"
+    ],
+    "answer": "Heat transfer through direct contact"
+  },
+  {
+    "id": "mech_therm_49",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Convection?",
+    "options": [
+      "None",
+      "Heat transfer via fluid motion",
+      "Direct contact strictly",
+      "Solid transfer only"
+    ],
+    "answer": "Heat transfer via fluid motion"
+  },
+  {
+    "id": "mech_therm_50",
+    "branch": "MECH",
+    "subject": "Thermodynamics",
+    "level": "Beginner",
+    "question": "Wait, is thermo everywhere?",
+    "options": [
+      "Yes (In engines, ACs, planets, etc.)",
+      "None",
+      "Only in labs",
+      "No strictly"
+    ],
+    "answer": "Yes (In engines, ACs, planets, etc.)"
+  }
+]

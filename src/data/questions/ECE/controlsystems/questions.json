@@ -1,0 +1,674 @@
+[
+  {
+    "id": "ece_cs_01",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "What is a Control System?",
+    "options": [
+      "A type of PC strictly",
+      "None",
+      "System that manages or directs behavior of other systems",
+      "A power source"
+    ],
+    "answer": "System that manages or directs behavior of other systems"
+  },
+  {
+    "id": "ece_cs_02",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Open loop vs Closed loop?",
+    "options": [
+      "Closed loop uses feedback, Open loop doesn't",
+      "None",
+      "Open loop has feedback",
+      "Same strictly"
+    ],
+    "answer": "Closed loop uses feedback, Open loop doesn't"
+  },
+  {
+    "id": "ece_cs_03",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "What is 'Feedback'?",
+    "options": [
+      "Noise strictly",
+      "None",
+      "Output information used to adjust input",
+      "A loud sound"
+    ],
+    "answer": "Output information used to adjust input"
+  },
+  {
+    "id": "ece_cs_04",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "What is 'Transfer Function'?",
+    "options": [
+      "None",
+      "Moving files strictly",
+      "A math error",
+      "Ratio of Laplace transform of output to input"
+    ],
+    "answer": "Ratio of Laplace transform of output to input"
+  },
+  {
+    "id": "ece_cs_05",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Positive feedback results in?",
+    "options": [
+      "None",
+      "Stable behavior",
+      "Static output",
+      "Unstable behavior (usually)"
+    ],
+    "answer": "Unstable behavior (usually)"
+  },
+  {
+    "id": "ece_cs_06",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Block diagram reduction?",
+    "options": [
+      "Simplifying complex systems into single block",
+      "Deleting blocks strictly",
+      "Painting blocks",
+      "None"
+    ],
+    "answer": "Simplifying complex systems into single block"
+  },
+  {
+    "id": "ece_cs_07",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Summing point purpose?",
+    "options": [
+      "None",
+      "Multiply signals strictly",
+      "Start the system",
+      "Add or subtract signals"
+    ],
+    "answer": "Add or subtract signals"
+  },
+  {
+    "id": "ece_cs_08",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Wait, what is 'Unity Feedback'?",
+    "options": [
+      "High gain",
+      "Feedback gain H(s) = 1",
+      "None",
+      "Zero feedback"
+    ],
+    "answer": "Feedback gain H(s) = 1"
+  },
+  {
+    "id": "ece_cs_09",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Root Locus used for?",
+    "options": [
+      "Analyzing stability as gain varies",
+      "None",
+      "Finding roots strictly",
+      "Drawing circles"
+    ],
+    "answer": "Analyzing stability as gain varies"
+  },
+  {
+    "id": "ece_cs_10",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "What is a 'Pole'?",
+    "options": [
+      "A zero strictly",
+      "Values of 's' where transfer function goes to infinity",
+      "A wooden stick strictly",
+      "None"
+    ],
+    "answer": "Values of 's' where transfer function goes to infinity"
+  },
+  {
+    "id": "ece_cs_11",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is PID?",
+    "options": [
+      "None",
+      "Public-Info-Display",
+      "Power-Internal-Data",
+      "Proportional-Integral-Derivative controller"
+    ],
+    "answer": "Proportional-Integral-Derivative controller"
+  },
+  {
+    "id": "ece_cs_12",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Steady state error?",
+    "options": [
+      "Difference between output and input as time goes to infinity",
+      "Blink of an eye",
+      "A runtime error strictly",
+      "None"
+    ],
+    "answer": "Difference between output and input as time goes to infinity"
+  },
+  {
+    "id": "ece_cs_13",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Routh-Hurwitz criterion for?",
+    "options": [
+      "Finding speed",
+      "Determining stability from characteristic equation",
+      "Sorting numbers",
+      "None"
+    ],
+    "answer": "Determining stability from characteristic equation"
+  },
+  {
+    "id": "ece_cs_14",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Damping'?",
+    "options": [
+      "None",
+      "Speeding up strictly",
+      "Wetting the circuit strictly",
+      "Effect that reduces oscillations in system"
+    ],
+    "answer": "Effect that reduces oscillations in system"
+  },
+  {
+    "id": "ece_cs_15",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "State Space Representation?",
+    "options": [
+      "None",
+      "Math model of system as first-order diff equations",
+      "Drawing map of states strictly",
+      "Finding location"
+    ],
+    "answer": "Math model of system as first-order diff equations"
+  },
+  {
+    "id": "ece_cs_16",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Controllability'?",
+    "options": [
+      "None",
+      "Fast run",
+      "Ability to move system to any state with control inputs",
+      "Controlling workers strictly"
+    ],
+    "answer": "Ability to move system to any state with control inputs"
+  },
+  {
+    "id": "ece_cs_17",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Observability'?",
+    "options": [
+      "Watching machines strictly",
+      "Ability to determine state from output measurements",
+      "Vision system",
+      "None"
+    ],
+    "answer": "Ability to determine state from output measurements"
+  },
+  {
+    "id": "ece_cs_18",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Bode Plot purpose?",
+    "options": [
+      "Finding roots",
+      "Drawing maps strictly",
+      "Frequency response analysis (Magnitude/Phase)",
+      "None"
+    ],
+    "answer": "Frequency response analysis (Magnitude/Phase)"
+  },
+  {
+    "id": "ece_cs_21",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Wait, what is 'Nyquist Stability Criterion'?",
+    "options": [
+      "Sorting facts",
+      "Stability analysis using encirclements in complex plane",
+      "Finding speed strictly",
+      "None"
+    ],
+    "answer": "Stability analysis using encirclements in complex plane"
+  },
+  {
+    "id": "ece_cs_22",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Explain 'Phase Margin'?",
+    "options": [
+      "Extra phase shift needed to become unstable",
+      "None",
+      "Speed difference",
+      "A line on paperstrictly"
+    ],
+    "answer": "Extra phase shift needed to become unstable"
+  },
+  {
+    "id": "ece_cs_23",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Explain 'Gain Margin'?",
+    "options": [
+      "Extra gain needed to become unstable",
+      "Profit margin strictly",
+      "None",
+      "Time scale"
+    ],
+    "answer": "Extra gain needed to become unstable"
+  },
+  {
+    "id": "ece_cs_24",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Optimal Control Theory for?",
+    "options": [
+      "Best game score strictly",
+      "None",
+      "Finding control that minimizes a cost function (LQR)",
+      "Fast run"
+    ],
+    "answer": "Finding control that minimizes a cost function (LQR)"
+  },
+  {
+    "id": "ece_cs_25",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Wait, what is 'Fuzzy Logic' Control?",
+    "options": [
+      "None",
+      "Clear logic",
+      "Control based on degrees of truth instead of 0/1",
+      "Broken logic strictly"
+    ],
+    "answer": "Control based on degrees of truth instead of 0/1"
+  },
+  {
+    "id": "ece_cs_26",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Explain 'Robust Control'?",
+    "options": [
+      "Fast control",
+      "None",
+      "Strong machines strictly",
+      "Control that maintains performance under uncertainty"
+    ],
+    "answer": "Control that maintains performance under uncertainty"
+  },
+  {
+    "id": "ece_cs_27",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "What is 'Dead Time' in control?",
+    "options": [
+      "System failure strictly",
+      "Battery death",
+      "None",
+      "Time delay between input and output response"
+    ],
+    "answer": "Time delay between input and output response"
+  },
+  {
+    "id": "ece_cs_28",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Scenario: High frequency noise in feedback. Solution?",
+    "options": [
+      "High-pass filter strictly",
+      "None",
+      "Low-pass filter",
+      "More gain"
+    ],
+    "answer": "Low-pass filter"
+  },
+  {
+    "id": "ece_cs_29",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "What is a 'Lead Compensator'?",
+    "options": [
+      "Increases phase margin and speed of response",
+      "None",
+      "Adds weight",
+      "Slows down system strictly"
+    ],
+    "answer": "Increases phase margin and speed of response"
+  },
+  {
+    "id": "ece_cs_30",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "What is a 'Lag Compensator'?",
+    "options": [
+      "Adds gain",
+      "Causes delay only strictly",
+      "None",
+      "Reduces steady state error (improves accuracy)"
+    ],
+    "answer": "Reduces steady state error (improves accuracy)"
+  },
+  {
+    "id": "ece_cs_31",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Which is an input signal?",
+    "options": [
+      "None",
+      "Box",
+      "Step / Ramp / Impulse",
+      "Output strictly"
+    ],
+    "answer": "Step / Ramp / Impulse"
+  },
+  {
+    "id": "ece_cs_32",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Ramp signal increases?",
+    "options": [
+      "Static",
+      "Linearly with time",
+      "None",
+      "Exponentially strictly"
+    ],
+    "answer": "Linearly with time"
+  },
+  {
+    "id": "ece_cs_33",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Impulse signal has?",
+    "options": [
+      "Zero height strictly",
+      "Infinite height, zero width, unit area",
+      "None",
+      "Static area"
+    ],
+    "answer": "Infinite height, zero width, unit area"
+  },
+  {
+    "id": "ece_cs_34",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Wait, is feedback necessary?",
+    "options": [
+      "Yes (for precision and robustness)",
+      "No strictly",
+      "Only for music",
+      "None"
+    ],
+    "answer": "Yes (for precision and robustness)"
+  },
+  {
+    "id": "ece_cs_35",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Which is a linear system?",
+    "options": [
+      "Follows superposition principle",
+      "None",
+      "Broken system",
+      "Does not follow rules strictly"
+    ],
+    "answer": "Follows superposition principle"
+  },
+  {
+    "id": "ece_cs_36",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Characteristic Equation derived from?",
+    "options": [
+      "1 + G(s)H(s) = 0",
+      "Speed meter",
+      "None",
+      "Math book strictly"
+    ],
+    "answer": "1 + G(s)H(s) = 0"
+  },
+  {
+    "id": "ece_cs_37",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "What is 'Natural Frequency' (wn)?",
+    "options": [
+      "Frequency at which system would oscillate without damping",
+      "Zero freq",
+      "None",
+      "Radio freq strictly"
+    ],
+    "answer": "Frequency at which system would oscillate without damping"
+  },
+  {
+    "id": "ece_cs_38",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Frequency Response describes?",
+    "options": [
+      "Fast run",
+      "Frequency of light strictly",
+      "Output behavior to sinusoidal input",
+      "None"
+    ],
+    "answer": "Output behavior to sinusoidal input"
+  },
+  {
+    "id": "ece_cs_39",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Bandwidth' (BW)?",
+    "options": [
+      "None",
+      "Speed of bits",
+      "Cable size strictly",
+      "Range of freq for which gain is >= -3dB of max"
+    ],
+    "answer": "Range of freq for which gain is >= -3dB of max"
+  },
+  {
+    "id": "ece_cs_40",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Intermediate",
+    "question": "Nichol's Chart used for?",
+    "options": [
+      "Analyzing gain/phase in frequency domain",
+      "Drawing maps strictly",
+      "None",
+      "Finding roots"
+    ],
+    "answer": "Analyzing gain/phase in frequency domain"
+  },
+  {
+    "id": "ece_cs_41",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Wait, what is 'Lyapunov Stability'?",
+    "options": [
+      "Sorting facts",
+      "None",
+      "Analyzing stability by constructing energy functions",
+      "Fast run strictly"
+    ],
+    "answer": "Analyzing stability by constructing energy functions"
+  },
+  {
+    "id": "ece_cs_42",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "LQRegulator stands for?",
+    "options": [
+      "List Quality Rule",
+      "Linear Quadratic Regulator",
+      "Long Quick Run",
+      "None"
+    ],
+    "answer": "Linear Quadratic Regulator"
+  },
+  {
+    "id": "ece_cs_43",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Explain 'Kalman Filter'?",
+    "options": [
+      "Filtering air",
+      "Cleaning water strictly",
+      "None",
+      "Estimating state from noisy measurements (optimal)"
+    ],
+    "answer": "Estimating state from noisy measurements (optimal)"
+  },
+  {
+    "id": "ece_cs_44",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "Sliding Mode Control?",
+    "options": [
+      "Sliding on ice strictly",
+      "None",
+      "Slow control",
+      "Non-linear control using switching functions"
+    ],
+    "answer": "Non-linear control using switching functions"
+  },
+  {
+    "id": "ece_cs_45",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Advanced",
+    "question": "What is 'Adaptive Control'?",
+    "options": [
+      "None",
+      "Control that adjusts its parameters to track plant changes",
+      "Adapters strictly",
+      "Flexible wires"
+    ],
+    "answer": "Control that adjusts its parameters to track plant changes"
+  },
+  {
+    "id": "ece_cs_46",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Is control engineering cool?",
+    "options": [
+      "None",
+      "Yes (vital for robots, space, cars)",
+      "No strictly",
+      "Only for math lovers"
+    ],
+    "answer": "Yes (vital for robots, space, cars)"
+  },
+  {
+    "id": "ece_cs_47",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Which is an actuator?",
+    "options": [
+      "Sensor strictly",
+      "Wire strictly",
+      "None",
+      "Motor / Valve"
+    ],
+    "answer": "Motor / Valve"
+  },
+  {
+    "id": "ece_cs_48",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Which is a sensor?",
+    "options": [
+      "Engine strictly",
+      "Thermometer / LVDT",
+      "None",
+      "Hammer strictly"
+    ],
+    "answer": "Thermometer / LVDT"
+  },
+  {
+    "id": "ece_cs_49",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "What is 'Error Signal'?",
+    "options": [
+      "A bug in code strictly",
+      "None",
+      "Difference between setpoint and feedback",
+      "A red light"
+    ],
+    "answer": "Difference between setpoint and feedback"
+  },
+  {
+    "id": "ece_cs_50",
+    "branch": "ECE",
+    "subject": "Control Systems",
+    "level": "Beginner",
+    "question": "Wait, is automation the future?",
+    "options": [
+      "Absolutely",
+      "No strictly",
+      "Old tech",
+      "None"
+    ],
+    "answer": "Absolutely"
+  }
+]

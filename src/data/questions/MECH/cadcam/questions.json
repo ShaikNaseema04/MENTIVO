@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mech_cc_01",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is CAD?",
+    "options": [
+      "Code Area Design",
+      "Computer-Aided Design",
+      "None",
+      "Computer Auto Drawing"
+    ],
+    "answer": "Computer-Aided Design"
+  },
+  {
+    "id": "mech_cc_02",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is CAM?",
+    "options": [
+      "Computer Auto Machining",
+      "None",
+      "Computer-Aided Manufacturing",
+      "Code Area Main"
+    ],
+    "answer": "Computer-Aided Manufacturing"
+  },
+  {
+    "id": "mech_cc_03",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is CAE?",
+    "options": [
+      "Code Area Engine",
+      "Computer Auto Engineering",
+      "Computer-Aided Engineering",
+      "None"
+    ],
+    "answer": "Computer-Aided Engineering"
+  },
+  {
+    "id": "mech_cc_04",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Wait, what is '2D Modeling'?",
+    "options": [
+      "None",
+      "3D strictly",
+      "A type of gear",
+      "Representation of object in two dimensions (X, Y)"
+    ],
+    "answer": "Representation of object in two dimensions (X, Y)"
+  },
+  {
+    "id": "mech_cc_05",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is '3D Modeling'?",
+    "options": [
+      "A movie mode",
+      "None",
+      "Drawing on paper strictly",
+      "Representation in three dimensions (X, Y, Z)"
+    ],
+    "answer": "Representation in three dimensions (X, Y, Z)"
+  },
+  {
+    "id": "mech_cc_06",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Wait, what is 'Wireframe Modeling'?",
+    "options": [
+      "None",
+      "Object represented by its edges (lines/curves)",
+      "Metal mesh strictly",
+      "Invisible model"
+    ],
+    "answer": "Object represented by its edges (lines/curves)"
+  },
+  {
+    "id": "mech_cc_07",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is 'Solid Modeling'?",
+    "options": [
+      "Represents object with volume and mass properties",
+      "None",
+      "A rock",
+      "Hard model strictly"
+    ],
+    "answer": "Represents object with volume and mass properties"
+  },
+  {
+    "id": "mech_cc_08",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Wait, what is 'Surface Modeling'?",
+    "options": [
+      "None",
+      "Polishing tool",
+      "Only floor strictly",
+      "Represents object by its surface skins"
+    ],
+    "answer": "Represents object by its surface skins"
+  },
+  {
+    "id": "mech_cc_09",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is an G-Code?",
+    "options": [
+      "Game code strictly",
+      "Preparatory functions for CNC machines",
+      "Graphics code",
+      "None"
+    ],
+    "answer": "Preparatory functions for CNC machines"
+  },
+  {
+    "id": "mech_cc_10",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is an M-Code?",
+    "options": [
+      "None",
+      "Miscellaneous functions for CNC (tool change, coolant)",
+      "Main code",
+      "Math code strictly"
+    ],
+    "answer": "Miscellaneous functions for CNC (tool change, coolant)"
+  },
+  {
+    "id": "mech_cc_11",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is FEA?",
+    "options": [
+      "File Error Alert",
+      "None",
+      "Fast Engine Area",
+      "Finite Element Analysis (for simulation)"
+    ],
+    "answer": "Finite Element Analysis (for simulation)"
+  },
+  {
+    "id": "mech_cc_12",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Meshing' in FEA?",
+    "options": [
+      "None",
+      "Dividing model into small elements for analysis",
+      "Cleaning the model strictly",
+      "Mixing colors"
+    ],
+    "answer": "Dividing model into small elements for analysis"
+  },
+  {
+    "id": "mech_cc_13",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "What is 'CAPP'?",
+    "options": [
+      "None",
+      "Code Area Power Point",
+      "Computer Auto Plant Part",
+      "Computer-Aided Process Planning"
+    ],
+    "answer": "Computer-Aided Process Planning"
+  },
+  {
+    "id": "mech_cc_14",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'NC'?",
+    "options": [
+      "Network Control",
+      "New Code",
+      "None",
+      "Numerical Control"
+    ],
+    "answer": "Numerical Control"
+  },
+  {
+    "id": "mech_cc_15",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "What is 'CNC'?",
+    "options": [
+      "Computer Numerical Control",
+      "None",
+      "Car Network Control",
+      "Code Network Center"
+    ],
+    "answer": "Computer Numerical Control"
+  },
+  {
+    "id": "mech_cc_16",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'DNC'?",
+    "options": [
+      "None",
+      "Direct Numerical Control",
+      "Daily New Code",
+      "Digital Node Control"
+    ],
+    "answer": "Direct Numerical Control"
+  },
+  {
+    "id": "mech_cc_17",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "What is 'Interpolation' in CNC?",
+    "options": [
+      "Finding errors",
+      "None",
+      "Adding more code strictly",
+      "Coordinated movement of axes to follow a path"
+    ],
+    "answer": "Coordinated movement of axes to follow a path"
+  },
+  {
+    "id": "mech_cc_18",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Post-processing'?",
+    "options": [
+      "Converting CAD/CAM data into machine-specific G-code",
+      "Final check",
+      "None",
+      "Adding colors strictly"
+    ],
+    "answer": "Converting CAD/CAM data into machine-specific G-code"
+  },
+  {
+    "id": "mech_cc_19",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "What is 'STEP' file?",
+    "options": [
+      "None",
+      "A walking tool strictly",
+      "Simple Tech Part",
+      "Standard for Exchange of Product model data"
+    ],
+    "answer": "Standard for Exchange of Product model data"
+  },
+  {
+    "id": "mech_cc_20",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'IGES'?",
+    "options": [
+      "Internet Graphics Engine System",
+      "Initial Graphics Exchange Specification",
+      "Internal Gear Engine Set",
+      "None"
+    ],
+    "answer": "Initial Graphics Exchange Specification"
+  },
+  {
+    "id": "mech_cc_21",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Wait, what is 'Rapid Prototyping'?",
+    "options": [
+      "Fast drawing strictly",
+      "Techniques to quickly fabricate prototype (3D printing)",
+      "None",
+      "Building cars fast"
+    ],
+    "answer": "Techniques to quickly fabricate prototype (3D printing)"
+  },
+  {
+    "id": "mech_cc_22",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Explain 'Generative Design'?",
+    "options": [
+      "Design method where software generates many options based on constraints",
+      "A lot of drawings strictly",
+      "Dynamic layout",
+      "None"
+    ],
+    "answer": "Design method where software generates many options based on constraints"
+  },
+  {
+    "id": "mech_cc_23",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "What is 'Reverse Engineering' in CAD?",
+    "options": [
+      "Running backward strictly",
+      "Creating 3D model from physical object scan",
+      "Breaking machines",
+      "None"
+    ],
+    "answer": "Creating 3D model from physical object scan"
+  },
+  {
+    "id": "mech_cc_24",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Wait, what is 'CIM'?",
+    "options": [
+      "Computer Integrated Manufacturing",
+      "Common Info Map",
+      "None",
+      "Code Internal Main"
+    ],
+    "answer": "Computer Integrated Manufacturing"
+  },
+  {
+    "id": "mech_cc_25",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Explain 'Parametric Modeling'?",
+    "options": [
+      "None",
+      "Model of a parade strictly",
+      "Static model",
+      "Modeling where geometry is defined by parameters and constraints"
+    ],
+    "answer": "Modeling where geometry is defined by parameters and constraints"
+  },
+  {
+    "id": "mech_cc_26",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "What is 'Adaptive Control' in machining?",
+    "options": [
+      "Adding adapters strictly",
+      "None",
+      "Manual control",
+      "System adjusts feed/speed based on tool sensor data"
+    ],
+    "answer": "System adjusts feed/speed based on tool sensor data"
+  },
+  {
+    "id": "mech_cc_27",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Wait, what is 'Additive Manufacturing'?",
+    "options": [
+      "Subtracting material strictly",
+      "Building parts layer by layer (3D printing)",
+      "None",
+      "Adding weights"
+    ],
+    "answer": "Building parts layer by layer (3D printing)"
+  },
+  {
+    "id": "mech_cc_28",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Wait, what is 'Subtractive Manufacturing'?",
+    "options": [
+      "None",
+      "Removing material from a block (Milling/Turning)",
+      "Building layers strictly",
+      "Taking parts away"
+    ],
+    "answer": "Removing material from a block (Milling/Turning)"
+  },
+  {
+    "id": "mech_cc_29",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "What is 'Flexible Manufacturing System' (FMS)?",
+    "options": [
+      "System that can adapt to production changes quickly",
+      "Rubbery machines strictly",
+      "None",
+      "Soft layout"
+    ],
+    "answer": "System that can adapt to production changes quickly"
+  },
+  {
+    "id": "mech_cc_30",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Scenario: Surface finish is poor in CNC. Cause?",
+    "options": [
+      "Wrong color strictly",
+      "Worn tool or incorrect feed/speed",
+      "Ambient temp",
+      "None"
+    ],
+    "answer": "Worn tool or incorrect feed/speed"
+  },
+  {
+    "id": "mech_cc_31",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Which tool for CAD?",
+    "options": [
+      "AutoCAD / SolidWorks / CATIA",
+      "MS Paint strictly",
+      "None",
+      "Hammer strictly"
+    ],
+    "answer": "AutoCAD / SolidWorks / CATIA"
+  },
+  {
+    "id": "mech_cc_32",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is an STL file?",
+    "options": [
+      "A song file",
+      "File format for 3D printing (triangulated surfaces)",
+      "None",
+      "A list strictly"
+    ],
+    "answer": "File format for 3D printing (triangulated surfaces)"
+  },
+  {
+    "id": "mech_cc_33",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Is CAD used in civil too?",
+    "options": [
+      "Only for space",
+      "No strictly",
+      "Yes (for building designs)",
+      "None"
+    ],
+    "answer": "Yes (for building designs)"
+  },
+  {
+    "id": "mech_cc_34",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Wait, what is 'Rendering' in CAD?",
+    "options": [
+      "Drawing lines",
+      "Creating realistic image from 3D model with light/materials",
+      "None",
+      "Deleting the model strictly"
+    ],
+    "answer": "Creating realistic image from 3D model with light/materials"
+  },
+  {
+    "id": "mech_cc_35",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is 'Constraint' in CAD?",
+    "options": [
+      "None",
+      "A type of gear",
+      "A jail strictly",
+      "Rule applied to geometry (e.g. parallel, tangent)"
+    ],
+    "answer": "Rule applied to geometry (e.g. parallel, tangent)"
+  },
+  {
+    "id": "mech_cc_36",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'B-Rep'?",
+    "options": [
+      "None",
+      "Best report strictly",
+      "Big representative",
+      "Boundary Representation (Solid modeling)"
+    ],
+    "answer": "Boundary Representation (Solid modeling)"
+  },
+  {
+    "id": "mech_cc_37",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'CSG'?",
+    "options": [
+      "Constructive Solid Geometry (Combining primitives)",
+      "None",
+      "Code System Gear",
+      "Common Star Gear"
+    ],
+    "answer": "Constructive Solid Geometry (Combining primitives)"
+  },
+  {
+    "id": "mech_cc_38",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "What is 'APT' language?",
+    "options": [
+      "Automatically Programmed Tool (High level NC language)",
+      "A math tool",
+      "None",
+      "A type of pipe strictly"
+    ],
+    "answer": "Automatically Programmed Tool (High level NC language)"
+  },
+  {
+    "id": "mech_cc_39",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Wait, what is 'Point Cloud'?",
+    "options": [
+      "None",
+      "Set of data points in space from surface scan",
+      "Rain of dots",
+      "Clouds in sky strictly"
+    ],
+    "answer": "Set of data points in space from surface scan"
+  },
+  {
+    "id": "mech_cc_40",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Intermediate",
+    "question": "Difference: CAD vs CADD?",
+    "options": [
+      "Same strictly",
+      "CADD is for data only",
+      "CADD includes Drafting specifically",
+      "None"
+    ],
+    "answer": "CADD includes Drafting specifically"
+  },
+  {
+    "id": "mech_cc_41",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Wait, what is 'Collision Detection' in CAM?",
+    "options": [
+      "Predicting accidents strictly",
+      "Simulating tool paths to avoid crashing into part/fixture",
+      "None",
+      "Finding errors"
+    ],
+    "answer": "Simulating tool paths to avoid crashing into part/fixture"
+  },
+  {
+    "id": "mech_cc_42",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Explain 'Direct Modeling'?",
+    "options": [
+      "None",
+      "Static model",
+      "Modifying geometry by pushing/pulling without history",
+      "Drawing on paper strictly"
+    ],
+    "answer": "Modifying geometry by pushing/pulling without history"
+  },
+  {
+    "id": "mech_cc_43",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "What is 'PLM'?",
+    "options": [
+      "Power List Main",
+      "None",
+      "Product Lifecycle Management",
+      "Port Link Map"
+    ],
+    "answer": "Product Lifecycle Management"
+  },
+  {
+    "id": "mech_cc_44",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Wait, what is 'Digital Twin'?",
+    "options": [
+      "Virtual representation of physical asset with real-time data",
+      "None",
+      "A second PC strictly",
+      "A copy of drawing"
+    ],
+    "answer": "Virtual representation of physical asset with real-time data"
+  },
+  {
+    "id": "mech_cc_45",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Advanced",
+    "question": "Explain 'Cloud-based CAD'?",
+    "options": [
+      "CAD software running and storing data in the cloud (e.g. Onshape)",
+      "Drawing clouds strictly",
+      "Slow CAD",
+      "None"
+    ],
+    "answer": "CAD software running and storing data in the cloud (e.g. Onshape)"
+  },
+  {
+    "id": "mech_cc_46",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Is CAD better than paper?",
+    "options": [
+      "Yes (accuracy, speed, easy edits)",
+      "None",
+      "Depends on mood",
+      "No strictly"
+    ],
+    "answer": "Yes (accuracy, speed, easy edits)"
+  },
+  {
+    "id": "mech_cc_47",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Which is an input device?",
+    "options": [
+      "Motor",
+      "None",
+      "Printer strictly",
+      "Mouse / Keyboard / Graphics Tablet"
+    ],
+    "answer": "Mouse / Keyboard / Graphics Tablet"
+  },
+  {
+    "id": "mech_cc_48",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Which is an output device?",
+    "options": [
+      "None",
+      "Monitor / 3D Printer / Plotter",
+      "Scanner",
+      "Mouse strictly"
+    ],
+    "answer": "Monitor / 3D Printer / Plotter"
+  },
+  {
+    "id": "mech_cc_49",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "What is 'Scale' in CAD?",
+    "options": [
+      "A weighing machine strictly",
+      "Ratio of drawing size to actual object size",
+      "A type of gear",
+      "None"
+    ],
+    "answer": "Ratio of drawing size to actual object size"
+  },
+  {
+    "id": "mech_cc_50",
+    "branch": "MECH",
+    "subject": "CAD/CAM",
+    "level": "Beginner",
+    "question": "Wait, is CAD fun for engineers?",
+    "options": [
+      "No strictly",
+      "Absolutely (vital for creation)",
+      "None",
+      "Too hard"
+    ],
+    "answer": "Absolutely (vital for creation)"
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_awp_01",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "What is an antenna?",
+    "options": [
+      "A filter",
+      "Transducer that converts electrical signals to EM waves",
+      "None",
+      "A metal rod strictly"
+    ],
+    "answer": "Transducer that converts electrical signals to EM waves"
+  },
+  {
+    "id": "ece_awp_02",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Wait, what is Radiation Pattern?",
+    "options": [
+      "Graph of radiation intensity vs direction",
+      "Color of antenna",
+      "Length of antenna",
+      "None"
+    ],
+    "answer": "Graph of radiation intensity vs direction"
+  },
+  {
+    "id": "ece_awp_03",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Hertzian dipole is?",
+    "options": [
+      "None",
+      "Smallest theoretical antenna (length << lambda)",
+      "A long wire strictly",
+      "A satellite"
+    ],
+    "answer": "Smallest theoretical antenna (length << lambda)"
+  },
+  {
+    "id": "ece_awp_04",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Resonant frequency?",
+    "options": [
+      "Highest freq",
+      "Lowest freq",
+      "Freq where antenna works best",
+      "None"
+    ],
+    "answer": "Freq where antenna works best"
+  },
+  {
+    "id": "ece_awp_05",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Half-wave dipole length?",
+    "options": [
+      "lambda / 2",
+      "None",
+      "lambda",
+      "lambda / 4"
+    ],
+    "answer": "lambda / 2"
+  },
+  {
+    "id": "ece_awp_06",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Monopol antenna length?",
+    "options": [
+      "None",
+      "lambda",
+      "lambda / 4",
+      "lambda / 2"
+    ],
+    "answer": "lambda / 4"
+  },
+  {
+    "id": "ece_awp_07",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Directivity means?",
+    "options": [
+      "Length of antenna",
+      "None",
+      "Ratio of radiation intensity in main direction to average",
+      "Power usage"
+    ],
+    "answer": "Ratio of radiation intensity in main direction to average"
+  },
+  {
+    "id": "ece_awp_08",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Antenna Gain?",
+    "options": [
+      "None",
+      "Efficiency * Directivity",
+      "Just efficiency",
+      "Speed of wave"
+    ],
+    "answer": "Efficiency * Directivity"
+  },
+  {
+    "id": "ece_awp_09",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Bandwidth of antenna?",
+    "options": [
+      "Cable size",
+      "Physical width",
+      "None",
+      "Range of freq for satisfactory performance"
+    ],
+    "answer": "Range of frequencies for satisfactory performance"
+  },
+  {
+    "id": "ece_awp_10",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Polarization?",
+    "options": [
+      "Magnet strength",
+      "Orientation of electric field",
+      "Antenna color",
+      "None"
+    ],
+    "answer": "Orientation of electric field"
+  },
+  {
+    "id": "ece_awp_11",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "What is VSWR?",
+    "options": [
+      "Variable Signal Wave Rate",
+      "None",
+      "Volume System Wave Run",
+      "Voltage Standing Wave Ratio"
+    ],
+    "answer": "Voltage Standing Wave Ratio"
+  },
+  {
+    "id": "ece_awp_12",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Ideally VSWR should be?",
+    "options": [
+      "1",
+      "0",
+      "Infinite",
+      "None"
+    ],
+    "answer": "1"
+  },
+  {
+    "id": "ece_awp_13",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Wait, what is Effective Aperture?",
+    "options": [
+      "None",
+      "Effective area that captures power from wave",
+      "Size of hole",
+      "Length of wire"
+    ],
+    "answer": "Effective area that captures power from wave"
+  },
+  {
+    "id": "ece_awp_14",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Friis transmission equation?",
+    "options": [
+      "Relates received power to distances and gains",
+      "P = VI",
+      "None",
+      "V = IR strictly"
+    ],
+    "answer": "Relates received power to distances and gains"
+  },
+  {
+    "id": "ece_awp_15",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Wait, what is Sky Wave propagation?",
+    "options": [
+      "Straight line travel strictly",
+      "Underground waves",
+      "Reflection from ionosphere",
+      "None"
+    ],
+    "answer": "Reflection from ionosphere"
+  },
+  {
+    "id": "ece_awp_16",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "What is Ground Wave?",
+    "options": [
+      "Waves in water",
+      "Propagation along earth's surface",
+      "Space waves strictly",
+      "None"
+    ],
+    "answer": "Propagation along earth's surface"
+  },
+  {
+    "id": "ece_awp_17",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Line-of-Sight (LOS) propagation?",
+    "options": [
+      "None",
+      "Direct path between transmitter and receiver",
+      "Curved path",
+      "Underground"
+    ],
+    "answer": "Direct path between transmitter and receiver"
+  },
+  {
+    "id": "ece_awp_18",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Wait, what is Ionosphere?",
+    "options": [
+      "A layer of gold",
+      "None",
+      "Region of upper atmosphere with ions (reflects waves)",
+      "The ocean"
+    ],
+    "answer": "Region of upper atmosphere with ions (reflects waves)"
+  },
+  {
+    "id": "ece_awp_19",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "What is Critical Frequency?",
+    "options": [
+      "Low freq strictly",
+      "None",
+      "Always 10MHz",
+      "Max freq reflected by ionosphere at vertical incidence"
+    ],
+    "answer": "Max freq reflected by ionosphere at vertical incidence"
+  },
+  {
+    "id": "ece_awp_20",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Skip distance?",
+    "options": [
+      "Min distance from transmitter where sky wave is received",
+      "Antenna length",
+      "Step size",
+      "None"
+    ],
+    "answer": "Min distance from transmitter where sky wave is received"
+  },
+  {
+    "id": "ece_awp_21",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Antenna Arrays (Linear)?",
+    "options": [
+      "Resistors strictly",
+      "One antenna strictly",
+      "None",
+      "Group of antennas working together for directivity"
+    ],
+    "answer": "Group of antennas working together for directivity"
+  },
+  {
+    "id": "ece_awp_22",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Explain 'Phased Array'?",
+    "options": [
+      "Array where beam direction is steered electronically",
+      "Static array",
+      "Solar panel array",
+      "None"
+    ],
+    "answer": "Array where beam direction is steered electronically"
+  },
+  {
+    "id": "ece_awp_23",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Explain 'Yagi-Uda' antenna?",
+    "options": [
+      "None",
+      "Satellite dish strictly",
+      "Indoor antenna only",
+      "Antenna with driven element, reflector, and directors"
+    ],
+    "answer": "Antenna with driven element, reflector, and directors"
+  },
+  {
+    "id": "ece_awp_24",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Wait, Horn Antenna used for?",
+    "options": [
+      "None",
+      "Power lines",
+      "High freq (Microwaves) fed by waveguides",
+      "AM radio"
+    ],
+    "answer": "High freq (Microwaves) fed by waveguides"
+  },
+  {
+    "id": "ece_awp_25",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Explain 'Microstrip Patch' antenna?",
+    "options": [
+      "Big tower antenna",
+      "None",
+      "Wire antenna",
+      "Low-profile antenna on PCB"
+    ],
+    "answer": "Low-profile antenna on PCB"
+  },
+  {
+    "id": "ece_awp_26",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "What is Radiation Resistance?",
+    "options": [
+      "Resistance to fire",
+      "Wire resistance strictly",
+      "Equivalent resistance that would dissipate radiated power",
+      "None"
+    ],
+    "answer": "Equivalent resistance that would dissipate radiated power"
+  },
+  {
+    "id": "ece_awp_27",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Wait, what is 'Beamwidth'?",
+    "options": [
+      "Width of wire",
+      "None",
+      "Angular width of main lobe at half-power points",
+      "Cable size"
+    ],
+    "answer": "Angular width of main lobe at half-power points"
+  },
+  {
+    "id": "ece_awp_28",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Antenna Temperature?",
+    "options": [
+      "Equivalent noise temperature of antenna",
+      "Room temp",
+      "Physical hotness",
+      "None"
+    ],
+    "answer": "Equivalent noise temperature of antenna"
+  },
+  {
+    "id": "ece_awp_29",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Wait, what is 'Reciprocity' in antennas?",
+    "options": [
+      "Profit sharing",
+      "None",
+      "Swapping cables",
+      "Antenna properties are same for transmit/receive"
+    ],
+    "answer": "Antenna properties are same for transmit/receive"
+  },
+  {
+    "id": "ece_awp_30",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Broadside vs End-fire array?",
+    "options": [
+      "Random directions",
+      "Same",
+      "None",
+      "Broadside radiates perpendicular to axis"
+    ],
+    "answer": "Broadside radiates perpendicular to axis"
+  },
+  {
+    "id": "ece_awp_31",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Which is a wire antenna?",
+    "options": [
+      "None",
+      "Patch",
+      "Dipole",
+      "Parabolic dish"
+    ],
+    "answer": "Dipole"
+  },
+  {
+    "id": "ece_awp_32",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Parabolic dish used for?",
+    "options": [
+      "AM radio strictly",
+      "TV strictly",
+      "Highly directional comms (Satellites)",
+      "None"
+    ],
+    "answer": "Highly directional comms (Satellites)"
+  },
+  {
+    "id": "ece_awp_33",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Is antenna passive?",
+    "options": [
+      "Only if powered",
+      "No",
+      "Yes (normally)",
+      "None"
+    ],
+    "answer": "Yes (normally)"
+  },
+  {
+    "id": "ece_awp_34",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "What is 'Front-to-Back' ratio?",
+    "options": [
+      "Weight ratio",
+      "None",
+      "Length/Width",
+      "Ratio of gain in forward to backward direction"
+    ],
+    "answer": "Ratio of gain in forward to backward direction"
+  },
+  {
+    "id": "ece_awp_35",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Wavelength (lambda) = ?",
+    "options": [
+      "c / f",
+      "f / c",
+      "c * f",
+      "None"
+    ],
+    "answer": "c / f"
+  },
+  {
+    "id": "ece_awp_36",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Brewster angle?",
+    "options": [
+      "90 degrees always",
+      "Angle of wave speed",
+      "Angle at which no reflection occurs for specific polarization",
+      "None"
+    ],
+    "answer": "Angle at which no reflection occurs for specific polarization"
+  },
+  {
+    "id": "ece_awp_37",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Fading due to?",
+    "options": [
+      "Low battery",
+      "None",
+      "Interference from multipath signals",
+      "Sunlight strictly"
+    ],
+    "answer": "Interference from multipath signals"
+  },
+  {
+    "id": "ece_awp_38",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Wait, MUF stands for?",
+    "options": [
+      "Multi User Fast",
+      "Main Unit File",
+      "None",
+      "Maximum Usable Frequency"
+    ],
+    "answer": "Maximum Usable Frequency"
+  },
+  {
+    "id": "ece_awp_39",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "LUF stands for?",
+    "options": [
+      "Lowest Usable Frequency",
+      "Last User Factor",
+      "None",
+      "Linear Unit Folder"
+    ],
+    "answer": "Lowest Usable Frequency"
+  },
+  {
+    "id": "ece_awp_40",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Intermediate",
+    "question": "Duct propagation?",
+    "options": [
+      "None",
+      "Waves trapped between air layers at low altitude",
+      "Waves in pipes strictly",
+      "Space waves strictly"
+    ],
+    "answer": "Waves trapped between air layers at low altitude"
+  },
+  {
+    "id": "ece_awp_41",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Slot antenna used on?",
+    "options": [
+      "Aircraft skins",
+      "Wooden poles",
+      "None",
+      "Handheld phones only"
+    ],
+    "answer": "Aircraft skins"
+  },
+  {
+    "id": "ece_awp_42",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Helical antenna used for?",
+    "options": [
+      "Circular polarization",
+      "Linear only",
+      "Acoustics",
+      "None"
+    ],
+    "answer": "Circular polarization"
+  },
+  {
+    "id": "ece_awp_43",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Wait, Log-periodic antenna?",
+    "options": [
+      "Small size antenna",
+      "Wideband antenna",
+      "Frequency fixed antenna",
+      "None"
+    ],
+    "answer": "Wideband antenna"
+  },
+  {
+    "id": "ece_awp_44",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Antenna efficiency?",
+    "options": [
+      "Gain * 100",
+      "Length / lambda",
+      "Radiated power / Total input power",
+      "None"
+    ],
+    "answer": "Radiated power / Total input power"
+  },
+  {
+    "id": "ece_awp_45",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Advanced",
+    "question": "Far-field region start (~)?",
+    "options": [
+      "2D^2 / lambda",
+      "None",
+      "2D",
+      "lambda / 2"
+    ],
+    "answer": "2D^2 / lambda"
+  },
+  {
+    "id": "ece_awp_46",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Is WiFi antenna usually internal?",
+    "options": [
+      "None",
+      "Always external rod",
+      "Yes (in modern devices)",
+      "No"
+    ],
+    "answer": "Yes (in modern devices)"
+  },
+  {
+    "id": "ece_awp_47",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "What is Impedance matching?",
+    "options": [
+      "Matching colors",
+      "Matching antenna Z to transmission line Z",
+      "None",
+      "Adding resistors"
+    ],
+    "answer": "Matching antenna Z to transmission line Z"
+  },
+  {
+    "id": "ece_awp_48",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Circular Polarization benefit?",
+    "options": [
+      "Reduces orientation sensitivity",
+      "Prettier waves",
+      "None",
+      "Higher speed"
+    ],
+    "answer": "Reduces orientation sensitivity"
+  },
+  {
+    "id": "ece_awp_49",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Antenna height helps in?",
+    "options": [
+      "None",
+      "Catching birds",
+      "Reducing weight",
+      "Increasing line-of-sight distance"
+    ],
+    "answer": "Increasing line-of-sight distance"
+  },
+  {
+    "id": "ece_awp_50",
+    "branch": "ECE",
+    "subject": "Antennas and Wave Propagation",
+    "level": "Beginner",
+    "question": "Wait, is antenna needed for 4G?",
+    "options": [
+      "Yes",
+      "No",
+      "None",
+      "Only for 2G"
+    ],
+    "answer": "Yes"
+  }
+]

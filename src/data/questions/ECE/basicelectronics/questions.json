@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_be_01",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "What is a diode?",
+    "options": [
+      "A type of battery",
+      "A resistor with variable value",
+      "None",
+      "A component that allows current in one direction"
+    ],
+    "answer": "A component that allows current in one direction"
+  },
+  {
+    "id": "ece_be_02",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Unit of resistance?",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Farad",
+      "Ohm"
+    ],
+    "answer": "Ohm"
+  },
+  {
+    "id": "ece_be_03",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Wait, what is Ohm's Law?",
+    "options": [
+      "None",
+      "V = I/R",
+      "I = VR",
+      "V = IR"
+    ],
+    "answer": "V = IR"
+  },
+  {
+    "id": "ece_be_04",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Semiconductor material?",
+    "options": [
+      "Iron",
+      "Plastic",
+      "Copper",
+      "Silicon"
+    ],
+    "answer": "Silicon"
+  },
+  {
+    "id": "ece_be_05",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Active component?",
+    "options": [
+      "Resistor",
+      "Transistor",
+      "Capacitor",
+      "Inductor"
+    ],
+    "answer": "Transistor"
+  },
+  {
+    "id": "ece_be_06",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Unit of capacitance?",
+    "options": [
+      "Watt",
+      "Henry",
+      "Farad",
+      "Ohm"
+    ],
+    "answer": "Farad"
+  },
+  {
+    "id": "ece_be_07",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Unit of current?",
+    "options": [
+      "Joule",
+      "None",
+      "Volt",
+      "Ampere"
+    ],
+    "answer": "Ampere"
+  },
+  {
+    "id": "ece_be_08",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "What is AC?",
+    "options": [
+      "Atomic Code",
+      "Alternating Current",
+      "Active Channel",
+      "None"
+    ],
+    "answer": "Alternating Current"
+  },
+  {
+    "id": "ece_be_09",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "What is DC?",
+    "options": [
+      "Digital Code",
+      "Direct Current",
+      "None",
+      "Dual Channel"
+    ],
+    "answer": "Direct Current"
+  },
+  {
+    "id": "ece_be_10",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Zener diode used for?",
+    "options": [
+      "None",
+      "Rectification strictly",
+      "Amplification",
+      "Voltage regulation"
+    ],
+    "answer": "Voltage regulation"
+  },
+  {
+    "id": "ece_be_11",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Full wave bridge rectifier needs?",
+    "options": [
+      "1 diode",
+      "None",
+      "2 diodes",
+      "4 diodes"
+    ],
+    "answer": "4 diodes"
+  },
+  {
+    "id": "ece_be_12",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Transistor as switch uses?",
+    "options": [
+      "Active region strictly",
+      "Reverse bias only",
+      "Saturation and Cut-off regions",
+      "None"
+    ],
+    "answer": "Saturation and Cut-off regions"
+  },
+  {
+    "id": "ece_be_13",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Current gain in CE?",
+    "options": [
+      "Alpha",
+      "Gamma",
+      "None",
+      "Beta (hfe)"
+    ],
+    "answer": "Beta (hfe)"
+  },
+  {
+    "id": "ece_be_14",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "What is PIV?",
+    "options": [
+      "None",
+      "Peak Inverse Voltage",
+      "Point Input Value",
+      "Phase Inversion Variable"
+    ],
+    "answer": "Peak Inverse Voltage"
+  },
+  {
+    "id": "ece_be_15",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Advantage of LED?",
+    "options": [
+      "Low power consumption",
+      "High voltage consumption",
+      "None",
+      "Uses gas"
+    ],
+    "answer": "Low power consumption"
+  },
+  {
+    "id": "ece_be_16",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Ripple factor of Half wave?",
+    "options": [
+      "None",
+      "1.21",
+      "0.48",
+      "0.12"
+    ],
+    "answer": "1.21"
+  },
+  {
+    "id": "ece_be_17",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Ripple factor of Full wave?",
+    "options": [
+      "0.48",
+      "1.21",
+      "None",
+      "0.8"
+    ],
+    "answer": "0.48"
+  },
+  {
+    "id": "ece_be_18",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "JFET is controlled by?",
+    "options": [
+      "None",
+      "Pressure",
+      "Current",
+      "Voltage"
+    ],
+    "answer": "Voltage"
+  },
+  {
+    "id": "ece_be_19",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Wait, what is doping?",
+    "options": [
+      "Cleaning silicon",
+      "Adding impurities to semiconductor",
+      "None",
+      "Melting copper"
+    ],
+    "answer": "Adding impurities to semiconductor"
+  },
+  {
+    "id": "ece_be_20",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Majority carrier in p-type?",
+    "options": [
+      "Electrons",
+      "Holes",
+      "None",
+      "Neutrons"
+    ],
+    "answer": "Holes"
+  },
+  {
+    "id": "ece_be_21",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Fermi level in n-type?",
+    "options": [
+      "Midway",
+      "Near valence band",
+      "None",
+      "Near conduction band"
+    ],
+    "answer": "Near conduction band"
+  },
+  {
+    "id": "ece_be_22",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Diffusion current depends on?",
+    "options": [
+      "Temperature only",
+      "None",
+      "Concentration gradient",
+      "Voltage strictly"
+    ],
+    "answer": "Concentration gradient"
+  },
+  {
+    "id": "ece_be_23",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Early effect in BJT?",
+    "options": [
+      "Gate modulation",
+      "Base width modulation",
+      "None",
+      "Heating"
+    ],
+    "answer": "Base width modulation"
+  },
+  {
+    "id": "ece_be_24",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "CMOS is a combination of?",
+    "options": [
+      "None",
+      "Resistor and Diode",
+      "BJT and FET",
+      "NMOS and PMOS"
+    ],
+    "answer": "NMOS and PMOS"
+  },
+  {
+    "id": "ece_be_25",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "What is tunneling?",
+    "options": [
+      "Quantum effect in Zener/Tunnel diodes",
+      "Digging holes",
+      "Fast electron",
+      "None"
+    ],
+    "answer": "Quantum effect in Zener/Tunnel diodes"
+  },
+  {
+    "id": "ece_be_26",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Schottky diode has?",
+    "options": [
+      "Gas",
+      "None",
+      "P-N junction",
+      "Metal-semiconductor junction"
+    ],
+    "answer": "Metal-semiconductor junction"
+  },
+  {
+    "id": "ece_be_27",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Varactor diode used for?",
+    "options": [
+      "Switching",
+      "None",
+      "Light emission",
+      "Voltage-controlled capacitance"
+    ],
+    "answer": "Voltage-controlled capacitance"
+  },
+  {
+    "id": "ece_be_28",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "What is Hall Effect?",
+    "options": [
+      "None",
+      "Production of voltage across conductor in magnetic field",
+      "Sound effect",
+      "Heating effect"
+    ],
+    "answer": "Production of voltage across conductor in magnetic field"
+  },
+  {
+    "id": "ece_be_29",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Wait, MOSFET types?",
+    "options": [
+      "Active and Passive",
+      "None",
+      "Enhancement and Depletion",
+      "Switching only"
+    ],
+    "answer": "Enhancement and Depletion"
+  },
+  {
+    "id": "ece_be_30",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Efficiency of full wave?",
+    "options": [
+      "40.6%",
+      "50%",
+      "81.2%",
+      "100%"
+    ],
+    "answer": "81.2%"
+  },
+  {
+    "id": "ece_be_31",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Primary battery is?",
+    "options": [
+      "Non-rechargeable",
+      "Infinite",
+      "Rechargeable",
+      "None"
+    ],
+    "answer": "Non-rechargeable"
+  },
+  {
+    "id": "ece_be_32",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Secondary battery is?",
+    "options": [
+      "Solar only",
+      "Single use",
+      "Rechargeable",
+      "None"
+    ],
+    "answer": "Rechargeable"
+  },
+  {
+    "id": "ece_be_33",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Transformer works on?",
+    "options": [
+      "Radiation",
+      "Conduction",
+      "None",
+      "Induction"
+    ],
+    "answer": "Induction"
+  },
+  {
+    "id": "ece_be_34",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Fuse purpose?",
+    "options": [
+      "Storage",
+      "None",
+      "Voltage boost",
+      "Protection from overcurrent"
+    ],
+    "answer": "Protection from overcurrent"
+  },
+  {
+    "id": "ece_be_35",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "LDR stands for?",
+    "options": [
+      "Low Data Rate",
+      "None",
+      "Large Digital Run",
+      "Light Dependent Resistor"
+    ],
+    "answer": "Light Dependent Resistor"
+  },
+  {
+    "id": "ece_be_36",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "KCL deals with?",
+    "options": [
+      "Voltage in loop",
+      "None",
+      "Current at node (Sum=0)",
+      "Power conversion"
+    ],
+    "answer": "Current at node (Sum=0)"
+  },
+  {
+    "id": "ece_be_37",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "KVL deals with?",
+    "options": [
+      "None",
+      "Voltage in loop (Sum=0)",
+      "Resistance",
+      "Current at node"
+    ],
+    "answer": "Voltage in loop (Sum=0)"
+  },
+  {
+    "id": "ece_be_38",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Intrinsic silicon is?",
+    "options": [
+      "Impure",
+      "None",
+      "Pure",
+      "Gas"
+    ],
+    "answer": "Pure"
+  },
+  {
+    "id": "ece_be_39",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Extrinsic silicon is?",
+    "options": [
+      "Pure strictly",
+      "Liquid",
+      "Doped/Impure",
+      "None"
+    ],
+    "answer": "Doped/Impure"
+  },
+  {
+    "id": "ece_be_40",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Intermediate",
+    "question": "Depletion layer is?",
+    "options": [
+      "Region without mobile carriers",
+      "None",
+      "A metal plate",
+      "Region with lot of electrons"
+    ],
+    "answer": "Region without mobile carriers"
+  },
+  {
+    "id": "ece_be_41",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Work function is?",
+    "options": [
+      "Speed of electron",
+      "A math tool",
+      "None",
+      "Energy to remove electron from surface"
+    ],
+    "answer": "Energy to remove electron from surface"
+  },
+  {
+    "id": "ece_be_42",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Photoelectric effect?",
+    "options": [
+      "None",
+      "Emission of electrons when light hits metal",
+      "Reflection",
+      "Turning light to heat"
+    ],
+    "answer": "Emission of electrons when light hits metal"
+  },
+  {
+    "id": "ece_be_43",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Power factor?",
+    "options": [
+      "None",
+      "sin(theta)",
+      "1",
+      "cos(theta)"
+    ],
+    "answer": "cos(theta)"
+  },
+  {
+    "id": "ece_be_44",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Skin effect?",
+    "options": [
+      "Current flows on surface at high freq",
+      "None",
+      "Current flows in center",
+      "Skin burn"
+    ],
+    "answer": "Current flows on surface at high freq"
+  },
+  {
+    "id": "ece_be_45",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Advanced",
+    "question": "Bandwidth?",
+    "options": [
+      "None",
+      "Range of frequencies",
+      "Cable width",
+      "Speed of light"
+    ],
+    "answer": "Range of frequencies"
+  },
+  {
+    "id": "ece_be_46",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Which is an insulator?",
+    "options": [
+      "Gold",
+      "Glass",
+      "Silver",
+      "Copper"
+    ],
+    "answer": "Glass"
+  },
+  {
+    "id": "ece_be_47",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Which is a conductor?",
+    "options": [
+      "Plastic",
+      "Copper",
+      "Rubber",
+      "Wood"
+    ],
+    "answer": "Copper"
+  },
+  {
+    "id": "ece_be_48",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Voltage unit?",
+    "options": [
+      "None",
+      "Ohm",
+      "Watt",
+      "Volt"
+    ],
+    "answer": "Volt"
+  },
+  {
+    "id": "ece_be_49",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Power unit?",
+    "options": [
+      "None",
+      "Ohm",
+      "Watt",
+      "Joule"
+    ],
+    "answer": "Watt"
+  },
+  {
+    "id": "ece_be_50",
+    "branch": "ECE",
+    "subject": "Basic Electronics",
+    "level": "Beginner",
+    "question": "Is silicon a metal?",
+    "options": [
+      "No (Metalloid/Semiconductor)",
+      "Liquid",
+      "None",
+      "Yes"
+    ],
+    "answer": "No (Metalloid/Semiconductor)"
+  }
+]

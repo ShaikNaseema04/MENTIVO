@@ -1,0 +1,702 @@
+[
+  {
+    "id": "cse_js_01",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Inside which HTML element do we put JavaScript?",
+    "options": [
+      "<scripting>",
+      "<javascript>",
+      "<script>",
+      "<js>"
+    ],
+    "answer": "<script>"
+  },
+  {
+    "id": "cse_js_02",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "How do you create a function in JavaScript?",
+    "options": [
+      "function:myFunction()",
+      "None",
+      "function = myFunction()",
+      "function myFunction()"
+    ],
+    "answer": "function myFunction()"
+  },
+  {
+    "id": "cse_js_03",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "How to write an IF statement in JavaScript?",
+    "options": [
+      "if i == 5 then",
+      "if i = 5 then",
+      "if (i == 5)",
+      "if i = 5"
+    ],
+    "answer": "if (i == 5)"
+  },
+  {
+    "id": "cse_js_04",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "How does a FOR loop start?",
+    "options": [
+      "for (i <= 5; i++)",
+      "for (i = 0; i <= 5; i++)",
+      "for (i = 0; i <= 5)",
+      "for i = 1 to 5"
+    ],
+    "answer": "for (i = 0; i <= 5; i++)"
+  },
+  {
+    "id": "cse_js_05",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "How do you add a comment in JavaScript?",
+    "options": [
+      "'This is a comment",
+      "<!--This is a comment-->",
+      "None",
+      "//This is a comment"
+    ],
+    "answer": "//This is a comment"
+  },
+  {
+    "id": "cse_js_06",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "What is correct way to write JS array?",
+    "options": [
+      "var colors = 'red', 'green', 'blue'",
+      "var colors = (1:'red', 2:'green', 3:'blue')",
+      "var colors = ['red', 'green', 'blue']",
+      "None"
+    ],
+    "answer": "var colors = ['red', 'green', 'blue']"
+  },
+  {
+    "id": "cse_js_07",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "How do you round 7.25 to nearest integer?",
+    "options": [
+      "Math.round(7.25)",
+      "rnd(7.25)",
+      "Math.rnd(7.25)",
+      "round(7.25)"
+    ],
+    "answer": "Math.round(7.25)"
+  },
+  {
+    "id": "cse_js_08",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Which event occurs when user clicks HTML element?",
+    "options": [
+      "onmouseclick",
+      "onclick",
+      "onchange",
+      "onmouseover"
+    ],
+    "answer": "onclick"
+  },
+  {
+    "id": "cse_js_09",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "How to declare JS variable?",
+    "options": [
+      "None",
+      "var carName;",
+      "variable carName;",
+      "v carName;"
+    ],
+    "answer": "var carName;"
+  },
+  {
+    "id": "cse_js_10",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Which operator is used to assign a value?",
+    "options": [
+      "x",
+      "=",
+      "-",
+      "*"
+    ],
+    "answer": "="
+  },
+  {
+    "id": "cse_js_11",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "What will '1' + 1 return?",
+    "options": [
+      "Error",
+      "'11'",
+      "2",
+      "1"
+    ],
+    "answer": "'11'"
+  },
+  {
+    "id": "cse_js_12",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "What is 'typeof []'?",
+    "options": [
+      "'array'",
+      "'list'",
+      "'object'",
+      "'undefined'"
+    ],
+    "answer": "'object'"
+  },
+  {
+    "id": "cse_js_13",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "Explain Hoisting?",
+    "options": [
+      "None",
+      "Moving declarations to top",
+      "Encryption",
+      "Moving calls to top"
+    ],
+    "answer": "Moving declarations to top"
+  },
+  {
+    "id": "cse_js_14",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "What is a Closure?",
+    "options": [
+      "None",
+      "Function with its lexical environment",
+      "A private class",
+      "Closing a browser"
+    ],
+    "answer": "Function with its lexical environment"
+  },
+  {
+    "id": "cse_js_15",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "Differences between '==' and '==='?",
+    "options": [
+      "Both same",
+      "'==' is faster",
+      "None",
+      "'===' checks type and value"
+    ],
+    "answer": "'===' checks type and value"
+  },
+  {
+    "id": "cse_js_16",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "What is 'strict mode'?",
+    "options": [
+      "Opt-in for restricted JS",
+      "None",
+      "A debugging tool",
+      "A fast mode"
+    ],
+    "answer": "Opt-in for restricted JS"
+  },
+  {
+    "id": "cse_js_17",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "Which keyword refers to current object?",
+    "options": [
+      "self",
+      "current",
+      "this",
+      "that"
+    ],
+    "answer": "this"
+  },
+  {
+    "id": "cse_js_18",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "What is Promise?",
+    "options": [
+      "None",
+      "A guarantee of speed",
+      "Object representing eventual completion of async op",
+      "A callback"
+    ],
+    "answer": "Object representing eventual completion of async op"
+  },
+  {
+    "id": "cse_js_19",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "Wait, what is 'null'?",
+    "options": [
+      "0",
+      "Intentional absence of object value",
+      "undefined",
+      "None"
+    ],
+    "answer": "Intentional absence of object value"
+  },
+  {
+    "id": "cse_js_20",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "'let' vs 'var' scope?",
+    "options": [
+      "Same",
+      "'let' is block-scoped, 'var' is function-scoped",
+      "'var' is block-scoped",
+      "None"
+    ],
+    "answer": "'let' is block-scoped, 'var' is function-scoped"
+  },
+  {
+    "id": "cse_js_21",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Prototypal Inheritance?",
+    "options": [
+      "None",
+      "Functions inheriting",
+      "Classes inheriting from classes",
+      "Objects inheriting from other objects"
+    ],
+    "answer": "Objects inheriting from other objects"
+  },
+  {
+    "id": "cse_js_22",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Event Loop?",
+    "options": [
+      "None",
+      "Handles async callbacks",
+      "Handles DOM",
+      "Handles loops"
+    ],
+    "answer": "Handles async callbacks"
+  },
+  {
+    "id": "cse_js_23",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Currying?",
+    "options": [
+      "None",
+      "Transforming function with N args into N functions with 1 arg",
+      "A spicy dish",
+      "A type of loop"
+    ],
+    "answer": "Transforming function with N args into N functions with 1 arg"
+  },
+  {
+    "id": "cse_js_24",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Generator function?",
+    "options": [
+      "Function that can be paused and resumed",
+      "A static function",
+      "None",
+      "Function that creates classes"
+    ],
+    "answer": "Function that can be paused and resumed"
+  },
+  {
+    "id": "cse_js_25",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Map object?",
+    "options": [
+      "None",
+      "Collection of keyed data items",
+      "A geographical tool",
+      "An array"
+    ],
+    "answer": "Collection of keyed data items"
+  },
+  {
+    "id": "cse_js_26",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Set object?",
+    "options": [
+      "Collection of unique values",
+      "A dictionary",
+      "None",
+      "An array"
+    ],
+    "answer": "Collection of unique values"
+  },
+  {
+    "id": "cse_js_27",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is 'bind' method?",
+    "options": [
+      "Joins two strings",
+      "Deletes object",
+      "None",
+      "Creates new function with specific 'this'"
+    ],
+    "answer": "Creates new function with specific 'this'"
+  },
+  {
+    "id": "cse_js_28",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "Wait, what is IIFE?",
+    "options": [
+      "A design pattern",
+      "Immediately Invoked Function Expression",
+      "Internal Interface For Events",
+      "None"
+    ],
+    "answer": "Immediately Invoked Function Expression"
+  },
+  {
+    "id": "cse_js_29",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Symbol type?",
+    "options": [
+      "A string",
+      "None",
+      "A constant",
+      "Unique and immutable primitive"
+    ],
+    "answer": "Unique and immutable primitive"
+  },
+  {
+    "id": "cse_js_30",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Reflect API?",
+    "options": [
+      "Built-in object for interceptable JS operations",
+      "None",
+      "UI tool",
+      "A mirror tool"
+    ],
+    "answer": "Built-in object for interceptable JS operations"
+  },
+  {
+    "id": "cse_js_31",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Which is a data type?",
+    "options": [
+      "Number",
+      "Boolean",
+      "All of above",
+      "String"
+    ],
+    "answer": "All of above"
+  },
+  {
+    "id": "cse_js_32",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Is JS case sensitive?",
+    "options": [
+      "Sometimes",
+      "No",
+      "Yes",
+      "None"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_js_33",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Operator for AND?",
+    "options": [
+      "&&",
+      "!",
+      "None",
+      "||"
+    ],
+    "answer": "&&"
+  },
+  {
+    "id": "cse_js_34",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Operator for OR?",
+    "options": [
+      "||",
+      "&&",
+      "!",
+      "None"
+    ],
+    "answer": "||"
+  },
+  {
+    "id": "cse_js_35",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Alert box code?",
+    "options": [
+      "box('text')",
+      "msg('text')",
+      "None",
+      "alert('text')"
+    ],
+    "answer": "alert('text')"
+  },
+  {
+    "id": "cse_js_36",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "How to join two arrays?",
+    "options": [
+      "concat()",
+      "None",
+      "add()",
+      "push()"
+    ],
+    "answer": "concat()"
+  },
+  {
+    "id": "cse_js_37",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "Last element of array 'a'?",
+    "options": [
+      "a[a.length - 1]",
+      "a[-1]",
+      "a.last",
+      "None"
+    ],
+    "answer": "a[a.length - 1]"
+  },
+  {
+    "id": "cse_js_38",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "Convert string to int?",
+    "options": [
+      "None",
+      "convert()",
+      "toInt()",
+      "parseInt()"
+    ],
+    "answer": "parseInt()"
+  },
+  {
+    "id": "cse_js_39",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "Infinity is a number?",
+    "options": [
+      "No",
+      "None",
+      "Depends",
+      "Yes"
+    ],
+    "answer": "Yes"
+  },
+  {
+    "id": "cse_js_40",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Intermediate",
+    "question": "NaN means?",
+    "options": [
+      "None",
+      "Null-and-Next",
+      "No-available-Number",
+      "Not-a-Number"
+    ],
+    "answer": "Not-a-Number"
+  },
+  {
+    "id": "cse_js_41",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "WeakMap vs Map?",
+    "options": [
+      "None",
+      "WeakMap keys must be objects",
+      "Both same",
+      "Map keys must be objects"
+    ],
+    "answer": "WeakMap keys must be objects"
+  },
+  {
+    "id": "cse_js_42",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "What is Proxy object?",
+    "options": [
+      "None",
+      "A networking tool",
+      "Defines custom behavior for fundamental ops",
+      "A hidden class"
+    ],
+    "answer": "Defines custom behavior for fundamental ops"
+  },
+  {
+    "id": "cse_js_43",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "Is JS multi-threaded?",
+    "options": [
+      "Depends on OS",
+      "None",
+      "No (Single-threaded)",
+      "Yes"
+    ],
+    "answer": "No (Single-threaded)"
+  },
+  {
+    "id": "cse_js_44",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "'use strict' position?",
+    "options": [
+      "Bottom",
+      "Middle",
+      "Top of script/function",
+      "None"
+    ],
+    "answer": "Top of script/function"
+  },
+  {
+    "id": "cse_js_45",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Advanced",
+    "question": "BigInt used for?",
+    "options": [
+      "Large decimals",
+      "Encryption",
+      "Arbitrary precision integers",
+      "None"
+    ],
+    "answer": "Arbitrary precision integers"
+  },
+  {
+    "id": "cse_js_46",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Is JS same as Java?",
+    "options": [
+      "No",
+      "Yes",
+      "None",
+      "Partially"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_js_47",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Boolean(10 > 9)?",
+    "options": [
+      "false",
+      "Error",
+      "true",
+      "None"
+    ],
+    "answer": "true"
+  },
+  {
+    "id": "cse_js_48",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Can variables start with digit?",
+    "options": [
+      "None",
+      "Only with 'var'",
+      "Yes",
+      "No"
+    ],
+    "answer": "No"
+  },
+  {
+    "id": "cse_js_49",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Which is for constant?",
+    "options": [
+      "let",
+      "const",
+      "var",
+      "None"
+    ],
+    "answer": "const"
+  },
+  {
+    "id": "cse_js_50",
+    "branch": "CSE",
+    "subject": "JavaScript",
+    "level": "Beginner",
+    "question": "Extension for JS?",
+    "options": [
+      ".javascript",
+      ".js",
+      "None",
+      ".script"
+    ],
+    "answer": ".js"
+  }
+]

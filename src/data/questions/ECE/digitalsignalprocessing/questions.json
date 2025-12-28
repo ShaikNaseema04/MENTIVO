@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ece_dsp_01",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "What is DSP?",
+    "options": [
+      "Digital Screen Power",
+      "None",
+      "Drawing Signals strictly",
+      "Processing of digitized signals using computers"
+    ],
+    "answer": "Processing of digitized signals using computers"
+  },
+  {
+    "id": "ece_dsp_02",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "What is Sampling?",
+    "options": [
+      "Converts continuous signal to discrete",
+      "Amplification",
+      "None",
+      "Adding noise"
+    ],
+    "answer": "Converts continuous signal to discrete"
+  },
+  {
+    "id": "ece_dsp_03",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "What is Quantization?",
+    "options": [
+      "Filtering",
+      "Changing time strictly",
+      "Converts discrete-time values to discrete levels",
+      "None"
+    ],
+    "answer": "Converts discrete-time values to discrete levels"
+  },
+  {
+    "id": "ece_dsp_04",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "ADC stands for?",
+    "options": [
+      "Analog to Digital Converter",
+      "Audio Data Center",
+      "Active Design Code",
+      "None"
+    ],
+    "answer": "Analog to Digital Converter"
+  },
+  {
+    "id": "ece_dsp_05",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "DAC stands for?",
+    "options": [
+      "Design App Code",
+      "Digital to Analog Converter",
+      "None",
+      "Data Active Cell"
+    ],
+    "answer": "Digital to Analog Converter"
+  },
+  {
+    "id": "ece_dsp_06",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "What is Aliasing?",
+    "options": [
+      "Frequency boost",
+      "Better sound",
+      "Distortion due to low sampling rate",
+      "None"
+    ],
+    "answer": "Distortion due to low sampling rate"
+  },
+  {
+    "id": "ece_dsp_07",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Wait, what is Nyquist Rate?",
+    "options": [
+      "Max fs strictly",
+      "Minimum fs = 2fm",
+      "None",
+      "fs = fm"
+    ],
+    "answer": "Minimum fs = 2fm"
+  },
+  {
+    "id": "ece_dsp_08",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Unit of discrete time index?",
+    "options": [
+      "None",
+      "Hz",
+      "Seconds",
+      "Integer (n)"
+    ],
+    "answer": "Integer (n)"
+  },
+  {
+    "id": "ece_dsp_09",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Advantage of DSP over Analog?",
+    "options": [
+      "Repeatable and immune to temp drift",
+      "None",
+      "Faster light speed",
+      "Cheaper strictly"
+    ],
+    "answer": "Repeatable and immune to temp drift"
+  },
+  {
+    "id": "ece_dsp_10",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "What is an FIR filter?",
+    "options": [
+      "Fast Info Run",
+      "Finite Impulse Response",
+      "None",
+      "Formal Inner Rate"
+    ],
+    "answer": "Finite Impulse Response"
+  },
+  {
+    "id": "ece_dsp_11",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "What is an IIR filter?",
+    "options": [
+      "Inverse Image Rate",
+      "Infinite Impulse Response",
+      "Internal Info Run",
+      "None"
+    ],
+    "answer": "Infinite Impulse Response"
+  },
+  {
+    "id": "ece_dsp_12",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "DFT stands for?",
+    "options": [
+      "None",
+      "Discrete Fourier Transform",
+      "Digital Film Tech",
+      "Data Fast Tool"
+    ],
+    "answer": "Discrete Fourier Transform"
+  },
+  {
+    "id": "ece_dsp_13",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "FFT stands for?",
+    "options": [
+      "Fixed Filter Tech",
+      "Formal Fast Tool",
+      "None",
+      "Fast Fourier Transform"
+    ],
+    "answer": "Fast Fourier Transform"
+  },
+  {
+    "id": "ece_dsp_14",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Wait, what is Z-transform?",
+    "options": [
+      "A type of filter strictly",
+      "None",
+      "Frequency shift only",
+      "Discrete equivalent of Laplace transform"
+    ],
+    "answer": "Discrete equivalent of Laplace transform"
+  },
+  {
+    "id": "ece_dsp_15",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Linear convolution vs Circular?",
+    "options": [
+      "None",
+      "Linear is always faster",
+      "Circular is used for DFT-based filtering",
+      "Same strictly"
+    ],
+    "answer": "Circular is used for DFT-based filtering"
+  },
+  {
+    "id": "ece_dsp_16",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Windowing technique purpose?",
+    "options": [
+      "None",
+      "Design of FIR filters",
+      "Adding UI windows",
+      "Power supply strictly"
+    ],
+    "answer": "Design of FIR filters"
+  },
+  {
+    "id": "ece_dsp_17",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Hamming/Hanning are?",
+    "options": [
+      "None",
+      "Window functions",
+      "Gate types",
+      "Sort algorithms"
+    ],
+    "answer": "Window functions"
+  },
+  {
+    "id": "ece_dsp_18",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Wait, what is ROC?",
+    "options": [
+      "Real Online Code",
+      "Region of Convergence (Z-transform)",
+      "None",
+      "Rate of Change"
+    ],
+    "answer": "Region of Convergence (Z-transform)"
+  },
+  {
+    "id": "ece_dsp_19",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Stable discrete system poles?",
+    "options": [
+      "On right half only",
+      "Inside unit circle in z-plane",
+      "None",
+      "Outside circle"
+    ],
+    "answer": "Inside unit circle in z-plane"
+  },
+  {
+    "id": "ece_dsp_20",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Zero-padding increase?",
+    "options": [
+      "Time duration strictly",
+      "Memory strictly",
+      "None",
+      "Frequency resolution strictly (visually)"
+    ],
+    "answer": "Frequency resolution strictly (visually)"
+  },
+  {
+    "id": "ece_dsp_21",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Explain 'Bilinear Transformation'?",
+    "options": [
+      "Mapping s-plane to z-plane for IIR design",
+      "A search method",
+      "Color mapping strictly",
+      "None"
+    ],
+    "answer": "Mapping s-plane to z-plane for IIR design"
+  },
+  {
+    "id": "ece_dsp_22",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "What is 'Frequency Warping'?",
+    "options": [
+      "Non-linear freq mapping in Bilinear transform",
+      "Speed increase",
+      "None",
+      "Sound distortion strictly"
+    ],
+    "answer": "Non-linear freq mapping in Bilinear transform"
+  },
+  {
+    "id": "ece_dsp_23",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Butterworth filter property?",
+    "options": [
+      "Ripple in passband",
+      "Maximally flat in passband",
+      "None",
+      "Steepest roll-off strictly"
+    ],
+    "answer": "Maximally flat in passband"
+  },
+  {
+    "id": "ece_dsp_24",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Chebyshev filter has?",
+    "options": [
+      "Equiripple in passband or stopband",
+      "Flat response only",
+      "None",
+      "No ripples strictly"
+    ],
+    "answer": "Equiripple in passband or stopband"
+  },
+  {
+    "id": "ece_dsp_25",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Explain 'Decimation'?",
+    "options": [
+      "None",
+      "Reducing sampling rate by an integer factor",
+      "Multiplying speed",
+      "Removing bits strictly"
+    ],
+    "answer": "Reducing sampling rate by an integer factor"
+  },
+  {
+    "id": "ece_dsp_26",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Explain 'Interpolation' in DSP?",
+    "options": [
+      "Increasing sampling rate",
+      "None",
+      "Fixing bugs",
+      "Calculating averages strictly"
+    ],
+    "answer": "Increasing sampling rate"
+  },
+  {
+    "id": "ece_dsp_27",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Adaptive Filters?",
+    "options": [
+      "Fixed filters with switches",
+      "A type of lens",
+      "Filters that adjust parameters automatically based on input",
+      "None"
+    ],
+    "answer": "Filters that adjust parameters automatically based on input"
+  },
+  {
+    "id": "ece_dsp_28",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Wait, what is 'LMS' algorithm?",
+    "options": [
+      "Linear Mode Square",
+      "List Main Source",
+      "None",
+      "Least Mean Squares for adaptive filtering"
+    ],
+    "answer": "Least Mean Squares for adaptive filtering"
+  },
+  {
+    "id": "ece_dsp_29",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Explain 'DWT' (Discrete Wavelet Transform)?",
+    "options": [
+      "Time-frequency analysis with multi-resolution",
+      "Faster FFT",
+      "A UI effect",
+      "None"
+    ],
+    "answer": "Time-frequency analysis with multi-resolution"
+  },
+  {
+    "id": "ece_dsp_30",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "What is Multi-rate DSP?",
+    "options": [
+      "None",
+      "Analog systems strictly",
+      "Systems using different sampling rates in different parts",
+      "Systems with many users"
+    ],
+    "answer": "Systems using different sampling rates in different parts"
+  },
+  {
+    "id": "ece_dsp_31",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Which is a DSP application?",
+    "options": [
+      "None",
+      "MP3 compression",
+      "MS Word",
+      "MS Paint"
+    ],
+    "answer": "MP3 compression"
+  },
+  {
+    "id": "ece_dsp_32",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Signal x[n-1] is?",
+    "options": [
+      "Reversed version",
+      "None",
+      "Advanced version",
+      "Delayed version of x[n]"
+    ],
+    "answer": "Delayed version of x[n]"
+  },
+  {
+    "id": "ece_dsp_33",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Unit sample sequence?",
+    "options": [
+      "Always 1",
+      "Always 0",
+      "1 at n=0, zero otherwise",
+      "None"
+    ],
+    "answer": "1 at n=0, zero otherwise"
+  },
+  {
+    "id": "ece_dsp_34",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Energy of discrete signal?",
+    "options": [
+      "Sum of x[n] strictly",
+      "Sum of squared values |x[n]|^2",
+      "None",
+      "Always 1"
+    ],
+    "answer": "Sum of squared values |x[n]|^2"
+  },
+  {
+    "id": "ece_dsp_35",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Wait, what is 'n'?",
+    "options": [
+      "Number of files",
+      "Frequency strictly",
+      "Discrete time index",
+      "None"
+    ],
+    "answer": "Discrete time index"
+  },
+  {
+    "id": "ece_dsp_36",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Difference equation describes?",
+    "options": [
+      "Analog circuit strictly",
+      "None",
+      "UI layout",
+      "Relationship between input and output of discrete system"
+    ],
+    "answer": "Relationship between input and output of discrete system"
+  },
+  {
+    "id": "ece_dsp_37",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Impulse response is?",
+    "options": [
+      "First input strictly",
+      "None",
+      "System response to unit sample",
+      "Response to zero"
+    ],
+    "answer": "System response to unit sample"
+  },
+  {
+    "id": "ece_dsp_38",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "FIR filters are?",
+    "options": [
+      "None",
+      "Always unstable",
+      "Oscillators strictly",
+      "Always stable"
+    ],
+    "answer": "Always stable"
+  },
+  {
+    "id": "ece_dsp_39",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "IIR filters need?",
+    "options": [
+      "No memory strictly",
+      "None",
+      "Analog buffer",
+      "Feedback (Recursion)"
+    ],
+    "answer": "Feedback (Recursion)"
+  },
+  {
+    "id": "ece_dsp_40",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Intermediate",
+    "question": "Wait, what is convolution sum?",
+    "options": [
+      "None",
+      "x[n] / h[n]",
+      "x[n] + h[n]",
+      "Sum(x[k] * h[n-k])"
+    ],
+    "answer": "Sum(x[k] * h[n-k])"
+  },
+  {
+    "id": "ece_dsp_41",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Radix-2 FFT?",
+    "options": [
+      "A math trick strictly",
+      "Butterfly algorithm for power-of-2 size",
+      "None",
+      "Base 10 sorting"
+    ],
+    "answer": "Butterfly algorithm for power-of-2 size"
+  },
+  {
+    "id": "ece_dsp_42",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Fixed-point vs Floating-point?",
+    "options": [
+      "Same strictly",
+      "Fixed is always better",
+      "Floating point has higher dynamic range",
+      "None"
+    ],
+    "answer": "Floating point has higher dynamic range"
+  },
+  {
+    "id": "ece_dsp_43",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "What is 'Quantization Noise'?",
+    "options": [
+      "Error introduced by finite word length",
+      "Loud fan noise",
+      "None",
+      "A network bug"
+    ],
+    "answer": "Error introduced by finite word length"
+  },
+  {
+    "id": "ece_dsp_44",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Explain 'Direct Form II'?",
+    "options": [
+      "None",
+      "Canonical structure with min number of delays",
+      "A paper form strictly",
+      "Design rule strictly"
+    ],
+    "answer": "Canonical structure with min number of delays"
+  },
+  {
+    "id": "ece_dsp_45",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Advanced",
+    "question": "Wait, what is 'Linear Phase'?",
+    "options": [
+      "Phase is random",
+      "None",
+      "Condition where group delay is constant",
+      "Phase is zero strictly"
+    ],
+    "answer": "Condition where group delay is constant"
+  },
+  {
+    "id": "ece_dsp_46",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Is DSP used in phones?",
+    "options": [
+      "Only in old radios",
+      "No",
+      "None",
+      "Yes (for speech/audio)"
+    ],
+    "answer": "Yes (for speech/audio)"
+  },
+  {
+    "id": "ece_dsp_47",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Digital signal values are?",
+    "options": [
+      "None",
+      "Discrete in time and amplitude",
+      "Always 1",
+      "Continuous strictly"
+    ],
+    "answer": "Discrete in time and amplitude"
+  },
+  {
+    "id": "ece_dsp_48",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Which is a frequency?",
+    "options": [
+      "Hz (normally)",
+      "Ohm",
+      "Watts",
+      "None"
+    ],
+    "answer": "Hz (normally)"
+  },
+  {
+    "id": "ece_dsp_49",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Low pass filter?",
+    "options": [
+      "None",
+      "Passes low freq, blocks high",
+      "Passes high, blocks low",
+      "Passes all"
+    ],
+    "answer": "Passes low freq, blocks high"
+  },
+  {
+    "id": "ece_dsp_50",
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "level": "Beginner",
+    "question": "Wait, is DSP fun?",
+    "options": [
+      "No strictly",
+      "None",
+      "Yes coding is great!",
+      "Hard for me"
+    ],
+    "answer": "Yes coding is great!"
+  }
+]
